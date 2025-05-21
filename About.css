@@ -1,0 +1,103 @@
+.contact-section {
+  background-image: url('./img/bg image.webp');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  height: 100vh;
+  color: #0020bb;
+  margin-left: 0;
+  border-top-left-radius: 30px;
+}
+
+.img-fluid{
+  padding-bottom: 20px;
+}
+.container-fluid h3 {
+  margin: 0 0 24px;
+  line-height: 1.2;
+  letter-spacing: -1.68px;
+  font-weight: 100;
+  font-style: normal;
+  color: #0020bb;
+  padding-top: 60px;
+}
+.About-Ciklum-Form{
+  max-width: 450px;
+}
+.error {
+  color: red;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+.footer-bg {
+  min-height: 750px !important;
+  width: 100%;
+  background-color: #0020bb !important;
+  margin-top: 60px!important;
+}
+
+.text-primary {
+  background-color: lightgreen !important;
+}
+
+.footer-line-bottom {
+  height: 2px;
+  background: linear-gradient(
+      to left,
+      lightgreen,
+      rgba(0, 255, 0, 0) 90%
+  )!important;
+  margin-top: 40px!important;
+  width: 90%!important;
+  opacity: 0.7!important;
+}
+
+.navy-Color {
+  color: #0020bb !important;
+}
+
+.About-navy-color {
+  font-size: 48px !important;
+  letter-spacing: -1.92px !important;
+  color: #0020bb !important;
+}
+
+.About-text-navy {
+  font-size: 12px !important;
+  padding: 5px 0 !important;
+  border-bottom: 2px solid #0020bb !important;
+  color: grey !important;
+}
+
+.bg-navy {
+  background-color: #0020bb !important;
+  color: white !important;
+}
+.main-OurValue p{
+  color: #001528;
+}
+.OurValue{
+  letter-spacing: -1.68px;
+  color: #0020bb;
+}
+.OurValues-bottom{
+  height: 1px; 
+  background-color: #0020bb;
+}
+.main-bg{
+  background-color: rgba(128, 128, 128, 0.082) !important;
+}
+
+.About-form {
+  max-width: 100%;
+  width: 100%;
+  min-height: 90vh;
+  padding: 20px;
+  margin-top: 30px; 
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
