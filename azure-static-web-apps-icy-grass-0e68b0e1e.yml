@@ -16,7 +16,7 @@ jobs:
   pool:
     name: Default
     demands:
-      - agent.name -equals default
+      - agent.name -equals DESKTOP-P0JP2AJ
   variables:
   - group: Azure-Static-Web-Apps-icy-grass-0e68b0e1e-variable-group
   steps:
