@@ -14,7 +14,9 @@ jobs:
   displayName: Build and Deploy Job
   condition: or(eq(variables['Build.Reason'], 'Manual'),or(eq(variables['Build.Reason'], 'PullRequest'),eq(variables['Build.Reason'], 'IndividualCI')))
   pool:
-    vmImage: ubuntu-latest
+    name: Default
+    demands:
+      - agent.name -equals default
   variables:
   - group: Azure-Static-Web-Apps-icy-grass-0e68b0e1e-variable-group
   steps:
