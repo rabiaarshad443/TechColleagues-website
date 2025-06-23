@@ -1,0 +1,212 @@
+<div class="container-fluid ps-md-5 px-3 bg-light mt-5">
+  <div class="row">
+    <div class="col-lg-7 col-12 mb-4">
+      <h1 class="display-4 fw-light mb-3 navy-color">About Tech Colleagues</h1>
+
+      <p class="text-muted">
+        Tech Colleagues is a global AI-Powered Experience Engineering firm that
+        stands at <br class="d-none d-md-block" />
+        the forefront of innovation, blending next-generation product
+        engineering,<br class="d-none d-md-block" />
+        exceptional customer experiences, and cutting edge AI. We revolutionize
+        <br class="d-none d-md-block" />
+        the way people live by developing groundbreaking technologies that
+        <br class="d-none d-md-block" />
+        reimagine, reshape, and redefine the future.
+      </p>
+    </div>
+
+    <div class="col-lg-5 col-12">
+      <div
+        class="bg-white shadow rounded-4 p-4 mx-lg-0 mx-auto About-Ciklum-Form"
+      >
+        <form id="form" novalidate (submit)="onSubmit($event)">
+          <div class="row mb-3">
+            <div
+              *ngFor="let field of fields.slice(0, 2)"
+              class="col-12 col-md-6 mb-3 mb-md-0"
+            >
+              <label [for]="field.id" class="form-label fw-light navy-color">
+                {{ field.label }}
+              </label>
+              <input
+                [type]="field.type"
+                [id]="field.id"
+                required
+                class="form-control border-0 border-bottom rounded-0 shadow-none About-text-navy"
+                [placeholder]="field.placeholder"
+              />
+              <div class="error"></div>
+            </div>
+          </div>
+
+          <div *ngFor="let field of fields.slice(2)">
+            <div class="mb-3">
+              <label [for]="field.id" class="form-label fw-light navy-color">
+                {{ field.label }}
+              </label>
+              <input
+                [type]="field.type"
+                [id]="field.id"
+                required
+                class="form-control border-0 border-bottom rounded-0 shadow-none About-text-navy"
+                [placeholder]="field.placeholder"
+              />
+              <div class="error"></div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label for="interest" class="form-label fw-light navy-color">
+              Interested In*
+            </label>
+            <select
+              id="interest"
+              required
+              class="form-select border-0 border-bottom rounded-0 shadow-none About-text-navy"
+            >
+              <option
+                *ngFor="let option of interests"
+                [value]="option.value"
+                [disabled]="option.disabled"
+                [hidden]="option.hidden"
+                [selected]="option.selected"
+              >
+                {{ option.text }}
+              </option>
+            </select>
+            <div class="error"></div>
+          </div>
+
+          <div class="mt-4 small navy-color">
+            <p>
+              You can unsubscribe at any time from communications we may send
+              you. See our
+              <span class="text-decoration-underline"> Terms & Privacy </span>
+              notice for more information on how we process your personal data.
+            </p>
+            <button
+              type="submit"
+              class="btn rounded-pill px-4 py-2 bg-navy text-white"
+            >
+              Submit
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<br />
+
+<div class="container-fluid bg-light mt-5">
+  <div class="row">
+    <div class="col-12 col-lg-3 mb-4">
+      <h2 class="fw-light lh-sm navy-color mt-3 ps-5 fs-1">Our Values</h2>
+    </div>
+    <div class="col-12 col-lg-9">
+      <div class="row g-5">
+        <div class="col-md-6 main-OurValue" *ngFor="let value of values">
+          <h3 class="fs-2 fw-light lh-sm mb-3 OurValue mt-5 navy-color">
+            {{ value.title }}
+          </h3>
+          <p>{{ value.description }}</p>
+          <hr />
+          <div class="mt-3 OurValues-bottom"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid p-5 pt-4 na navy-color">
+  <h3 class="mb-0">
+    Let's talk about transforming your <br />
+    business, with no strings attached
+  </h3>
+</div>
+<div class="contact-section bg-light mt-2">
+  <div class="container-fluid ps-md-5 px-3 mt-4">
+    <div class="row">
+      <div
+        class="container-fluid d-flex justify-content-end align-items-center"
+      >
+        <div class="col-12 col-md-8 col-lg-6 mt-5 mb-5">
+          <div class="bg-white shadow rounded-4 p-5 About-form">
+            <form id="contactForm" (submit)="onSubmit1($event)">
+              <div class="row mb-3">
+                <div
+                  *ngFor="let field of formFields.slice(0, 2)"
+                  class="col-12 col-md-6 mb-3 mb-md-0"
+                >
+                  <label
+                    [for]="field.id"
+                    class="form-label fw-light navy-color"
+                    >{{ field.label }}</label
+                  >
+                  <input
+                    [type]="field.type"
+                    [id]="field.id"
+                    class="form-control border-0 border-bottom rounded-0 shadow-none About-text-navy"
+                    [placeholder]="field.placeholder"
+                  />
+                  <div class="error text-danger small"></div>
+                </div>
+              </div>
+
+              <div *ngFor="let field of formFields.slice(2, 4)" class="mb-3">
+                <label
+                  [for]="field.id"
+                  class="form-label fw-light navy-color"
+                  >{{ field.label }}</label
+                >
+                <input
+                  [type]="field.type"
+                  [id]="field.id"
+                  class="form-control border-0 border-bottom rounded-0 shadow-none About-text-navy"
+                  [placeholder]="field.placeholder"
+                />
+                <div class="error text-danger small"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="userInterest" class="form-label fw-light navy-color"
+                  >Interested In*</label
+                >
+                <select
+                  id="userInterest"
+                  class="form-select border-0 border-bottom rounded-0 shadow-none About-text-navy"
+                >
+                  <option
+                    *ngFor="let option of interestOptions"
+                    [value]="option.value"
+                    [disabled]="option.disabled || null"
+                    [hidden]="option.hidden || null"
+                    [selected]="option.disabled ? true : null"
+                  >
+                    {{ option.text }}
+                  </option>
+                </select>
+                <div class="error text-danger small"></div>
+              </div>
+
+              <div class="mt-4 navy-color">
+                <p>
+                  You can unsubscribe at any time from communications we may
+                  send you. See our Terms & Privacy notice for more information.
+                </p>
+                <button
+                  type="submit"
+                  class="btn rounded-pill px-4 py-2 text-white bg-navy"
+                >
+                  Submit
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

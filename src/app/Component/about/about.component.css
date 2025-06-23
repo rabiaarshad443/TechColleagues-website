@@ -1,0 +1,21 @@
+:host {
+  display: block;
+  margin-top: 100px; 
+}
+
+.contact-section {
+  background-image: url('../../../../public/img/bg-image.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.navy-color{
+color: navy !important;
+}
+
+.bg-navy {
+  background-color: #0020bb !important;
+  color: white !important;
+}
+

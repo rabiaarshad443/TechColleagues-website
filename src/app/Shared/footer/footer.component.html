@@ -1,0 +1,74 @@
+<footer
+  class="text-white pt-5 pb-5 mt-5"
+  style="background-color: rgb(4, 4, 192)"
+>
+  <div class="container d-flex flex-wrap justify-content-between">
+    <div class="mb-4">
+      <h3 class="fw-bold mb-4">OUR SERVICE</h3>
+      <a
+        *ngFor="let service of services"
+        href="#"
+        class="d-block mb-2 text-white text-decoration-none"
+      >
+        {{ service }}
+      </a>
+    </div>
+
+    <div class="mb-4">
+      <h3 class="fw-bold mb-4">COMPANY</h3>
+      <a
+        *ngFor="let link of companyLinks"
+        href="#"
+        class="d-block mb-2 text-white text-decoration-none"
+      >
+        {{ link }}
+      </a>
+    </div>
+
+    <div class="mb-4">
+      <img
+        src="/img/logo1.png"
+        alt="logo"
+        class="mb-4"
+        width="150"
+      />
+      <p class="mb-3">
+        Subscribe to receive our exclusive newsletter with the <br />
+        latest news and trends
+      </p>
+      <div class="d-flex gap-2 mb-4">
+        <input
+          type="text"
+          placeholder="Your email*"
+          class="form-control rounded-pill w-75"
+        />
+        <button class="btn rounded-pill text-primary bg-success-subtle">
+          Subscribe
+        </button>
+      </div>
+      <p class="mb-2">Select Your Country</p>
+      <input
+        list="countries"
+        name="country"
+        placeholder="Please Select"
+        class="form-control rounded-pill w-75"
+      />
+      <datalist id="countries">
+        <option *ngFor="let country of countries" [value]="country"></option>
+      </datalist>
+
+      <p class="pt-3">
+        Want to reach out directly to us? <br />
+hello&#64;techcolleagues.com
+      </p>
+    </div>
+  </div>
+  <div class="w-100 mt-5 ps-3">
+    <div class="w-90 footer-line-bottom"></div>
+  </div>
+
+  <div class="container d-flex justify-content-between pt-4">
+    <p class="mb-0 small">© techcolleagues 2002-2025. All rights reserved</p>
+    <p class="mb-0 small pe-3">Team &amp; Privacy</p>
+  </div>
+</footer>
