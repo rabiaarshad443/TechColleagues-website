@@ -5,7 +5,7 @@ import Swal from 'sweetalert2';
 @Component({
   selector: 'app-about',
   standalone: true,
-  imports: [CommonModule], 
+  imports: [CommonModule],
   templateUrl: './about.component.html',
   styleUrls: ['./about.component.css']
 })
@@ -29,9 +29,9 @@ export class AboutComponent {
   ];
 
   onSubmit(event: Event) {
-  event.preventDefault(); 
-  window.alert('Form 1 submitted successfully');
-}
+    event.preventDefault();
+    window.alert('Form 1 submitted successfully');
+  }
 
   values = [
     {
@@ -97,8 +97,8 @@ export class AboutComponent {
   ];
 
 
-onSubmit1(event: Event) {
-  event.preventDefault(); 
-  window.alert('Form 2 submitted successfully');
-}
+  onSubmit1(event: Event) {
+    event.preventDefault();
+    window.alert('Form 2 submitted successfully');
+  }
 }
