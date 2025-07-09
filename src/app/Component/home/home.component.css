@@ -1,6 +1,6 @@
 :host {
   display: block;
-  margin-top: 35px; 
+  margin-top: 35px;
 }
 
 .move-btn {
@@ -17,33 +17,32 @@
 
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
-  background-color: rgba(0, 0, 0, 0.7); 
-  background-size: 60% 60%; 
+  background-color: rgba(0, 0, 0, 0.7);
+  background-size: 60% 60%;
   border-radius: 120%;
 }
 
 .carousel-control-prev,
 .carousel-control-next {
-  width: 60px; 
+  width: 60px;
   height: 60px;
   top: 50%;
   transform: translateY(-50%);
 }
 
 .carousel-control-prev {
-  left: 10px; 
+  left: 10px;
 }
 
 .carousel-control-next {
-  right: 10px; 
+  right: 10px;
 }
 
-.navy-color{
-color: navy !important;
+.navy-color {
+  color: navy !important;
 }
 
 .bg-navy {
   background-color: #0020bb !important;
   color: white !important;
 }
-

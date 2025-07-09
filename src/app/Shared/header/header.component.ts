@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
-import { RouterModule } from '@angular/router'; // ✅ THIS is required for routerLink
+import { RouterModule } from '@angular/router'; 
 
 @Component({
   selector: 'app-header',
-  standalone: true, // ✅ make sure you mark this as standalone
-  imports: [RouterModule], // ✅ add RouterModule here
+  standalone: true,
+  imports: [RouterModule], 
   templateUrl: './header.component.html',
   styleUrls: ['./header.component.css']
 })
-export class HeaderComponent {}
+export class HeaderComponent { }
