@@ -1,0 +1,33 @@
+.navy-color
+ {
+    color: #002060 !important; 
+}
+
+.bg-navy 
+{ 
+    background-color: #002060 !important; 
+    color: white !important; 
+}
+
+.about-section {
+    margin-top: 1.5%;
+     background-color: #f8f9fa;
+    }
+.contact-card { 
+    max-width: 500px;
+     margin: 0 auto; 
+    }
+
+.btn-navy {
+  background-color: #002060;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-navy:hover { background-color: #001640; transform: translateY(-2px); }
+
+.value-card { transition: transform 0.3s, box-shadow 0.3s; }
+.value-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+.contact-cta { background: #002060; }

@@ -1,0 +1,16 @@
+.navy-color {
+  color: navy !important;
+}
+
+.bg-navy {
+  background-color: #0020bb !important;
+  color: white !important;
+}
+
+.footer-line-bottom {
+  height: 2px;
+  background: linear-gradient(to left, lightgreen, rgba(0, 255, 0, 0) 90%) !important;
+  margin-top: 40px !important;
+  width: 90% !important;
+  opacity: 0.7 !important;
+}
