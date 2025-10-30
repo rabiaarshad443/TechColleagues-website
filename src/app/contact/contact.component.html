@@ -1,0 +1,76 @@
+<div class="about-section bg-light py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7 mb-4">
+        <h1 class="display-4 fw-bold navy-color mb-3">Tech Colleagues</h1>
+        <p class="text-muted lh-lg">
+          Tech Colleagues is a global AI-Powered Experience Engineering firm
+          at the forefront of innovation, blending next-generation product
+          engineering, exceptional customer experiences, and cutting-edge AI.
+          We develop groundbreaking technologies that reshape and redefine the future.
+        </p>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="contact-card bg-white shadow rounded-4 p-4">
+          <form (submit)="onSubmit1($event)" novalidate>
+            <div class="row mb-3">
+              <div *ngFor="let field of formFields.slice(0,2)" class="col-12 col-md-6 mb-3 mb-md-0">
+                <label [for]="field.id" class="form-label fw-bold navy-color">{{ field.label }}</label>
+                <input [id]="field.id" [type]="field.type" class="form-control border-0 border-bottom rounded-0 shadow-none"
+                       [placeholder]="field.placeholder" required />
+                <div class="error text-danger small"></div>
+              </div>
+            </div>
+
+            <div *ngFor="let field of formFields.slice(2)" class="mb-3">
+              <label [for]="field.id" class="form-label fw-bold navy-color">{{ field.label }}</label>
+              <input [id]="field.id" [type]="field.type" class="form-control border-0 border-bottom rounded-0 shadow-none"
+                     [placeholder]="field.placeholder" required />
+              <div class="error text-danger small"></div>
+            </div>
+
+            <div class="mb-3">
+              <label for="userInterest" class="form-label fw-bold navy-color">Interested In*</label>
+              <select id="userInterest" class="form-select border-0 border-bottom rounded-0 shadow-none" required>
+                <option *ngFor="let option of interestOptions" [value]="option.value" [disabled]="option.disabled" [selected]="option.disabled">
+                  {{ option.text }}
+                </option>
+              </select>
+              <div class="error text-danger small"></div>
+            </div>
+
+            <div class="mt-4">
+              <p class="small navy-color">
+                You can unsubscribe at any time from communications we may send you.
+                See our <span class="text-decoration-underline">Terms & Privacy</span> notice for more info.
+              </p>
+              <button type="submit" class="btn btn-navy rounded-pill px-4 py-2">Submit</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Our Values -->
+<div class="values-section bg-white py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold navy-color mb-5">Our Values</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" *ngFor="let value of values">
+        <div class="value-card p-4 shadow-sm rounded-3 h-100">
+          <h3 class="fw-bold navy-color mb-2">{{ value.title }}</h3>
+          <p>{{ value.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Call-to-Action -->
+<div class="contact-cta bg-navy text-white text-center py-5">
+  <h3>Let's talk about transforming your business, with no strings attached</h3>
+  <a routerLink="/contact" class="btn btn-light btn-lg mt-3">Get in Touch</a>
+</div>

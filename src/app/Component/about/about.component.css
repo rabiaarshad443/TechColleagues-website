@@ -3,14 +3,6 @@
   margin-top: 100px;
 }
 
-.contact-section {
-  background-image: url('../../../../public/img/bg-image.webp');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-
 .navy-color {
   color: navy !important;
 }
@@ -19,4 +11,127 @@
 .bg-navy {
   background-color: #0020bb !important;
   color: white !important;
+}
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(135deg, #001f4d, #003399);
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  font-size: 1.25rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Mission Section */
+.our-mission {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #f5f7fa;
+}
+
+.our-mission h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.our-mission p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Values Section */
+.our-values {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.our-values h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.value-card {
+  background-color: #001f4d;
+  color: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.value-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+/* Team Section */
+.team-section {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #f5f7fa;
+}
+
+.team-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.team-member img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #003399;
+}
+
+.team-member h4 {
+  font-size: 1.25rem;
+  margin-bottom: 5px;
+}
+
+.team-member p {
+  font-size: 1rem;
+  color: #555;
+}
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .our-mission h2,
+  .our-values h2,
+  .team-section h2 {
+    font-size: 2rem;
+  }
 }

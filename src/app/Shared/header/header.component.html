@@ -1,139 +1,331 @@
-<nav
-  class="navbar navbar-expand-lg navbar-light bg-light shadow w-100 m-0 px-0 fixed-top"
->
-  <div class="container-fluid px-4">
-    <a class="navbar-brand" routerLink="/">
-      <img
-        src="/img/logo1.png"
-        width="100"
-        class="img-fluid"
-        alt="Ciklum Logo"
-      />
-    </a>
+<header class="header-wrapper">
+  <nav
+    class="navbar navbar-expand-lg navbar-light bg-light shadow w-100 m-0 px-0 fixed-top text-center"
+  >
+    <div class="container-fluid px-4 text-center">
+      <a class="navbar-brand" href="/">
+        <img
+          src="/img/logo1.png"
+          width="100"
+          class="img-fluid"
+          alt="Ciklum Logo"
+        />
+      </a>
 
-    <button
-      class="navbar-toggler"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#navbarNav"
-      aria-controls="navbarNav"
-      aria-expanded="false"
-      aria-label="Toggle navigation"
-    >
-      <span class="navbar-toggler-icon"></span>
-    </button>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-    <div
-      class="collapse navbar-collapse justify-content-between ms-4"
-      id="navbarNav"
-    >
-      <ul class="navbar-nav mb-2 mb-lg-0">
-        <li class="nav-item dropdown">
-          <a
-            class="nav-link dropdown-toggle underline-hover ms-2 navy-color"
-            href="#"
-            data-bs-toggle="dropdown"
-            >Solutions</a
-          >
-          <ul class="dropdown-menu rounded-4 text-center">
-            <li><a class="dropdown-item" href="#">Data &amp; AI</a></li>
-            <li>
-              <a class="dropdown-item" href="#">Product Engineering</a>
-            </li>
-            <li>
-              <a class="dropdown-item" href="#">Customer Experience</a>
-            </li>
-          </ul>
-        </li>
+      <div
+        class="collapse navbar-collapse justify-content-between ms-4 text-center"
+        id="navbarNav"
+      >
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle underline-hover ms-2 navy-color"
+              href="#"
+              data-bs-toggle="dropdown"
+            >
+              Services
+            </a>
+            <div class="dropdown-menu rounded-4">
+              <div class="dropdown-menu-mega">
+                <div class="dropdown-menu-left">
+                  <button
+                    type="button"
+                    class="dropdown-category active"
+                    data-target="engineering"
+                  >
+                    <span class="icon"><i class="bi bi-gear-fill"></i></span>
+                    <span>Engineering</span>
+                    <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="dropdown-category"
+                    data-target="experience"
+                  >
+                    <span class="icon"><i class="bi bi-bullseye"></i></span>
+                    <span>Experience</span>
+                    <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="dropdown-category"
+                    data-target="automation"
+                  >
+                    <span class="icon"><i class="bi bi-robot"></i></span>
+                    <span>Automation</span>
+                    <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="dropdown-category"
+                    data-target="cloud"
+                  >
+                    <span class="icon"><i class="bi bi-cloud-fill"></i></span>
+                    <span>Cloud & Edge Tech</span>
+                    <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="dropdown-category"
+                    data-target="data"
+                  >
+                    <span class="icon"><i class="bi bi-graph-up"></i></span>
+                    <span>Data</span>
+                    <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+                  </button>
+                </div>
 
-        <li class="nav-item dropdown">
-          <a
-            class="nav-link dropdown-toggle underline-hover ms-2 navy-color"
-            href="#"
-            data-bs-toggle="dropdown"
-            >Industries</a
-          >
-          <ul class="dropdown-menu rounded-4 text-center">
-            <li><a class="dropdown-item" href="#">Data &amp; AI</a></li>
-            <li>
-              <a class="dropdown-item" href="#">Product Engineering</a>
-            </li>
-            <li>
-              <a class="dropdown-item" href="#">Customer Experience</a>
-            </li>
-          </ul>
-        </li>
-        <li class="nav-item dropdown">
-          <a
-            class="nav-link dropdown-toggle underline-hover ms-2 navy-color"
-            href="#"
-            data-bs-toggle="dropdown"
-            >Our Approach</a
-          >
-          <ul class="dropdown-menu rounded-4 text-center">
-            <li><a class="dropdown-item" href="#">Data &amp; AI</a></li>
-            <li>
-              <a class="dropdown-item" href="#">Product Engineering</a>
-            </li>
-            <li>
-              <a class="dropdown-item" href="#">Customer Experience</a>
-            </li>
-          </ul>
-        </li>
+                <div class="dropdown-menu-right">
+                  <div class="sub-content active" id="engineering">
+                    <a
+                      href="/services/ai-enabled-engineering"
+                      class="dropdown-sub-item"
+                    >
+                      <span>AI-Enabled Engineering</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                    <a
+                      href="/services/solution-discovery"
+                      class="dropdown-sub-item"
+                    >
+                      <span>Solution Discovery</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                    <a
+                      href="/services/software-architecture"
+                      class="dropdown-sub-item"
+                    >
+                      <span>Software Architecture</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                    <a
+                      href="/services/scaled-agile-delivery"
+                      class="dropdown-sub-item"
+                    >
+                      <span>Scaled Agile Delivery</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                  </div>
 
-        <li class="nav-item">
-          <a
-            class="nav-link underline-hover ms-2 navy-color"
-            href="#"
-            data-bs-toggle="tooltip"
-            data-bs-placement="top"
-            title="Here is some additional information!"
-            >Our Clients</a
-          >
-        </li>
+                  <div class="sub-content" id="experience">
+                    <a href="/services/user-research" class="dropdown-sub-item">
+                      <span>User Research</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                    <a href="/services/ux-ui-design" class="dropdown-sub-item">
+                      <span>UX/UI Design</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                  </div>
 
-        <li class="nav-item">
-          <a class="nav-link underline-hover ms-2 navy-color" href="#"
-            >Our Partners</a
-          >
-        </li>
+                  <div class="sub-content" id="automation">
+                    <a
+                      href="/services/conversational-ai"
+                      class="dropdown-sub-item"
+                    >
+                      <span>Conversational AI</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                    <a href="/services/ai-strategy" class="dropdown-sub-item">
+                      <span>AI Strategy</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                  </div>
 
-        <li class="nav-item dropdown">
-          <a
-            class="nav-link dropdown-toggle underline-hover ms-2 navy-color"
-            href="#"
-            data-bs-toggle="dropdown"
-            >Resources</a
-          >
-          <ul class="dropdown-menu rounded-4 text-center">
-            <li><a class="dropdown-item" href="#">Data &amp; AI</a></li>
-            <li>
-              <a class="dropdown-item" href="#">Product Engineering</a>
-            </li>
-            <li>
-              <a class="dropdown-item" href="#">Customer Experience</a>
-            </li>
-          </ul>
-        </li>
-        <li class="nav-item">
-          <a
-            class="nav-link text-decoration-underline ms-2 navy-color"
-            routerLink="/about"
-            data-bs-toggle="tooltip"
-            data-bs-placement="top"
-            title="More details about the company."
-          >
-            About Us
-          </a>
-        </li>
-      </ul>
+                  <div class="sub-content" id="cloud">
+                    <a
+                      href="/services/cloud-services"
+                      class="dropdown-sub-item"
+                    >
+                      <span>Cloud Services</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                    <a href="/services/devops" class="dropdown-sub-item">
+                      <span>DevOps</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                  </div>
 
-      <div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
-        <button class="btn rounded-pill text-white bg-navy">Careers</button>
-        <button class="btn rounded-pill text-white bg-navy">
-          Get in touch
-        </button>
+                  <div class="sub-content" id="data">
+                    <a
+                      href="/services/modern-data-tech"
+                      class="dropdown-sub-item"
+                    >
+                      <span>Modern Data Tech</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                    <a
+                      href="/services/business-intelligence"
+                      class="dropdown-sub-item"
+                    >
+                      <span>Business Intelligence</span>
+                      <span class="arrow"
+                        ><i class="bi bi-arrow-right"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle underline-hover ms-2 navy-color"
+              href="#"
+              data-bs-toggle="dropdown"
+            >
+              Industries
+            </a>
+            <div class="dropdown-menu industries-mega rounded-4">
+              <a href="/industries/banking" class="industry-item">
+                <div class="icon-wrapper">🏛️</div>
+                <span class="text">Banking & Financial Services</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/industries/retail" class="industry-item">
+                <div class="icon-wrapper">🛍️</div>
+                <span class="text">Retail & Consumer Goods</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/industries/healthcare" class="industry-item">
+                <div class="icon-wrapper">🏥</div>
+                <span class="text">Healthcare & Life Sciences</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/industries/hitech" class="industry-item">
+                <div class="icon-wrapper">💻</div>
+                <span class="text">Hi-Tech</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/industries/automotive" class="industry-item">
+                <div class="icon-wrapper">🚗</div>
+                <span class="text">Automotive & Manufacturing</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/industries/travel" class="industry-item">
+                <div class="icon-wrapper">✈️</div>
+                <span class="text">Travel & Hospitality</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+            </div>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle underline-hover ms-2 navy-color"
+              href="#"
+              data-bs-toggle="dropdown"
+            >
+              Resources
+            </a>
+            <div class="dropdown-menu resources-mega rounded-4">
+              <a href="/resources/blogs" class="resource-item">
+                <span class="text">Blogs</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/resources/case-studies" class="resource-item">
+                <span class="text">Case Studies</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/resources/press-centre" class="resource-item">
+                <span class="text">Press Centre</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/resources/videos" class="resource-item">
+                <span class="text">Videos</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+              <a href="/resources/ebooks" class="resource-item">
+                <span class="text">Ebooks</span>
+                <span class="arrow-icon"
+                  ><i class="bi bi-arrow-right"></i
+                ></span>
+              </a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link ms-2 navy-color" href="/about">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link underline-hover ms-2 navy-color" href="/careers"
+              >Careers</a
+            >
+          </li>
+        </ul>
+
+        <!-- <div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
+  <a href="/contact" class="btn-get-in-touch">Get In Touch </a>
+</div> -->
+
+<!-- <div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
+  <a href="/contact" class="btn-get-in-touch">
+    Get In Touch
+    <i class="bi bi-arrow-right"></i>
+  </a>
+</div> -->
+
+<div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
+  <a href="/contact" class="btn-get-in-touch">
+    Get in touch
+  </a>
+</div>
+
+
       </div>
     </div>
-  </div>
-</nav>
+  </nav>
+</header>
