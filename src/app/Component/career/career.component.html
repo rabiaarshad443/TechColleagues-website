@@ -1,0 +1,197 @@
+<div class="career-wrapper">
+  <div class="career-box">
+    <h1>Careers at <span>Tech Colleagues</span></h1>
+    <p>Be part of a team that builds impactful digital experiences.</p>
+  </div>
+
+  <div class="career-description">
+    <p>We're looking for passionate minds who love to solve real-world problems...</p>
+    <button class="career-btn" (click)="toggleJobs()">See All Open Positions</button>
+  </div>
+
+  <!-- Job Cards -->
+  <div class="job-section" *ngIf="showJobs">
+    <h2 class="job-heading">Current Open Positions</h2>
+    <div class="job-cards">
+      <div class="job-card" *ngFor="let job of jobs">
+        <h3>{{ job.title }}</h3>
+        <p>{{ job.location }}</p>
+        <button class="apply-btn" (click)="openModal(job.title)">Apply Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Job Application Form Modal -->
+<div class="modal-overlay" *ngIf="showModal" (click)="closeModal()">
+  <div class="modal-content" (click)="stopPropagation($event)">
+    <div class="modal-header">
+      <h2>Apply for {{ jobTitle }}</h2>
+      <button class="close-btn" (click)="closeModal()">&times;</button>
+    </div>
+
+    <form class="application-form" (ngSubmit)="submitApplication()">
+      <div class="form-group">
+        <label for="fullName">Full Name <span class="required">*</span></label>
+        <input 
+          type="text" 
+          id="fullName" 
+          name="fullName" 
+          [(ngModel)]="formData.fullName" 
+          placeholder="Enter your full name"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address <span class="required">*</span></label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          [(ngModel)]="formData.email" 
+          placeholder="your.email@example.com"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number <span class="required">*</span></label>
+        <input 
+          type="tel" 
+          id="phone" 
+          name="phone" 
+          [(ngModel)]="formData.phone" 
+          placeholder="03001234567"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="experience">Years of Experience <span class="required">*</span></label>
+        <select 
+          id="experience" 
+          name="experience" 
+          [(ngModel)]="formData.experience"
+          required>
+          <option value="">Select experience</option>
+          <option value="0-1">0-1 years</option>
+          <option value="1-3">1-3 years</option>
+          <option value="3-5">3-5 years</option>
+          <option value="5-10">5-10 years</option>
+          <option value="10+">10+ years</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="education">Education <span class="required">*</span></label>
+        <select 
+          id="education" 
+          name="education" 
+          [(ngModel)]="formData.education"
+          required>
+          <option value="">Select education level</option>
+          <option value="High School">High School</option>
+          <option value="Bachelor's">Bachelor's Degree</option>
+          <option value="Master's">Master's Degree</option>
+          <option value="PhD">PhD</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="skills">Skills</label>
+        <textarea 
+          id="skills" 
+          name="skills" 
+          [(ngModel)]="formData.skills" 
+          placeholder="List your relevant skills (e.g., JavaScript, React, Node.js)"
+          rows="3"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="resume">Upload Resume <span class="required">*</span></label>
+        <input 
+          type="file" 
+          id="resume" 
+          name="resume" 
+          (change)="onFileChange($event)"
+          accept=".pdf,.doc,.docx"
+          required>
+        <small>Accepted formats: PDF, DOC, DOCX (Max 5MB)</small>
+      </div>
+
+      <div class="form-group">
+        <label for="coverLetter">Cover Letter</label>
+        <textarea 
+          id="coverLetter" 
+          name="coverLetter" 
+          [(ngModel)]="formData.coverLetter" 
+          placeholder="Tell us why you're a great fit for this position..."
+          rows="5"></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="button" class="cancel-btn" (click)="closeModal()">Cancel</button>
+        <button type="submit" class="submit-btn">Submit Application</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Success Popup -->
+<div class="success-overlay" *ngIf="showSuccessPopup" (click)="closeSuccessPopup()">
+  <div class="success-popup" (click)="stopPropagation($event)">
+    <div class="success-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M8 12l2 2 4-4"/>
+      </svg>
+    </div>
+    <h3>Application Submitted Successfully!</h3>
+    <p>Thank you for applying to the <strong>{{ jobTitle }}</strong> position.</p>
+    <p>We have received your application and will review it shortly. You will hear from us soon.</p>
+    <button class="ok-btn" (click)="closeSuccessPopup()">OK</button>
+  </div>
+</div>
+
+
+<section class="career-intro">
+  <div class="container">
+    <h2>Build Your Future with Us</h2>
+    <p>
+      At <strong>Tech Colleagues</strong>, we believe that great careers are built
+      through learning, teamwork, and innovation. Our goal is to provide a
+      supportive environment where every individual can grow, contribute, and
+      achieve their professional dreams.
+    </p>
+  </div>
+</section>
+
+
+
+<div class="extra-sections">
+
+  <section class="testimonial-wrapper">
+    <h2>Employee Testimonials</h2>
+    <div class="testimonial" *ngFor="let t of testimonials">
+      <blockquote>"{{ t.comment }}"</blockquote>
+      <p>- {{ t.name }}, {{ t.role }}</p>
+    </div>
+  </section>
+
+  <section class="extra-section">
+    <h2>Career Development & Training</h2>
+    <p>We provide continuous learning opportunities, workshops, and mentorship programs...</p>
+    <ul>
+      <li>Mentorship Programs</li>
+      <li>Skill Development Workshops</li>
+      <li>Online Training & Certifications</li>
+      <li>Career Growth Planning</li>
+    </ul>
+  </section>
+
+  <section class="extra-section">
+    <h2>FAQs / Hiring Process</h2>
+    <div *ngFor="let faq of faqs">
+      <h5>{{faq.question}}</h5>
+      <p>{{faq.answer}}</p>
+    </div>
+  </section>
+</div>

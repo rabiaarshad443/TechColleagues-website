@@ -57,11 +57,11 @@
 <!-- Our Values -->
 <div class="values-section bg-white py-5">
   <div class="container">
-    <h2 class="text-center fw-bold navy-color mb-5">Our Values</h2>
+    <h2 class="text-center fw-bold navy-heading mb-5 text-navy">Our Values</h2>
     <div class="row g-4">
       <div class="col-md-6 col-lg-4" *ngFor="let value of values">
-        <div class="value-card p-4 shadow-sm rounded-3 h-100">
-          <h3 class="fw-bold navy-color mb-2">{{ value.title }}</h3>
+        <div class="value-card p-4 shadow-sm rounded-4 h-100 text-center">
+          <h3 class="fw-bold mb-3">{{ value.title }}</h3>
           <p>{{ value.description }}</p>
         </div>
       </div>
@@ -69,8 +69,12 @@
   </div>
 </div>
 
+
+
 <!-- Contact Call-to-Action -->
 <div class="contact-cta bg-navy text-white text-center py-5">
   <h3>Let's talk about transforming your business, with no strings attached</h3>
   <a routerLink="/contact" class="btn btn-light btn-lg mt-3">Get in Touch</a>
 </div>
+
+

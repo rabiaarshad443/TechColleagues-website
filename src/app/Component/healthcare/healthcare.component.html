@@ -1,0 +1,119 @@
+<div class="healthcare-wrapper">
+
+  <!-- Main Services Section -->
+  <section class="healthcare-services">
+    <h2>Digital Solutions That Heal the World</h2>
+    <p class="section-intro">
+      From clinical efficiency to patient engagement, we deliver end-to-end healthcare technologies that empower life sciences organizations to transform care delivery.
+    </p>
+
+    <div class="service-grid">
+      <div class="service-item" *ngFor="let service of healthcareServices">
+        <div class="icon-wrap">
+          <img [src]="service.icon" alt="Icon" />
+        </div>
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Innovation Section -->
+  <section class="healthcare-innovation">
+    <h2>Driving Digital Innovation in Healthcare</h2>
+    <p>At <strong>Tech Colleagues</strong>, we blend technology with compassion to reshape how healthcare is delivered. From smart hospital systems to predictive analytics, our solutions enable seamless care coordination and smarter decisions.</p>
+    <ul>
+      <li>AI-driven patient data analysis</li>
+      <li>Remote monitoring and telemedicine solutions</li>
+      <li>Healthcare data integration and interoperability</li>
+      <li>Regulatory compliance and data security</li>
+    </ul>
+  </section>
+
+  <!-- Technologies Section -->
+  <section class="technologies-section">
+    <h2>Technologies Powering Modern Healthcare</h2>
+    <p class="section-subtitle">We leverage cutting-edge technologies to build robust healthcare solutions</p>
+    
+    <div class="tech-grid">
+      <div class="tech-card" *ngFor="let tech of technologies">
+        <div class="tech-icon">{{ tech.icon }}</div>
+        <h3>{{ tech.name }}</h3>
+        <p>{{ tech.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits-section">
+    <h2>Measurable Impact on Healthcare Delivery</h2>
+    <p class="section-subtitle">Our solutions deliver tangible results that matter</p>
+    
+    <div class="benefits-grid">
+      <div class="benefit-card" *ngFor="let benefit of benefits">
+        <div class="benefit-percentage">{{ benefit.percentage }}</div>
+        <h3>{{ benefit.title }}</h3>
+        <p>{{ benefit.description }}</p>
+        <span class="benefit-metric">{{ benefit.metric }}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases Section -->
+  <section class="use-cases-section">
+    <h2>Real-World Success Stories</h2>
+    <p class="section-subtitle">See how we've transformed healthcare organizations</p>
+    
+    <div class="use-cases-container">
+      <div class="use-case-card" *ngFor="let useCase of useCases">
+        <div class="use-case-header">
+          <h3>{{ useCase.title }}</h3>
+          <span class="industry-tag">{{ useCase.industry }}</span>
+        </div>
+        <div class="use-case-content">
+          <div class="challenge">
+            <h4>Challenge</h4>
+            <p>{{ useCase.challenge }}</p>
+          </div>
+          <div class="solution">
+            <h4>Solution</h4>
+            <p>{{ useCase.solution }}</p>
+          </div>
+          <div class="results">
+            <h4>Results</h4>
+            <ul>
+              <li *ngFor="let result of useCase.results">{{ result }}</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-choose-section">
+    <h2>Why Partner With Tech Colleagues?</h2>
+    <p class="section-subtitle">We're not just developers – we're healthcare transformation partners</p>
+    
+    <div class="why-choose-grid">
+      <div class="why-card" *ngFor="let reason of whyChooseUs">
+        <div class="why-icon">{{ reason.icon }}</div>
+        <h3>{{ reason.title }}</h3>
+        <p>{{ reason.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <h2>Ready to Transform Your Healthcare Organization?</h2>
+      <p>Let's discuss how our digital solutions can improve patient care and operational efficiency</p>
+      <div class="cta-buttons">
+        <button class="btn-primary" routerLink="/contact">Schedule a Consultation</button>
+        <button class="btn-secondary" routerLink="/case-studies">View Case Studies</button>
+      </div>
+    </div>
+  </section>
+
+</div>

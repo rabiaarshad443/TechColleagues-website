@@ -31,3 +31,18 @@
 .value-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
 
 .contact-cta { background: #002060; }
+.value-card:hover {
+  border-color: var(--navy-color);
+  background: linear-gradient(145deg, #002d6b, #001f4d);
+  color: #fff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 31, 77, 0.2);
+}
+
+.value-card:hover h3 {
+  color: #fff;
+}
+
+.value-card:hover p {
+  color: #f1f1f1;
+}

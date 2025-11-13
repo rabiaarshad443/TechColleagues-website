@@ -1,16 +1,89 @@
-.navy-color {
-  color: navy !important;
+.modern-footer {
+  background: linear-gradient(160deg, #001b40, #0037a0);
+  /* border-top-left-radius: 180px;
+  border-top-right-radius: 180px; */ /* ❌ Removed round shape */
+  margin-top: 70px;
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.25);
+  padding-top: 50px;
+  padding-bottom: 20px;
+  overflow: hidden;
+  position: relative;
 }
 
-.bg-navy {
-  background-color: #0020bb !important;
-  color: white !important;
+/* Logo */
+.footer-logo {
+  width: 95px;
+  height: 55px;
+  margin-bottom: 4%;
+  padding: 4px;
 }
 
-.footer-line-bottom {
+/* Text */
+.footer-intro {
+  max-width: 480px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #dbe3ff;
+}
+
+/* Headings */
+.modern-footer h6 {
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.modern-footer h6::after {
+  content: "";
+  display: block;
+  width: 25px;
   height: 2px;
-  background: linear-gradient(to left, lightgreen, rgba(0, 255, 0, 0) 90%) !important;
-  margin-top: 40px !important;
-  width: 90% !important;
-  opacity: 0.7 !important;
+  background: #00b4ff;
+  margin-top: 5px;
+  border-radius: 10px;
+}
+
+/* Links */
+.modern-footer a {
+  text-decoration: none;
+  color: #b7ccff;
+  transition: 0.3s;
+}
+
+.modern-footer a:hover {
+  color: #00d8ff;
+}
+
+/* Social */
+.social-links a {
+  color: #cfdcff;
+  font-size: 16px;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #00bfff;
+}
+
+/* Email */
+.email {
+  color: #b0c9ff;
+  font-size: 13px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 10px;
+  color: #b7ccff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .modern-footer {
+    /* border-top-left-radius: 140px;
+    border-top-right-radius: 140px; */ /* ❌ Removed for mobile too */
+    padding-top: 40px;
+  }
 }

@@ -1,22 +1,28 @@
-import { Component, OnInit, OnDestroy, AfterViewInit } from '@angular/core';
+import { Component, OnInit, OnDestroy, AfterViewInit, AfterViewChecked } from '@angular/core';
 
 @Component({
   selector: 'app-header',
   templateUrl: './header.component.html',
   styleUrls: ['./header.component.css']
 })
-export class HeaderComponent implements OnInit, AfterViewInit, OnDestroy {
+export class HeaderComponent implements OnInit, AfterViewInit, AfterViewChecked, OnDestroy {
   isActive = false;
   private clickHandlers: Array<{ element: Element; handler: EventListener }> = [];
+  private initialized = false; // prevent multiple re-inits
 
-  ngOnInit() {
-  }
+  ngOnInit() {}
 
   ngAfterViewInit() {
-    setTimeout(() => {
-      this.initMegaMenu();
-      this.preventDropdownClose();
-    }, 200);
+    this.initializeMenusSafely();
+  }
+
+  ngAfterViewChecked() {
+    // if new dropdowns appear later, reinitialize them
+    const categories = document.querySelectorAll('.dropdown-category');
+    if (!this.initialized && categories.length > 0) {
+      console.log('Reinitializing Mega Menu after view changes...');
+      this.initializeMenusSafely();
+    }
   }
 
   ngOnDestroy() {
@@ -29,8 +35,15 @@ export class HeaderComponent implements OnInit, AfterViewInit, OnDestroy {
     this.isActive = !this.isActive;
   }
 
-  preventDropdownClose() {
-    // Prevent dropdown from closing when clicking inside
+  private initializeMenusSafely() {
+    setTimeout(() => {
+      this.initMegaMenu();
+      this.preventDropdownClose();
+      this.initialized = true;
+    }, 100); // short safe delay
+  }
+
+  private preventDropdownClose() {
     const dropdownMenus = document.querySelectorAll('.dropdown-menu-mega');
     dropdownMenus.forEach(menu => {
       menu.addEventListener('click', (e) => {
@@ -39,10 +52,17 @@ export class HeaderComponent implements OnInit, AfterViewInit, OnDestroy {
     });
   }
 
-  initMegaMenu() {
+  private initMegaMenu() {
     const categories = document.querySelectorAll('.dropdown-category');
 
     console.log('Found categories:', categories.length);
+    if (categories.length === 0) return;
+
+    // Clean old event listeners before re-adding
+    this.clickHandlers.forEach(({ element, handler }) => {
+      element.removeEventListener('click', handler);
+    });
+    this.clickHandlers = [];
 
     categories.forEach((category, index) => {
       const handler = (e: Event) => {
@@ -58,7 +78,6 @@ export class HeaderComponent implements OnInit, AfterViewInit, OnDestroy {
         category.classList.add('active');
 
         const target = category.getAttribute('data-target');
-
         console.log('Target:', target);
 
         if (!target) {
@@ -68,16 +87,10 @@ export class HeaderComponent implements OnInit, AfterViewInit, OnDestroy {
 
         // Hide all sub-contents
         const allContents = document.querySelectorAll('.sub-content');
-        console.log('All contents found:', allContents.length);
-
-        allContents.forEach(content => {
-          content.classList.remove('active');
-        });
+        allContents.forEach(content => content.classList.remove('active'));
 
         // Show target sub-content
         const targetContent = document.getElementById(target);
-        console.log('Target content element:', targetContent);
-
         if (targetContent) {
           targetContent.classList.add('active');
           console.log('Added active class to:', target);
@@ -90,4 +103,6 @@ export class HeaderComponent implements OnInit, AfterViewInit, OnDestroy {
       this.clickHandlers.push({ element: category, handler });
     });
   }
+
+  
 }

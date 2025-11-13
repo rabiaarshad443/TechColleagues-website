@@ -1,0 +1,545 @@
+/* Overall wrapper */
+.healthcare-wrapper {
+  padding: 0 20px;
+  color: #001f3f;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* --- SERVICES SECTION --- */
+.healthcare-services {
+  text-align: center;
+  margin: 100px auto;
+  max-width: 1100px;
+}
+
+.healthcare-services h2 {
+  font-size: 2.3rem;
+  color: #001f3f;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.section-intro {
+  font-size: 1.1rem;
+  color: #003566;
+  max-width: 700px;
+  margin: 0 auto 60px;
+  line-height: 1.6;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+.service-item {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 25px;
+  box-shadow: 0 5px 20px rgba(0, 31, 63, 0.08);
+  transition: all 0.3s ease;
+}
+
+.service-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 31, 63, 0.12);
+}
+
+.icon-wrap {
+  /* Removed gradient background to show colored icons */
+  background: #f0f7ff;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #e3f2fd;
+  overflow: hidden; /* Image ko circle ke andar cut kar dega */
+  padding: 0;
+}
+
+.icon-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Image ko circle mein fit kar dega */
+  border-radius: 50%; /* Extra safety for round shape */
+}
+
+.service-item h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: #001f3f;
+  font-weight: 600;
+}
+
+.service-item p {
+  font-size: 1rem;
+  color: #003566;
+  line-height: 1.6;
+}
+
+/* Alternative Style - If you want gradient background with white icons */
+/* Uncomment this if your images are simple icons that look good in white */
+/*
+.icon-wrap {
+  background: linear-gradient(135deg, #003566, #00509d);
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-wrap img {
+  width: 50px;
+  height: 50px;
+  filter: brightness(0) invert(1);
+}
+*/
+/* Innovation Section */
+.healthcare-innovation {
+  background: #e9f1f9;
+  padding: 60px 40px;
+  border-radius: 30px;
+  margin-bottom: 80px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.healthcare-innovation h2 {
+  text-align: center;
+  color: #001f3f;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+
+.healthcare-innovation p {
+  max-width: 900px;
+  margin: 0 auto 20px;
+  text-align: center;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+.healthcare-innovation ul {
+  max-width: 700px;
+  margin: 0 auto;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+/* --- TECHNOLOGIES SECTION --- */
+.technologies-section {
+  text-align: center;
+  margin: 100px auto;
+  max-width: 1200px;
+}
+
+.technologies-section h2 {
+  font-size: 2.3rem;
+  color: #001f3f;
+  margin-bottom: 15px;
+    font-weight: bold;
+
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #003566;
+  margin-bottom: 60px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+}
+
+.tech-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+  border-radius: 20px;
+  padding: 35px 25px;
+  border: 2px solid #e3f2fd;
+  transition: all 0.3s ease;
+}
+
+.tech-card:hover {
+  transform: translateY(-8px);
+  border-color: #003566;
+  box-shadow: 0 10px 30px rgba(0, 53, 102, 0.15);
+}
+
+.tech-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.tech-card h3 {
+  font-size: 1.3rem;
+  color: #001f3f;
+  margin-bottom: 12px;
+    font-weight: bold;
+
+}
+
+.tech-card p {
+  color: #003566;
+  line-height: 1.6;
+}
+
+/* --- BENEFITS SECTION --- */
+.benefits-section {
+  background: linear-gradient(135deg, #001f3f 0%, #003566 100%);
+  color: white;
+  padding: 80px 20px;
+  margin: 100px 0;
+  text-align: center;
+}
+
+.benefits-section h2 {
+  font-size: 2.3rem;
+  margin-bottom: 15px;
+  color: white;
+    font-weight: bold;
+
+}
+
+.benefits-section .section-subtitle {
+  color: #b8d4f0;
+  margin-bottom: 60px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 35px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.benefit-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.05);
+}
+
+.benefit-percentage {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #64b5f6;
+  margin-bottom: 15px;
+}
+
+.benefit-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: white;
+    font-weight: bold;
+
+}
+
+.benefit-card p {
+  color: #e3f2fd;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.benefit-metric {
+  display: inline-block;
+  background: rgba(100, 181, 246, 0.3);
+  color: #64b5f6;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* --- USE CASES SECTION --- */
+.use-cases-section {
+  max-width: 1200px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.use-cases-section h2 {
+  font-size: 2.3rem;
+  color: #001f3f;
+  margin-bottom: 15px;
+    font-weight: bold;
+
+}
+
+.use-cases-container {
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.use-case-card {
+  background: white;
+  border-radius: 25px;
+  padding: 40px;
+  box-shadow: 0 5px 25px rgba(0, 31, 63, 0.1);
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.use-case-card:hover {
+  box-shadow: 0 10px 35px rgba(0, 31, 63, 0.15);
+}
+
+.use-case-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.use-case-header h3 {
+  font-size: 1.8rem;
+  color: #001f3f;
+    font-weight: bold;
+
+}
+
+.industry-tag {
+  background: linear-gradient(135deg, #003566, #00509d);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.use-case-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.challenge, .solution, .results {
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.challenge {
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+}
+
+.solution {
+  background: #e3f2fd;
+  border-left: 4px solid #2196f3;
+}
+
+.results {
+  background: #e8f5e9;
+  border-left: 4px solid #4caf50;
+}
+
+.use-case-content h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #001f3f;
+    font-weight: bold;
+
+}
+
+.use-case-content p {
+  color: #003566;
+  line-height: 1.6;
+}
+
+.results ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.results ul li {
+  padding-left: 25px;
+  position: relative;
+  margin-bottom: 8px;
+  color: #003566;
+}
+
+.results ul li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #4caf50;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* --- WHY CHOOSE US SECTION --- */
+.why-choose-section {
+  max-width: 1200px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.why-choose-section h2 {
+  font-size: 2.3rem;
+  color: #001f3f;
+  margin-bottom: 15px;
+    font-weight: bold;
+
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+  margin-top: 60px;
+}
+
+.why-card {
+  background: linear-gradient(135deg, #f8fbff 0%, #e3f2fd 100%);
+  border-radius: 20px;
+  padding: 40px 25px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.why-card:hover {
+  border-color: #003566;
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 53, 102, 0.12);
+}
+
+.why-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.why-card h3 {
+  font-size: 1.3rem;
+  color: #001f3f;
+  margin-bottom: 12px;
+}
+
+.why-card p {
+  color: #003566;
+  line-height: 1.6;
+}
+
+/* --- CTA SECTION --- */
+.cta-section {
+  background: linear-gradient(135deg, #003566 0%, #00509d 100%);
+  padding: 80px 20px;
+  margin: 100px 0 0 0;
+  text-align: center;
+  color: white;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: white;
+    font-weight: bold;
+
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #e3f2fd;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 16px 35px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-primary {
+  background: white;
+  color: #003566;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #003566;
+  transform: translateY(-3px);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .healthcare-services h2,
+  .technologies-section h2,
+  .benefits-section h2,
+  .use-cases-section h2,
+  .why-choose-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .cta-content h2 {
+    font-size: 2rem;
+  }
+
+  .service-grid,
+  .tech-grid,
+  .benefits-grid,
+  .why-choose-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .use-case-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    max-width: 300px;
+  }
+}

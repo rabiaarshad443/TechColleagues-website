@@ -1,0 +1,245 @@
+/* ===== Wrapper ===== */
+.retail-wrapper {
+  font-family: 'Arial', sans-serif;
+  color: #001f3f;
+  background-color: #fefefe;
+}
+
+/* ===== Hero Section ===== */
+.retail-hero-alt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 50px;
+  background: linear-gradient(135deg, #001f3f, #003566);
+  color: #fff;
+  gap: 50px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+.hero-image img {
+  max-width: 500px;
+  width: 100%;
+  border-radius: 25px;
+}
+
+.retail-btn-alt {
+  padding: 12px 35px;
+  background-color: #fff;
+  color: #001f3f;
+  border: 2px solid #001f3f;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.retail-btn-alt:hover {
+  background-color: #001f3f;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* ===== Core Services ===== */
+.retail-core-services {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #f5f7fa;
+}
+
+.retail-core-services h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.core-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.core-card {
+  background-color: #fff;
+  border-radius: 25px;
+  padding: 40px 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+
+.core-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.core-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #001f3f;
+}
+
+.core-card p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.core-icon {
+  font-size: 2rem;
+}
+
+/* ===== Retail Highlights ===== */
+.retail-highlights {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 80px 20px;
+  background-color: #e6f0ff;
+  flex-wrap: wrap;
+}
+
+.highlight-card {
+  background-color: #001f3f;
+  color: #fff;
+  border-radius: 25px;
+  padding: 40px 30px;
+  max-width: 300px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.highlight-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.highlight-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.highlight-card p {
+  font-size: 1rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .retail-hero-alt {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  .hero-image img {
+    max-width: 100%;
+  }
+  .retail-highlights {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.retail-impact {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #e6f0ff; /* light navy tint */
+}
+
+.retail-impact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #001f3f;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.impact-card {
+  background-color: #fff;
+  border-radius: 25px;
+  padding: 40px 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.impact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.impact-card h3 {
+  font-size: 2.2rem;
+  color: #001f3f;
+  margin-bottom: 15px;
+}
+
+.impact-card p {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* ===== Case Studies Section ===== */
+.retail-case {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.retail-case h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #001f3f;
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.case-card {
+  background-color: #f5f7fa;
+  border-radius: 25px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.case-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.case-card h3 {
+  margin: 15px 10px 5px;
+  font-size: 1.3rem;
+  color: #001f3f;
+}
+
+.case-card p {
+  margin: 0 10px 20px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.case-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
