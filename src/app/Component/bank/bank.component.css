@@ -9,6 +9,8 @@
   padding: 100px 20px;
   background: linear-gradient(135deg, #001f3f, #003566);
   color: #fff;
+   border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
 }
 
 .finance-hero h1 {
@@ -23,7 +25,7 @@
   line-height: 1.5;
 }
 
-.finance-btn {
+/* .finance-btn {
   padding: 12px 30px;
   background-color: #001f3f; 
   color: #fff;
@@ -39,7 +41,26 @@
   background-color: #003566; 
   transform: translateY(-3px);
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+} */
+
+.finance-btn {
+  padding: 12px 30px;
+  background-color: #ffffff;      
+  color: #002147;                 
+  border: none;
+  border-radius: 50px;           
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
 }
+
+.finance-btn:hover {
+  background-color: #f1f1f1;      
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
 
 /* .finance-services {
   padding: 80px 20px;

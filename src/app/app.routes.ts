@@ -8,6 +8,11 @@ import { BankComponent } from './Component/bank/bank.component';
 import { RetailComponent } from './Component/retail/retail.component';
 import { HealthcareComponent } from './Component/healthcare/healthcare.component';
 import { EngineeringComponent } from './Component/engineering/engineering.component';
+import { SolutionDiscoveryComponent } from './Component/solution-discovery/solution-discovery.component';
+import { SoftwareComponent } from './Component/software/software.component';
+import { ScaleAgileComponent } from './Component/scale-agile/scale-agile.component';
+import { ProductDevelopmentComponent } from './Component/product-development/product-development.component';
+import { UserResearchComponent } from './Component/user-research/user-research.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent },
@@ -19,4 +24,9 @@ export const routes: Routes = [
   {path: 'retail', component: RetailComponent},
   {path: 'healthcare', component: HealthcareComponent},
   {path: 'engineering', component: EngineeringComponent},
+  {path: 'solution-discovery', component: SolutionDiscoveryComponent},
+  {path: 'software', component: SoftwareComponent},
+  {path: 'scale-agile', component: ScaleAgileComponent},
+  {path: 'product-development', component: ProductDevelopmentComponent},
+  {path: 'user-research', component: UserResearchComponent},
 ];

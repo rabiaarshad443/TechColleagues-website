@@ -124,7 +124,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     return Array(rating).fill(0);
   }
 
-  goToAbout() {
-    this.router.navigate(['/about']); 
+  goToContact() {
+    this.router.navigate(['/contact']); 
   }
 }

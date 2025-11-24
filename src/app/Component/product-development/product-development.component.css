@@ -1,0 +1,291 @@
+/* ---------- PAGE BACKGROUND ---------- */
+.page-container {
+    max-width: 1200px; /* limit width on large screens */
+    margin: 0 auto;    /* center the page */
+    padding: 0 40px;   /* space on left and right */
+    box-sizing: border-box;
+}
+
+.product-page {
+  background: #f4f6f8; /* soft light grey like screenshot */
+  padding-bottom: 60px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #001f3f;
+}
+
+.hero {
+  background: #001f3f; /* navy */
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  opacity: 0.9;
+  font-size: 18px;
+}
+/* Section */
+.process {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.process h2 {
+  font-size: 30px;
+  margin-bottom: 40px;
+  color: #001f3f;
+  font-weight: 700;
+}
+
+/* Timeline Layout */
+.timeline-container {
+  display: grid;
+  grid-template-columns: 1fr 80px 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 0 40px;
+}
+
+/* Columns */
+.left-column,
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Step Cards */
+.step-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #e3e7eb;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+  text-align: left;
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.12);
+}
+
+.step-card h3 {
+  font-size: 20px;
+  color: #001f3f;
+  margin-bottom: 8px;
+}
+
+.step-card p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* Timeline Line + Dots */
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline .line {
+  width: 4px;
+  height: 60px;
+  background: #001f3f;
+  border-radius: 2px;
+}
+
+.timeline .dot {
+  width: 14px;
+  height: 14px;
+  background: #001f3f;
+  border-radius: 50%;
+}
+
+
+/* ---------- Highlights Section ---------- */
+.highlights {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.highlights h2 {
+  font-size: 30px;
+  color: #001f3f;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.highlight-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+}
+
+/* Card */
+.highlight-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  border: 1px solid #e3e7eb;
+}
+
+.highlight-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Card Image */
+.highlight-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Card Content */
+.highlight-card h3 {
+  font-size: 20px;
+  margin: 16px 0 8px;
+  color: #001f3f;
+}
+
+.highlight-card p {
+  font-size: 15px;
+  color: #555;
+  padding: 0 16px 20px;
+  line-height: 1.4;
+}
+
+.process-flow {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: fadeIn 1.5s ease;
+            margin: 0 40px; 
+
+            
+        }
+
+        .process-title {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #001f3f;
+            margin-bottom: 40px;
+            font-weight: 600;
+            
+        }
+
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+
+        }
+
+        .step {
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+            position: relative;
+            animation: slideIn 1s ease;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #001f3f 0%, #003366 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 31, 63, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .step:hover .step-number {
+            transform: scale(1.15) rotate(360deg);
+        }
+
+        .step h4 {
+            color: #001f3f;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #4a5568;
+            font-size: 0.95rem;
+        }
+
+        .step::after {
+            content: '→';
+            position: absolute;
+            right: -30px;
+            top: 20px;
+            font-size: 2rem;
+            color: #001f3f;
+            font-weight: bold;
+        }
+
+        .step:last-child::after {
+            display: none;
+        }
+
+        
+        
+
+/* ---------- CTA SECTION ---------- */
+.cta {
+  background: #001f3f;
+  padding: 60px 20px;
+  margin-top: 60px;
+  color: white;
+  text-align: center;
+  border-radius: 30px;
+  width: 90%;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.cta button {
+  background: white;
+  color: #001f3f;
+  padding: 14px 32px;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cta button:hover {
+  background: #e3e3e3;
+}

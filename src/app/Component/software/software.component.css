@@ -1,0 +1,302 @@
+/* software-architecture.component.scss */
+.software-architecture-section {
+  background-color: #ffffff; 
+  color: #0b1f3f; 
+  padding: 4rem 1rem;
+  font-family: 'Segoe UI', sans-serif;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+
+    .title {
+      font-size: 2.5rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: #0b1f3f; 
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      margin-bottom: 3rem;
+      color: black; 
+    }
+
+    .architecture-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+
+      .card {
+        background-color: #0b1f3f;
+        color: #ffffff; 
+        padding: 1.5rem;
+        border-radius: 12px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+        h3 {
+          margin-bottom: 0.8rem;
+          color: #00bfff; 
+        }
+
+        p {
+          font-size: 0.95rem;
+          color: #d0d7e3;
+        }
+
+        &:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+        }
+      }
+    }
+
+    .note {
+      font-size: 1rem;
+      color: #0b1f3f; 
+      max-width: 800px;
+      margin: 0 auto;
+    }
+  }
+}
+
+
+/* New Benefits Section */
+.architecture-benefits-section {
+  background-color: #ffffff; 
+  color: #0b1f3f; 
+  padding: 4rem 1rem;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 0.8rem;
+      color: #0b1f3f;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      margin-bottom: 3rem;
+      color: black; 
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+
+      .benefit-card {
+        background-color: #f5f7fa; 
+        padding: 1.5rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+        .icon {
+          font-size: 2rem;
+          margin-bottom: 1rem;
+          color: #0b1f3f; 
+        }
+
+        h3 {
+          font-size: 1.2rem;
+          margin-bottom: 0.5rem;
+          color: #0b1f3f;
+        }
+
+        p {
+          font-size: 0.95rem;
+          color: #333;
+        }
+
+        &:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+        }
+      }
+    }
+  }
+}
+
+
+/* Ending Section */
+.architecture-ending-section {
+  background-color: #ffffff; 
+  color: #0b1f3f; 
+  padding: 5rem 1rem;
+  text-align: center;
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+
+    .ending-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: #0b1f3f;
+    }
+
+    .ending-subtitle {
+      font-size: 1.1rem;
+      margin-bottom: 2.5rem;
+      color: black; 
+    }
+
+    .cta-button {
+      background-color: #0b1f3f; 
+      color: #ffffff;
+      padding: 0.8rem 2rem;
+      font-size: 1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: #003366; 
+      }
+    }
+  }
+}
+
+/* Middle Section: Our Approach (No Cards) */
+/* .architecture-approach-section {
+  background-color: #ffffff;
+  color: #0b1f3f; 
+  padding: 4rem 1rem;
+  text-align: center;
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: #0b1f3f;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      margin-bottom: 2.5rem;
+      color: black;
+    }
+
+    .approach-content {
+      text-align: left;
+      line-height: 1.8rem;
+      font-size: 1rem;
+
+      p {
+        margin-bottom: 1.5rem;
+
+        strong {
+          color: #0b1f3f; 
+          font-weight: bold;
+        }
+      }
+    }
+  }
+} */
+
+/* Middle Section: Our Approach */
+.architecture-approach-section {
+  background-color: #ffffff;
+  color: #0b1f3f; 
+  padding: 4rem 1rem;
+  text-align: center;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 0.8rem;
+      color: #0b1f3f;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      margin-bottom: 3rem;
+      color: black;
+    }
+
+    .approach-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+
+      .step-card {
+        background-color: #e6f0ff; 
+        border-left: 5px solid #0b1f3f; 
+        padding: 1.5rem;
+        border-radius: 12px;
+        text-align: left;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+        .step-number {
+          font-size: 1.5rem;
+          font-weight: bold;
+          color: #0b1f3f;
+          margin-bottom: 0.5rem;
+        }
+
+        h3 {
+          font-size: 1.2rem;
+          margin-bottom: 0.5rem;
+          color: #0b1f3f;
+        }
+
+        p {
+          font-size: 0.95rem;
+          color: #333;
+        }
+
+        &:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+      }
+    }
+  }
+}
+
+
+.architecture-lifecycle-orbit {
+  padding: 60px 20px;
+  text-align: center;
+  color: #001f3f; /* navy text */
+  font-family: Arial, sans-serif;
+}
+
+.architecture-lifecycle-orbit h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #001f3f;
+}
+
+.architecture-lifecycle-orbit .intro-text {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: black;
+}
+
+.architecture-lifecycle-orbit img {
+  max-width: 100%;
+  height: auto;
+
+}
