@@ -12,7 +12,7 @@ import { SolutionDiscoveryComponent } from './Component/solution-discovery/solut
 import { SoftwareComponent } from './Component/software/software.component';
 import { ScaleAgileComponent } from './Component/scale-agile/scale-agile.component';
 import { ProductDevelopmentComponent } from './Component/product-development/product-development.component';
-import { UserResearchComponent } from './Component/user-research/user-research.component';
+import { UxuiDesignComponent } from './Component/uxui-design/uxui-design.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent },
@@ -28,5 +28,5 @@ export const routes: Routes = [
   {path: 'software', component: SoftwareComponent},
   {path: 'scale-agile', component: ScaleAgileComponent},
   {path: 'product-development', component: ProductDevelopmentComponent},
-  {path: 'user-research', component: UserResearchComponent},
+  {path: 'uxui-design', component: UxuiDesignComponent},
 ];

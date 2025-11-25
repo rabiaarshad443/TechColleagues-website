@@ -21,17 +21,17 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     [
       { image: '/img/conversational.webp', title: 'Health Care & Life Sciences', text: 'Smarter healthcare with AI, automation, and cloud.', link: '#' },
       { image: '/img/intelligent.webp', title: 'Banking & Financial Services', text: 'Secure, scalable financial solutions.', link: '#' },
-      { image: '/img/ciklum.webp', title: 'Hi-Tech Services', text: 'Empowering tech companies to innovate faster.', link: '#' }
+      { image: '/img/tech.webp', title: 'Hi-Tech Services', text: 'Empowering tech companies to innovate faster.', link: '#' }
     ],
     [
-      { image: '/img/ciklum.webp', title: 'Hi-Tech Services', text: 'Empowering tech companies to innovate faster.', link: '#' },
+      { image: '/img/tech.webp', title: 'Hi-Tech Services', text: 'Empowering tech companies to innovate faster.', link: '#' },
       { image: '/img/intelligent.webp', title: 'Banking & Financial Services', text: 'Secure, scalable financial solutions.', link: '#' },
       { image: '/img/conversational.webp', title: 'Health Care & Life Sciences', text: 'Smarter healthcare with AI, automation, and cloud.', link: '#' }
     ]
   ];
 
   images = [
-    '/img/ciklum.webp',
+    '/img/tech.webp',
     '/img/intelligent.webp',
     '/img/conversational.webp'
   ];

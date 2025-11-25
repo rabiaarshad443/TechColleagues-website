@@ -289,3 +289,72 @@
 .cta button:hover {
   background: #e3e3e3;
 }
+
+.modules-section {
+  padding: 30px 20px;
+  text-align: center;
+    margin-top: 5%;
+
+
+}
+
+.modules-section .section-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #001f3f;
+}
+
+.modules-grid {
+  margin-top: 4%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.module-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* .icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #001f3f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px auto;
+} */
+
+.icon-circle {
+  width: auto;        /* remove fixed size */
+  height: auto;
+  border-radius: 0;   /* remove circle */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px auto;
+  overflow: visible;  /* no clipping */
+  background: none;   /* remove background */
+}
+
+.icon-circle img {
+  width: 120px;       /* adjust size as needed */
+  height: auto;       /* maintain aspect ratio */
+  object-fit: contain; /* prevent cropping/stretching */
+}
+
+
+.module-card h3 {
+  font-size: 20px;
+  color: #001f3f;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.module-card p {
+  font-size: 16px;
+  color: #333;
+}

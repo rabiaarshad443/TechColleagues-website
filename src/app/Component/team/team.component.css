@@ -1,11 +1,7 @@
-.team-section {
-  background-color: #f8f9fa;
-}
-
 .section-title {
   font-weight: 700;
   font-size: 2.5rem;
-  color: #001f3f; /* navy */
+  color: #001f3f;
 }
 
 .section-title span {
@@ -16,6 +12,8 @@
   background: #fff;
   border-radius: 15px;
   overflow: hidden;
+  width: 280px; 
+  margin: 0 auto;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -26,37 +24,42 @@
 
 .team-img {
   width: 100%;
-  height: 260px;
+  height: 200px; 
   object-fit: cover;
+  object-position: 50% 15%; 
+  border-bottom: 1px solid #eee;
 }
 
+
 .team-content {
-  padding: 20px;
+  padding: 10px;
 }
 
 .team-content h4 {
   color: #001f3f;
   font-weight: 600;
+  font-size: 1.15rem;
 }
 
 .role {
   color: #003366;
   font-weight: 500;
+  font-size: 0.95rem;
 }
 
 .desc {
   color: #555;
-  font-size: 0.9rem;
-  margin: 10px 0;
+  font-size: 0.85rem;
+  margin: 8px 0;
 }
 
 .social-icons a {
-  margin: 0 8px;
+  margin: 0 6px;
   color: #001f3f;
   transition: color 0.3s ease;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
 }
 
 .social-icons a:hover {
-  color: #0d6efd; /* Bootstrap blue accent */
+  color: #0d6efd;
 }

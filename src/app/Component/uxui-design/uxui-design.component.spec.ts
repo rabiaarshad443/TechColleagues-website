@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { UserResearchComponent } from './user-research.component';
+import { UxuiDesignComponent } from './uxui-design.component';
 
-describe('UserResearchComponent', () => {
-  let component: UserResearchComponent;
-  let fixture: ComponentFixture<UserResearchComponent>;
+describe('UxuiDesignComponent', () => {
+  let component: UxuiDesignComponent;
+  let fixture: ComponentFixture<UxuiDesignComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [UserResearchComponent]
+      imports: [UxuiDesignComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(UserResearchComponent);
+    fixture = TestBed.createComponent(UxuiDesignComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
