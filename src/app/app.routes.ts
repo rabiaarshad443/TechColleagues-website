@@ -13,6 +13,8 @@ import { SoftwareComponent } from './Component/software/software.component';
 import { ScaleAgileComponent } from './Component/scale-agile/scale-agile.component';
 import { ProductDevelopmentComponent } from './Component/product-development/product-development.component';
 import { UxuiDesignComponent } from './Component/uxui-design/uxui-design.component';
+import { AiComponent } from './Component/ai/ai.component';
+import { CloudServicesComponent } from './Component/cloud-services/cloud-services.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent },
@@ -29,4 +31,6 @@ export const routes: Routes = [
   {path: 'scale-agile', component: ScaleAgileComponent},
   {path: 'product-development', component: ProductDevelopmentComponent},
   {path: 'uxui-design', component: UxuiDesignComponent},
+  {path: 'ai', component: AiComponent},
+  {path: 'cloud-services', component: CloudServicesComponent}
 ];

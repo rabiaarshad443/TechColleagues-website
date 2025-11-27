@@ -1,0 +1,157 @@
+
+<section class="cloud-page">
+  <!-- Hero Section -->
+  <div class="hero-banner">
+    <h1>☁️ Cloud Services</h1>
+    <p>
+      Our company leverages modern cloud platforms to deliver scalable,
+      secure, and cost‑efficient solutions.
+    </p>
+  </div>
+
+  <div class="content-wrapper">
+    <!-- Overview -->
+    <div class="section">
+      <div class="section-header">Overview</div>
+      <div class="section-content1">
+        <p>
+          Cloud services empower teams with infrastructure, platforms, and software delivered on demand. 
+          Transform your business with flexible, scalable solutions that grow with your needs. 
+          By shifting to the cloud, organizations gain access to high-performance computing, 
+          automated resource provisioning, secure data storage, and real-time collaboration tools.
+           This helps teams innovate faster, 
+          minimize downtime, and optimize IT operations without heavy upfront investments.
+        </p>
+      </div>
+    </div>
+
+    <!-- Types of Services -->
+    <div class="section">
+      <div class="section-header">Types of Cloud Services</div>
+      <div class="section-content">
+        <div class="service-grid">
+          <div class="service-box">
+            <div class="service-icon">🖥️</div>
+            <h3>IaaS</h3>
+            <p>Virtual machines, storage, networking</p>
+          </div>
+          <div class="service-box">
+            <div class="service-icon">🛠️</div>
+            <h3>PaaS</h3>
+            <p>Developer tools, frameworks, databases</p>
+          </div>
+          <div class="service-box">
+            <div class="service-icon">📱</div>
+            <h3>SaaS</h3>
+            <p>Applications like email, CRM, collaboration tools</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+ <!-- Company Track -->
+<div class="partners-section">
+  
+  <div class="frontend-section">
+    <p class="section-title">Powered by our Incredible Partners</p>
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="logo-item" *ngFor="let logo of logoList">
+        <img [src]="logo.src" [alt]="logo.alt">
+      </div>
+      </div>
+    </div>
+  </div>
+  
+  </div>
+
+
+    <!-- Company Stack -->
+    <div class="section">
+      <div class="section-header">Our Cloud Stack</div>
+      <div class="section-content">
+        <p>
+          We primarily use <strong>Azure</strong> and <strong>AWS</strong> for hosting,
+          CI/CD pipelines, and data analytics.
+        </p>
+        <div class="cloud-platforms">
+          <div class="platform-card">
+            <h3>Azure</h3>
+            <p>Microsoft's comprehensive cloud platform</p>
+          </div>
+          <div class="platform-card">
+            <h3>AWS</h3>
+            <p>Amazon's industry-leading cloud services</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Use Cases -->
+    <div class="section">
+  <div class="section-header">Use Cases</div>
+  <div class="section-content">
+    <ul class="feature-list">
+      <li *ngFor="let item of useCases">
+        {{ item }}
+      </li>
+    </ul>
+  </div>
+</div>
+
+
+    <!-- Benefits Section with Images -->
+    <div class="benefits-section">
+      <h2>Why Choose Tech Colleagues for Cloud Platforms?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">⚡</div>
+          <h3>Lightning Fast</h3>
+          <p>Deploy instantly and scale on demand</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🔒</div>
+          <h3>Secure</h3>
+          <p>Enterprise-grade security & compliance</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">💰</div>
+          <h3>Cost Efficient</h3>
+          <p>Pay-as-you-go resources that scale demand.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🌍</div>
+          <h3>Global Reach</h3>
+          <p>Serve users worldwide with low latency</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Best Practices -->
+    <div class="section">
+      <div class="section-header">Best Practices</div>
+      <div class="section-content">
+        <ul class="feature-list">
+          <li *ngFor="let item of bestPractices">{{bestPractices}}</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Resources -->
+    <div class="cta-box">
+      <div class="orbit-circle small">
+        <div class="orbit-dot"></div>
+      </div>
+      <div class="orbit-circle medium">
+        <div class="orbit-dot"></div>
+      </div>
+      <h3>📚 Resources</h3>
+      <p>
+        Explore our comprehensive documentation and external resources
+      </p>
+      <a href="/docs/cloud">Internal Docs</a>
+      <a href="https://learn.microsoft.com/azure" target="_blank">Azure Docs</a>
+    </div>
+  </div>
+</section>

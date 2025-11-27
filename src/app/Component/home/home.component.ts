@@ -31,9 +31,9 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   ];
 
   images = [
-    '/img/tech.webp',
-    '/img/intelligent.webp',
-    '/img/conversational.webp'
+    '/img/office6.webp',
+    '/img/office5.webp',
+    '/img/office7.webp',
   ];
 
   frontendStack = [

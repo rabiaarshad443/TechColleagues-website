@@ -14,7 +14,7 @@ export class TeamComponent {
       name: 'Tahir Aslam',
       role: 'Lead Backend Developer',
       image: 'img/tahir.png',
-      description: 'Founder & CEO at Tech Colleagues Lead Backend Developer specializing in .NET, C#, and building scalable.',
+      description: 'Founder & CEO at Tech Colleagues Lead Backend Developer specializing in .NET.',
       social: {
         linkedin: 'https://www.linkedin.com/in/tahir-aslam-a72b4414/',
         
@@ -27,8 +27,9 @@ export class TeamComponent {
       image: 'img/madiha.png',
       description: 'HR Specialist focusing on talent acquisition, employee engagement, and organizational development.',
       social: {
-        linkedin: 'https://www.linkedin.com/in/madiha-rasheed-29899211b/',
-        }    },
+        linkedin: '',
+        }    
+      },
 
      {
       name: 'Umar Ali',
@@ -36,7 +37,7 @@ export class TeamComponent {
       image: 'img/umer.png',
       description: 'Lead Game Developer specializing in Unity, C#, and creating engaging, high-performance gaming experiences.',
       social: {
-        linkedin: '#',
+        linkedin: '',
             }
     },
 
@@ -47,7 +48,7 @@ export class TeamComponent {
       image: 'img/rabia.png',
       description: 'Creative frontend developer specializing in Angular, TypeScript, React, JavaScript and responsive design.',
       social: {
-        linkedin: 'https://www.linkedin.com/in/rabia-arshad443/',
+        linkedin: '',
             }
     },
 
@@ -68,7 +69,7 @@ export class TeamComponent {
       image: 'img/talha.png',
       description: 'Backend Developer specializing in .NET, C#, scalable APIs, server-side applications, and cloud solutions.',
       social: {
-        linkedin: 'https://www.linkedin.com/in/raja-talha-rasheed/',
+        linkedin: '',
              }
     },
   
@@ -78,7 +79,7 @@ export class TeamComponent {
       image: 'img/nouman.png',
       description: 'Backend Developer specializing in .NET, C#, scalable APIs, server-side applications, and cloud solutions.',
       social: {
-        linkedin: 'https://www.linkedin.com/in/nouman-tiwana-5455802b9/',
+        linkedin: '',
         
             }
     },
@@ -88,7 +89,7 @@ export class TeamComponent {
       image: 'img/mati.png',
       description: 'Backend Developer specializing in .NET, C#, scalable APIs, server-side applications, and cloud solutions.',
       social: {
-        linkedin: 'https://www.linkedin.com/in/matti-ur-rehman-837738246',
+        linkedin: '',
             }
     },
     {
@@ -97,7 +98,7 @@ export class TeamComponent {
       image: 'img/awais.png',
       description: 'Backend Developer specializing in .NET, C#, scalable APIs, server-side applications, and cloud solutions.',
       social: {
-        linkedin: 'https://www.linkedin.com/in/awais-ahmad-nasar-biit/',
+        linkedin: '',
             }
     },
 
@@ -107,7 +108,7 @@ export class TeamComponent {
       image: 'img/naveed.png',
       description: 'Backend Developer specializing in .NET, C#, scalable APIs, server-side applications, and cloud solutions.',
       social: {
-        linkedin: 'https://www.linkedin.com/in/naveed-ahmad-65681b27a/',
+        linkedin: '',
         
             }
     }

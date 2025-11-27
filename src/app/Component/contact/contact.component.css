@@ -1,53 +1,3 @@
-/* .navy-color
- {
-    color: #002060 !important; 
-}
-
-.bg-navy 
-{ 
-    background-color: #002060 !important; 
-    color: white !important; 
-}
-
-.about-section {
-    margin-top: 1.5%;
-     background-color: #f8f9fa;
-    }
-.contact-card { 
-    max-width: 500px;
-     margin: 0 auto; 
-    }
-
-.btn-navy {
-  background-color: #002060;
-  color: white;
-  border: none;
-  transition: 0.3s;
-}
-
-.btn-navy:hover { background-color: #001640; transform: translateY(-2px); }
-
-.value-card { transition: transform 0.3s, box-shadow 0.3s; }
-.value-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
-
-.contact-cta { background: #002060; }
-.value-card:hover {
-  border-color: var(--navy-color);
-  background: linear-gradient(145deg, #002d6b, #001f4d);
-  color: #fff;
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 31, 77, 0.2);
-}
-
-.value-card:hover h3 {
-  color: #fff;
-}
-
-.value-card:hover p {
-  color: #f1f1f1;
-} */
-
-/* Existing styles */
 .navy-color {
   color: #1a237e;
 }
@@ -72,25 +22,29 @@
 }
 
 .value-card {
-  transition: transform 0.3s;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  border: 2px solid #001f3f; /* navy outline */
+  border-radius: 12px;
+  padding: 20px;
+  background: #ffffff;
 }
 
 .value-card:hover {
   transform: translateY(-5px);
-}
-
-.btn-navy:hover { background-color: #001640; transform: translateY(-2px); }
-
-.value-card { transition: transform 0.3s, box-shadow 0.3s; }
-.value-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
-
-.contact-cta { background: #002060; }
-.value-card:hover {
-  border-color: var(--navy-color);
+  box-shadow: 0 10px 25px rgba(0, 31, 77, 0.2); /* subtle navy shadow */
+  border-color: #002d6b; /* darker navy on hover */
   background: linear-gradient(145deg, #002d6b, #001f4d);
   color: #fff;
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 31, 77, 0.2);
+}
+
+.value-card h3 {
+  color: #001f3f;
+  transition: color 0.3s;
+}
+
+.value-card p {
+  color: #333;
+  transition: color 0.3s;
 }
 
 .value-card:hover h3 {
@@ -99,9 +53,8 @@
 
 .value-card:hover p {
   color: #f1f1f1;
-} 
+}
 
-/* Booking Modal Styles */
 .booking-modal-overlay {
   position: fixed;
   top: 0;

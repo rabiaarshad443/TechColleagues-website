@@ -114,8 +114,7 @@ export class ContactComponent {
 
   isDateAvailable(date: Date | null): boolean {
     if (!date) return false;
-    // November 18, 2025 se pehle ki dates disabled honi chahiye
-    const cutoffDate = new Date(2025, 10, 18); // Month is 0-indexed, so 10 = November
+    const cutoffDate = new Date(2025, 10, 18); 
     cutoffDate.setHours(0, 0, 0, 0);
     return date >= cutoffDate;
   }
@@ -221,7 +220,6 @@ export class ContactComponent {
 
     if (!isValid) return;
 
-    // Open booking modal instead of success message
     this.openBookingModal();
   }
 }
