@@ -1,0 +1,142 @@
+<div class="devops-page">
+ <section class="hero">
+  
+<div class="hero-content">
+  <h1>{{ hero.title }}</h1>
+  <p>{{ hero.subtitle }}</p>
+  <button type="button" (click)="scrollDown(250)">
+  {{ hero.buttonText }}
+</button>
+
+</div>
+
+  <div class="hero-image">
+    <img src="img/devops-hero.png" alt="DevOps Illustration" />
+  </div>
+</section>
+
+
+  <section class="about">
+  <h2>{{ about.title }}</h2>
+  <p>{{ about.description }}</p>
+
+  <div class="about-cards">
+    <div class="card" *ngFor="let card of about.cards">
+      <div class="icon" *ngIf="card.icon">{{ card.icon }}</div>
+      
+      <div class="logos" *ngIf="card.logos">
+        <img *ngFor="let logo of card.logos" [src]="logo.src" [alt]="logo.alt" />
+      </div>
+
+      <h3>{{ card.title }}</h3>
+    </div>
+  </div>
+</section>
+
+
+
+  <section class="services">
+    <h2>{{ servicesSection.title }}</h2>
+    <div class="service-list">
+      <div class="service" *ngFor="let service of servicesSection.services">
+        <h3>{{ service.name }}</h3>
+        <p>{{ service.description }}</p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="tools">
+    <h2>{{ toolsSection.title }}</h2>
+    <ul>
+      <li *ngFor="let tool of toolsSection.tools">{{ tool }}</li>
+    </ul>
+  </section>
+
+
+  <section class="devops-concept">
+  <div class="devops-text">
+    <h2>{{ devopsConcept.title }}</h2>
+  </div>
+  <div class="devops-image">
+    <img [src]="devopsConcept.imageUrl" alt="DevOps Concept Illustration">
+  </div>
+</section>
+
+
+<section class="devops-benefits">
+  <div class="container">
+    <h2>Benefits of DevOps</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card" *ngFor="let benefit of benefits">
+        <div class="icon">
+          <img [src]="benefit.icon" [alt]="benefit.title" />
+        </div>
+        <h3>{{ benefit.title }}</h3>
+        <p>{{ benefit.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ <section class="devops-ani-2">
+  <h2>DevOps Workflow</h2>
+  <div class="devops-flow">
+    <span>⚙️</span>
+    <span>🚀</span>
+    <span>🐳</span>
+    <span>☁️</span>
+    <span>🔁</span>
+  </div>
+  <p>Continuous Integration & Continuous Delivery for accelerating deployments</p>
+</section>
+
+
+
+  <section class="pipeline">
+    <h2>{{ pipelineSection.title }}</h2>
+    <p>{{ pipelineSection.description }}</p>
+    <ol>
+      <li *ngFor="let step of pipelineSection.steps">{{ step }}</li>
+    </ol>
+  </section>
+
+
+  <section class="benefits">
+    <h2>{{ benefitsSection.title }}</h2>
+    <ul>
+      <li *ngFor="let benefit of benefitsSection.benefits">{{ benefit }}</li>
+    </ul>
+  </section>
+
+
+  <section class="security-section">
+  <div class="security-content">
+    <h2>Why Security & DevSecOps Matter</h2>
+    <p>
+      In today's fast‑changing digital world, integrating security from day one is essential.
+      With DevSecOps, security becomes part of every step from design and coding to deployment and monitoring.
+      This means fewer vulnerabilities, faster delivery, and peace of mind that your software stays safe and reliable.
+    </p>
+    <ul class="sec-benefits">
+      <li> Early vulnerability detection & prevention</li>
+      <li> Automated security testing in CI/CD pipelines</li>
+      <li> Compliance & regulatory readiness</li>
+      <li> Shared responsibility  Dev, Ops & Security together</li>
+      <li> Secure, faster delivery without security compromises</li>
+      <li>Continuous monitoring & real-time threat detection</li>
+
+    </ul>
+  </div>
+</section>
+
+
+
+  <section class="cta">
+  <h2>{{ ctaSection.title }}</h2>
+  <button [routerLink]="'/contact'">{{ ctaSection.buttonText }}</button>
+</section>
+
+</div>

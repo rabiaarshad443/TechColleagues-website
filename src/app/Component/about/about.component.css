@@ -308,13 +308,11 @@
   font-size: 2rem;
 }
 
-/* Section Divider */
 .section-divider {
   height: 80px;
   background: linear-gradient(to bottom, #ffffff 0%, #f8f9fa 50%, #ffffff 100%);
 }
 
-/* Add spacing between sections */
 .info-section.my-5 {
   margin-top: 4rem !important;
   margin-bottom: 4rem !important;
@@ -361,7 +359,6 @@
   padding-bottom: 50px;
 }
 
-/* About Work Section */
 .about-work {
   margin: 70px auto;
   max-width: 800px;
@@ -373,7 +370,6 @@
   margin-bottom: 20px;
 }
 
-/* Why Join Us Section */
 .why-join {
   padding: 70px 20px;
 }
@@ -411,7 +407,7 @@
 }
 
 .life-section {
-      background-color: #001f4d; /* Navy color */
+      background-color: #001f4d; 
       color: #fff;
       padding: 80px 0;
       position: relative;

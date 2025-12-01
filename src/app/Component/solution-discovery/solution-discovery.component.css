@@ -1,4 +1,3 @@
-/* Reset */
 * {
   margin: 0;
   padding: 0;
@@ -10,7 +9,6 @@ body {
   background-color: #fafafa;
 }
 
-/* Solution Discovery Section */
 .solution-discovery {
   background-color: #ffffff;
   color: #1a1a2e;
@@ -40,7 +38,6 @@ body {
   margin-right: auto;
 }
 
-/* Cards */
 .solution-discovery .cards {
   display: flex;
   flex-wrap: wrap;
@@ -49,12 +46,12 @@ body {
 }
 
 .solution-discovery .cards .card {
-  background-color: #0b1d51; /* Blue card */
-  color: white; /* White text */
+  background-color: #0b1d51; 
+  color: white; 
   border-radius: 12px;
   padding: 2rem;
   width: 300px;
-  transition: transform 0.3s, box-shadow 0.3s; /* only lift & shadow */
+  transition: transform 0.3s, box-shadow 0.3s; 
   text-align: left;
 }
 
@@ -75,7 +72,6 @@ body {
   box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
 }
 
-/* NEW SECTION 2 - Quality & Excellence */
     .quality-section {
       background: white;
       padding: 5rem 1rem;
@@ -211,12 +207,6 @@ body {
       }
     }
 
-
-
-
-
-    /* Expertise Section */
-/* Expertise Section */
 .expertise-section {
   background-color: white;
   color: #0b1d51;
@@ -241,17 +231,16 @@ body {
   margin-bottom: 3rem;
 }
 
-/* Grid */
+
 .expertise-section .expertise-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 2.5rem;
 }
 
-/* Card */
 .expertise-section .expertise-item {
-  background-color: white;       /* default white */
-  color: #0b1d51;                /* text color */
+  background-color: white;       
+  color: #0b1d51;                
   border-radius: 12px;
   padding: 2rem;
   text-align: center;
@@ -259,16 +248,14 @@ body {
   transition: all 0.3s ease;
 }
 
-/* Circle Icon */
 .expertise-section .expertise-item .circle-icon {
   width: 60px;
   height: 60px;
   margin: 0 auto 1rem auto;
-  color: #0b1d51; /* navy icons */
-  fill: #0b1d51;  /* make SVG fill navy */
+  color: #0b1d51;
+  fill: #0b1d51;  
 }
 
-/* Card Titles & Paragraph */
 .expertise-section .expertise-item h3 {
   font-size: 1.25rem;
   margin-bottom: 0.5rem;
@@ -279,9 +266,8 @@ body {
   color: #0b1d51;
 }
 
-/* Hover Effect */
 .expertise-section .expertise-item:hover {
-  background-color: #0b1d51; /* navy background on hover */
+  background-color: #0b1d51; 
   color: white;
   transform: translateY(-5px);
   box-shadow: 0 10px 20px rgba(0,0,0,0.1);
@@ -292,7 +278,6 @@ body {
   color: white;
 }
 
-/* Make SVG icons navy on normal, white on hover */
 .expertise-section .expertise-item svg path,
 .expertise-section .expertise-item svg rect,
 .expertise-section .expertise-item svg circle {
@@ -308,24 +293,19 @@ body {
   stroke: white;
 }
 
-/* Responsive */
 
-/* Tablet */
 @media (max-width: 992px) {
   .expertise-section .expertise-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* Mobile */
 @media (max-width: 576px) {
   .expertise-section .expertise-grid {
     grid-template-columns: 1fr;
   }
 }
 
-
-/* Why Choose Us Section */
 .why-choose-section {
   background-color: white;
   color: #0b1d51;
@@ -351,10 +331,9 @@ body {
   line-height: 1.6;
 }
 
-/* Benefits List */
 .why-choose-section .benefits-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr); /* 2 per row for desktop */
+  grid-template-columns: repeat(2, 1fr); 
   gap: 2rem;
   margin: 0 auto;
 }
@@ -378,8 +357,8 @@ body {
   border-radius: 12px;
   padding: 1.5rem;
   transition: transform 0.3s, box-shadow 0.3s;
-  max-width: 450px; /* added to reduce width */
-  margin: 0 auto;   /* center items */
+  max-width: 450px; 
+  margin: 0 auto;  
 }
 
 

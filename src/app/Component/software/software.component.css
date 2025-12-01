@@ -1,4 +1,3 @@
-/* software-architecture.component.scss */
 .software-architecture-section {
   background-color: #ffffff; 
   color: #0b1f3f; 
@@ -64,7 +63,6 @@
 }
 
 
-/* New Benefits Section */
 .architecture-benefits-section {
   background-color: #ffffff; 
   color: #0b1f3f; 
@@ -127,7 +125,6 @@
 }
 
 
-/* Ending Section */
 .architecture-ending-section {
   background-color: #ffffff; 
   color: #0b1f3f; 
@@ -208,7 +205,6 @@
   }
 } */
 
-/* Middle Section: Our Approach */
 .architecture-approach-section {
   background-color: #ffffff;
   color: #0b1f3f; 
@@ -276,7 +272,7 @@
 .architecture-lifecycle-orbit {
   padding: 60px 20px;
   text-align: center;
-  color: #001f3f; /* navy text */
+  color: #001f3f; 
   font-family: Arial, sans-serif;
 }
 

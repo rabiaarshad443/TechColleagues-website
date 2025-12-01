@@ -15,6 +15,9 @@ import { ProductDevelopmentComponent } from './Component/product-development/pro
 import { UxuiDesignComponent } from './Component/uxui-design/uxui-design.component';
 import { AiComponent } from './Component/ai/ai.component';
 import { CloudServicesComponent } from './Component/cloud-services/cloud-services.component';
+import { DevopsComponent } from './Component/devops/devops.component';
+import { DataComponent } from './Component/data/data.component';
+
 
 export const routes: Routes = [
   { path: '', component: HomeComponent },
@@ -32,5 +35,7 @@ export const routes: Routes = [
   {path: 'product-development', component: ProductDevelopmentComponent},
   {path: 'uxui-design', component: UxuiDesignComponent},
   {path: 'ai', component: AiComponent},
-  {path: 'cloud-services', component: CloudServicesComponent}
+  {path: 'cloud-services', component: CloudServicesComponent},
+  {path: 'devops', component: DevopsComponent},
+  {path: 'data', component: DataComponent},
 ];

@@ -1,11 +1,9 @@
-/* ===== Wrapper ===== */
 .retail-wrapper {
   font-family: 'Arial', sans-serif;
   color: #001f3f;
   background-color: #fefefe;
 }
 
-/* ===== Hero Section ===== */
 .retail-hero-alt {
   display: flex;
   align-items: center;
@@ -52,7 +50,6 @@
   transform: translateY(-3px);
 }
 
-/* ===== Core Services ===== */
 .retail-core-services {
   padding: 80px 20px;
   text-align: center;
@@ -102,7 +99,6 @@
   font-size: 2rem;
 }
 
-/* ===== Retail Highlights ===== */
 .retail-highlights {
   display: flex;
   justify-content: center;
@@ -136,7 +132,6 @@
   font-size: 1rem;
 }
 
-/* ===== Responsive ===== */
 @media (max-width: 768px) {
   .retail-hero-alt {
     flex-direction: column;
@@ -195,7 +190,6 @@
   color: #333;
 }
 
-/* ===== Case Studies Section ===== */
 .retail-case {
   padding: 80px 20px;
   text-align: center;

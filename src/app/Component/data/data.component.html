@@ -1,0 +1,103 @@
+<div class="data-page">
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Transform Your Data Into Strategic Assets</h1>
+      <p>Build scalable data infrastructure with cutting-edge technologies. From real-time analytics to AI-powered insights, we architect solutions that drive business value.</p>
+      <div class="hero-buttons">
+        <button mat-raised-button color="primary">Start Building</button>
+        <button mat-stroked-button color="primary">View Case Studies</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <h2>Comprehensive Data Solutions</h2>
+    <p>End-to-end data platform engineering tailored to your business needs</p>
+    <div class="services-grid">
+      <mat-card *ngFor="let service of services" class="service-card">
+        <div class="service-icon">{{service.icon}}</div>
+        <h3>{{service.title}}</h3>
+        <p>{{service.description}}</p>
+        <ul>
+          <li *ngFor="let feature of service.features">✔ {{feature}}</li>
+        </ul>
+      </mat-card>
+    </div>
+  </section>
+
+
+
+   <!-- Stats Section -->
+<section class="stats">
+  <div class="stats-grid">
+    <!-- Left Side - Circle with Text -->
+    <div class="stats-left">
+      <div class="stats-circle">
+        <div class="stats-circle-content">
+          <h2>Powering Global Growth with AI</h2>
+          <p>We infuse AI into every layer of your data ecosystem - from automated cleansing and real-time prediction to insight generation.</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Right Side - Stats -->
+    <div class="stats-right">
+      <div class="stat-card">
+        <h2>15+</h2>
+        <p>Development Centers</p>
+      </div>
+      <div class="stat-card">
+        <h2>20+</h2>
+        <p>Offices Globally</p>
+      </div>
+      <div class="stat-card">
+        <h2>4000+</h2>
+        <p>IT Professionals</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="features-section">
+  <h2 class="section-title">Why Choose Tech Colleagues for Modern Data Technology</h2>
+  <div class="features-grid">
+    <div *ngFor="let feature of features" class="feature-card">
+      <div class="icon-circle">
+        <img [src]="feature.img" [alt]="feature.alt" />
+      </div>
+      <h3>{{ feature.title }}</h3>
+      <p>{{ feature.desc }}</p>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Technologies Section -->
+  <section class="technologies">
+    <h2>Powered By Industry Leaders</h2>
+    <p>We leverage best-in-class technologies for optimal performance</p>
+    <div class="tech-grid">
+      <mat-card *ngFor="let tech of technologies" class="tech-card">
+        <div class="tech-icon">💻</div>
+        <h4>{{tech.name}}</h4>
+        <p>{{tech.category}}</p>
+      </mat-card>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <h2>Ready to Modernize Your Data Stack?</h2>
+    <p>Let's discuss how our data engineering expertise can accelerate your digital transformation</p>
+    <div class="cta-buttons">
+      <button mat-raised-button color="accent">Schedule Consultation</button>
+      <button mat-stroked-button color="accent">Download Whitepaper</button>
+    </div>
+  </section>
+
+</div>

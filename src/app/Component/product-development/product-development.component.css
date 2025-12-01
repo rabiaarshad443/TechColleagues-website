@@ -1,20 +1,19 @@
-/* ---------- PAGE BACKGROUND ---------- */
 .page-container {
-    max-width: 1200px; /* limit width on large screens */
-    margin: 0 auto;    /* center the page */
-    padding: 0 40px;   /* space on left and right */
-    box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  box-sizing: border-box;
 }
 
 .product-page {
-  background: #f4f6f8; /* soft light grey like screenshot */
+  background: #f4f6f8;
   padding-bottom: 60px;
   font-family: 'Segoe UI', sans-serif;
   color: #001f3f;
 }
 
 .hero {
-  background: #001f3f; /* navy */
+  background: #001f3f;
   color: white;
   padding: 100px 20px;
   text-align: center;
@@ -32,7 +31,7 @@
   opacity: 0.9;
   font-size: 18px;
 }
-/* Section */
+
 .process {
   margin-top: 50px;
   text-align: center;
@@ -45,7 +44,6 @@
   font-weight: 700;
 }
 
-/* Timeline Layout */
 .timeline-container {
   display: grid;
   grid-template-columns: 1fr 80px 1fr;
@@ -54,7 +52,6 @@
   padding: 0 40px;
 }
 
-/* Columns */
 .left-column,
 .right-column {
   display: flex;
@@ -62,20 +59,19 @@
   gap: 40px;
 }
 
-/* Step Cards */
 .step-card {
   background: #ffffff;
   padding: 25px;
   border-radius: 16px;
   border: 1px solid #e3e7eb;
-  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
   transition: 0.3s ease;
   text-align: left;
 }
 
 .step-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0px 8px 20px rgba(0,0,0,0.12);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .step-card h3 {
@@ -90,7 +86,6 @@
   line-height: 1.4;
 }
 
-/* Timeline Line + Dots */
 .timeline {
   position: relative;
   display: flex;
@@ -113,7 +108,6 @@
 }
 
 
-/* ---------- Highlights Section ---------- */
 .highlights {
   padding: 60px 20px;
   text-align: center;
@@ -133,29 +127,26 @@
   padding: 0 20px;
 }
 
-/* Card */
 .highlight-card {
   background: white;
   border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
   transition: 0.3s ease;
   border: 1px solid #e3e7eb;
 }
 
 .highlight-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
-/* Card Image */
 .highlight-card img {
   width: 100%;
   height: 180px;
   object-fit: cover;
 }
 
-/* Card Content */
 .highlight-card h3 {
   font-size: 20px;
   margin: 16px 0 8px;
@@ -170,91 +161,90 @@
 }
 
 .process-flow {
-            background: rgba(255, 255, 255, 0.95);
-            border-radius: 20px;
-            padding: 50px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-            animation: fadeIn 1.5s ease;
-            margin: 0 40px; 
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 50px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1.5s ease;
+  margin: 0 40px;
 
-            
-        }
 
-        .process-title {
-            text-align: center;
-            font-size: 1.8rem;
-            color: #001f3f;
-            margin-bottom: 40px;
-            font-weight: 600;
-            
-        }
+}
 
-        .steps {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 20px;
+.process-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #001f3f;
+  margin-bottom: 40px;
+  font-weight: 600;
 
-        }
+}
 
-        .step {
-            flex: 1;
-            min-width: 200px;
-            text-align: center;
-            position: relative;
-            animation: slideIn 1s ease;
-        }
+.steps {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
 
-        .step-number {
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(135deg, #001f3f 0%, #003366 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 15px;
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: white;
-            box-shadow: 0 4px 15px rgba(0, 31, 63, 0.4);
-            transition: transform 0.3s ease;
-        }
+}
 
-        .step:hover .step-number {
-            transform: scale(1.15) rotate(360deg);
-        }
+.step {
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+  position: relative;
+  animation: slideIn 1s ease;
+}
 
-        .step h4 {
-            color: #001f3f;
-            font-size: 1.1rem;
-            margin-bottom: 10px;
-        }
+.step-number {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #001f3f 0%, #003366 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 31, 63, 0.4);
+  transition: transform 0.3s ease;
+}
 
-        .step p {
-            color: #4a5568;
-            font-size: 0.95rem;
-        }
+.step:hover .step-number {
+  transform: scale(1.15) rotate(360deg);
+}
 
-        .step::after {
-            content: '→';
-            position: absolute;
-            right: -30px;
-            top: 20px;
-            font-size: 2rem;
-            color: #001f3f;
-            font-weight: bold;
-        }
+.step h4 {
+  color: #001f3f;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
 
-        .step:last-child::after {
-            display: none;
-        }
+.step p {
+  color: #4a5568;
+  font-size: 0.95rem;
+}
 
-        
-        
+.step::after {
+  content: '→';
+  position: absolute;
+  right: -30px;
+  top: 20px;
+  font-size: 2rem;
+  color: #001f3f;
+  font-weight: bold;
+}
 
-/* ---------- CTA SECTION ---------- */
+.step:last-child::after {
+  display: none;
+}
+
+
+
+
 .cta {
   background: #001f3f;
   padding: 60px 20px;
@@ -293,7 +283,7 @@
 .modules-section {
   padding: 30px 20px;
   text-align: center;
-    margin-top: 5%;
+  margin-top: 5%;
 
 
 }
@@ -329,21 +319,21 @@
 } */
 
 .icon-circle {
-  width: auto;        /* remove fixed size */
+  width: auto;
   height: auto;
-  border-radius: 0;   /* remove circle */
+  border-radius: 0;
   display: flex;
   justify-content: center;
   align-items: center;
   margin: 0 auto 12px auto;
-  overflow: visible;  /* no clipping */
-  background: none;   /* remove background */
+  overflow: visible;
+  background: none;
 }
 
 .icon-circle img {
-  width: 120px;       /* adjust size as needed */
-  height: auto;       /* maintain aspect ratio */
-  object-fit: contain; /* prevent cropping/stretching */
+  width: 120px;
+  height: auto;
+  object-fit: contain;
 }
 
 

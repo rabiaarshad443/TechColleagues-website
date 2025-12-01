@@ -1,4 +1,3 @@
-/* GLOBAL */
 :host {
   display: block;
   background: #ffffff;
@@ -6,7 +5,6 @@
   font-family: "Inter", Arial, sans-serif;
 }
 
-/* HERO SECTION */
 .hero {
   background: linear-gradient(135deg, #001732 0%, #003d7a 100%);
   display: flex;
@@ -121,7 +119,6 @@
   background: #0c3c78;
 }
 
-/* CULTURE SECTION */
 .culture {
   padding: 80px 60px;
   text-align: center;
@@ -163,7 +160,6 @@
 }
 
 
-/* MODAL STYLING */
 .modal {
   position: fixed;
   top: 0; left: 0; right: 0; bottom: 0;
