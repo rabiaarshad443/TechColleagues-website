@@ -1,0 +1,198 @@
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero__content container">
+    <!-- <div class="hero__badge">Business Intelligence</div> -->
+    <h1 class="hero__title">Business Intelligence</h1>
+    <p class="hero__subtitle">
+      We build modern BI: governed data, elegant dashboards, and predictive
+      insights—delivered fast and adopted by everyone.
+    </p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="/contact">Request a demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section fade-in">
+  <div class="container">
+    <div class="stats">
+      <div class="stat" *ngFor="let s of Stats">
+        <div class="stat__value">{{ s.value }}</div>
+        <div class="stat__label">{{ s.label }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- highlights-section -->
+<section class="highlights-section">
+  <h2 class="section-title">Business Intelligence Highlights</h2>
+  <div class="cards-container">
+    <div class="highlight-card">
+      <img src="img/advancedata.png" alt="Data Analytics">
+      <h3>Advanced Data Analytics</h3>
+      <p>
+        Unlock actionable insights with deep data analytics that support smarter and faster decisions.
+      </p>
+    </div>
+
+    <div class="highlight-card">
+      <img src="img/dashboard.png" alt="Data Visualization">
+      <h3>Interactive Dashboards</h3>
+      <p>
+        Visualize your business performance with real-time, interactive dashboards and reports.
+      </p>
+    </div>
+
+    <div class="highlight-card">
+      <img src="img/predictiveinsights.png" alt="Predictive Insights">
+      <h3>Predictive Insights</h3>
+      <p>
+        Leverage AI-powered predictive analytics to identify trends and forecast future outcomes.
+      </p>
+    </div>
+
+    <div class="highlight-card">
+      <img src="img/ware.png" alt="Data Warehousing">
+      <h3>Data Warehousing & ETL</h3>
+      <p>
+        Consolidate data from multiple sources using efficient ETL pipelines for structured, reliable reporting.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Capabilities Section -->
+<section class="section section--light">
+  <div class="container">
+    <h2 class="section__title">What we deliver</h2>
+    <p class="section__lead">
+      A complete BI stack from data pipelines to board-ready dashboards.
+    </p>
+
+    <div class="grid grid--cards">
+      <article class="card" *ngFor="let c of capabilities">
+        <div class="card__icon">{{ c.icon }}</div>
+        <h3 class="card__title">{{ c.title }}</h3>
+        <p class="card__desc">{{ c.desc }}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Proven Outcomes -->
+<section class="outcomes-section fade-in">
+  <div class="container">
+    <h2 class="section__title">Proven outcomes</h2>
+    <p class="section__lead">Measurable impact from data-driven decisions.</p>
+
+    <div class="grid outcomes-grid">
+      <div class="outcome-card" *ngFor="let o of outcomes">
+        <div class="outcome__value">{{ o.metric }}</div>
+        <div class="outcome__title">{{ o.title }}</div>
+        <div class="outcome__detail">{{ o.detail }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Success-stories -->
+<section class="success-stories-section">
+  <div class="container">
+    <h2 class="section__title">Success Stories</h2>
+    <p class="section__lead">
+      From modernizing data pipelines to building predictive dashboards,  
+      we’ve helped enterprises transform raw data into insight that scales.
+    </p>
+
+    <div class="stories-cards">
+      <article class="story-card" *ngFor="let story of successStories">
+        <img class="story-card__image" [src]="story.image" [alt]="story.title" />
+        <h3 class="story-card__title">{{ story.title }}</h3>
+        <p class="story-card__desc">{{ story.description }}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- BI Stack Section -->
+<section class="section section--dark">
+  <div class="container">
+    <h2 class="section__title section__title--invert">Our BI stack</h2>
+    <p class="section__lead section__lead--invert">
+      Modular architecture tailored to your data landscape.
+    </p>
+
+    <div class="stack">
+      <div class="stack__lane" *ngFor="let s of stack">
+        <h4 class="stack__title">{{ s.name }}</h4>
+        <div class="stack__chips">
+          <span class="chip" *ngFor="let i of s.items">{{ i }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Implementation process -->
+<section class="section section--dark">
+  <div class="container">
+    <h2 class="section__title section__title--invert">
+      Implementation process
+    </h2>
+    <div class="timeline">
+      <div class="timeline__item" *ngFor="let p of processSteps">
+        <div class="timeline__step">{{ p.step }}</div>
+        <div class="timeline__content">
+          <div class="timeline__title">{{ p.title }}</div>
+          <div class="timeline__desc">{{ p.desc }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Client voices -->
+<section class="section section--light">
+  <div class="container">
+    <h2 class="section__title">Client voices</h2>
+    <div class="testimonials">
+      <article class="testimonial" *ngFor="let t of testimonials">
+        <p class="testimonial__quote">{{ t.quote }}</p>
+        <div class="testimonial__author">{{ t.name }}</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQs Section -->
+<section class="section section--light">
+  <div class="container">
+    <h2 class="section__title">Frequently Asked Questions</h2>
+    <div class="faqs">
+      <div class="faq" *ngFor="let f of faqs">
+        <h3 class="faq__question">{{ f.q }}</h3>
+        <p class="faq__answer">{{ f.a }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cta -->
+<section id="contact" class="cta">
+  <div class="container cta__inner">
+    <div class="cta__content">
+      <h3 class="cta__title">Ready to see your data clearly?</h3>
+      <p class="cta__desc">
+        Let’s map your KPIs and design a BI MVP in weeks, not months.
+      </p>
+    </div>
+    <a class="btn btn--primary btn--large" href="/contact">
+      Start the conversation
+    </a>
+  </div>
+</section>

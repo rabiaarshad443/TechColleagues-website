@@ -17,6 +17,7 @@ import { AiComponent } from './Component/ai/ai.component';
 import { CloudServicesComponent } from './Component/cloud-services/cloud-services.component';
 import { DevopsComponent } from './Component/devops/devops.component';
 import { DataComponent } from './Component/data/data.component';
+import { BuisnessIntelligenceComponent } from './Component/buisness-intelligence/buisness-intelligence.component';
 
 
 export const routes: Routes = [
@@ -38,4 +39,5 @@ export const routes: Routes = [
   {path: 'cloud-services', component: CloudServicesComponent},
   {path: 'devops', component: DevopsComponent},
   {path: 'data', component: DataComponent},
+  {path: 'buisness-intelligence', component: BuisnessIntelligenceComponent},
 ];
