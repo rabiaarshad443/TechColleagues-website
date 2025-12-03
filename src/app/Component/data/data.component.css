@@ -65,37 +65,24 @@
   flex-wrap: wrap;
 }
 
-.hero-buttons button {
-  padding: 16px 32px;
+.hero-btn {
+  padding: 12px 28px;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: bold;
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.3s ease;
   border: 2px solid white;
-}
-
-.hero-buttons button:first-child {
   background: white;
   color: #001f3f;
 }
 
-.hero-buttons button:first-child:hover {
+.hero-btn:hover {
   background: #f0f0f0;
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
 }
 
-.hero-buttons button:last-child {
-  background: transparent;
-  color: white;
-}
-
-.hero-buttons button:last-child:hover {
-  background: white;
-  color: #001f3f;
-  transform: translateY(-2px);
-}
 
 .stats {
   background: linear-gradient(135deg, #001f3f 0%, #003d7a 100%);

@@ -95,35 +95,13 @@
 }
 
 .tech-card {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  background-color: #fff;
-}
-
-.tech-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-}
-
-.tech-logo {
-  height: 60px;
-  width: auto;
-  transition: transform 0.3s ease;
-}
-
-.tech-card:hover .tech-logo {
-  transform: scale(1.1);
-}
-
-.text-navy {
-  color: #0b2c60 !important;
-}
-
-.tech-card {
   background: white;
   border: 2px solid #e0e6f1;
   transition: all 0.4s ease-in-out;
   cursor: pointer;
   border-radius: 15px;
+  text-align: center;
+  padding: 20px;
 }
 
 .tech-card:hover {
@@ -149,8 +127,11 @@
   filter: drop-shadow(0 4px 10px rgba(255, 255, 255, 0.4));
 }
 
-h2,
-h3 {
+.text-navy {
+  color: #0b2c60 !important;
+}
+
+h2, h3 {
   letter-spacing: 1px;
 }
 
@@ -180,13 +161,6 @@ h3 {
   margin-top: 20px;
   margin-bottom: 40px;
   padding: 0 40px;
-}
-
-@media (max-width: 768px) {
-  .tagline {
-    font-size: 1rem;
-    padding: 0 10px;
-  }
 }
 
 .cta-button {
@@ -249,4 +223,112 @@ h3 {
   row-gap: 2rem;
 }
 
+/* ------------------ RESPONSIVE MEDIA QUERIES ------------------ */
+@media (max-width: 1200px) {
+  .center-div p {
+    margin: 30px 100px;
+  }
 
+  .tech-stack h2 {
+    font-size: 2.2rem;
+  }
+
+  .tech-stack h3 {
+    font-size: 1.5rem;
+  }
+
+  .sliders-img {
+    height: 400px;
+  }
+}
+
+@media (max-width: 992px) {
+  .center-div p {
+    margin: 30px 60px;
+  }
+
+  .tech-stack h2 {
+    font-size: 2rem;
+  }
+
+  .tech-stack h3 {
+    font-size: 1.4rem;
+  }
+
+  .sliders-img {
+    height: 350px;
+  }
+
+  .cta-button {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .center-div h1 {
+    font-size: 2rem;
+  }
+
+  .center-div p {
+    margin: 20px 15px;
+    font-size: 0.95rem;
+  }
+
+  .tech-stack h2 {
+    font-size: 1.8rem;
+  }
+
+  .tech-stack h3 {
+    font-size: 1.2rem;
+  }
+
+  .sliders-img {
+    height: 300px;
+  }
+
+  .cta-button {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+
+  .tagline {
+    font-size: 0.95rem;
+    padding: 0 10px;
+  }
+
+  .tech-card {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .center-div h1 {
+    font-size: 1.5rem;
+  }
+
+  .tech-stack h2 {
+    font-size: 1.5rem;
+  }
+
+  .tech-stack h3 {
+    font-size: 1.1rem;
+  }
+
+  .cta-button {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+
+  .sliders-img {
+    height: 250px;
+  }
+
+  .center-div p {
+    font-size: 0.9rem;
+  }
+
+  .tech-card {
+    padding: 10px;
+  }
+}

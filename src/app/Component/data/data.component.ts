@@ -128,7 +128,11 @@ export class DataComponent {
   }
 ];
 
-
-
+scrollToJobs() {
+  const section = document.getElementById('servicesSection');
+  if (section) {
+    section.scrollIntoView({ behavior: 'smooth' });
+  }
+}
 
 }
