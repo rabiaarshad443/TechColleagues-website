@@ -26,5 +26,5 @@ jobs:
       azure_static_web_apps_api_token: $(AZURE_STATIC_WEB_APPS_API_TOKEN_ICY_GRASS_0E68B0E1E)
 
       # 👇 PATHS YOU MUST SET
-      app_location: "TechColleaguesWebsiteAngular/TechColleaguesWebsite"  
+      app_location: "TechColleaguesWebsite"  
       output_location: "dist/my-angular-app"  # depends on angular.json
