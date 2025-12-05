@@ -1,1 +1,98 @@
-<p>ai works</p>
+<div class="page">
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>{{ pageTitle }}</h1>
+      <p>{{ pageSubtitle }}</p>
+      <div class="hero-decoration">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- AI Workflow Flowchart -->
+  <section class="flowchart-section">
+    <h2>{{ aiWorkflow.title }}</h2>
+    <div class="flowchart">
+      <div class="flow-step" *ngFor="let step of aiWorkflow.steps; let i = index">
+        <div class="step-icon">{{ step.icon }}</div>
+        <div class="step-name">{{ step.name }}</div>
+        <div class="arrow" *ngIf="i < aiWorkflow.steps.length - 1">→</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content Sections -->
+  <section class="cards-container">
+    <h2 class="cards-title">AI Technologies & Applications</h2>
+    <div class="cards-grid">
+      <div class="card" *ngFor="let sec of sections">
+        <div class="card-icon">{{ sec.image }}</div>
+        <h3 class="card-title">{{ sec.title }}</h3>
+        <p class="card-content">{{ sec.content }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Types Mindmap -->
+  <section class="mindmap-section">
+    <h2>{{ aiTypes.title }}</h2>
+    <div class="mindmap">
+      <div class="mindmap-center">
+        <div class="center-node">AI</div>
+      </div>
+      <div class="mindmap-branches">
+        <div class="branch" *ngFor="let category of aiTypes.categories">
+          <div class="branch-line"></div>
+          <div class="branch-node">
+            <div class="node-icon">{{ category.icon }}</div>
+            <div class="node-title">{{ category.name }}</div>
+            <div class="node-desc">{{ category.description }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Visual Showcase Section -->
+<section class="visual-showcase">
+  <h2>AI in Action</h2>
+  <div class="showcase-grid">
+
+    <div class="showcase-item">
+      <div class="showcase-image">
+        <img src="img/chatbot.png" alt="Chatbots & Virtual Assistants" />
+      </div>
+      <h3>Chatbots & Virtual Assistants</h3>
+      <p>AI-powered conversational interfaces that understand and respond to human queries naturally.</p>
+    </div>
+
+    <div class="showcase-item">
+      <div class="showcase-image">
+        <img src="img/imgrecognization.png" alt="Image Recognition" />
+      </div>
+      <h3>Image Recognition</h3>
+      <p>Computer vision systems that identify objects, faces, and patterns in visual data with high accuracy.</p>
+    </div>
+
+    <div class="showcase-item">
+      <div class="showcase-image">
+        <img src="img/predictive.png" alt="Predictive Analytics" />
+      </div>
+      <h3>Predictive Analytics</h3>
+      <p>Machine learning models that forecast trends, behaviors, and outcomes based on historical data.</p>
+    </div>
+
+    <div class="showcase-item">
+      <div class="showcase-image">
+        <img src="img/robotics.png" alt="Robotics" />
+      </div>
+      <h3>Robotics</h3>
+      <p>Intelligent machines that perform complex tasks autonomously in manufacturing, healthcare, and more.</p>
+    </div>
+
+  </div>
+</section>
+</div>
