@@ -27,5 +27,5 @@ jobs:
       azure_static_web_apps_api_token: $(techcolleagues_deployment_token)
 
       # 👇 PATHS YOU MUST SET
-      app_location: "TechColleaguesWebsite"  
+      app_location: "/"  
       output_location: "dist/my-angular-app"  # depends on angular.json
