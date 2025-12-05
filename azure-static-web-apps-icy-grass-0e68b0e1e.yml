@@ -17,7 +17,8 @@ jobs:
     name: Default
     demands:
       - agent.name -equals TechColleaguesAzureLinuxSelfAgent2
-
+  variables:
+  - group: Tech Colleagues Website
   steps:
   - checkout: self
 
