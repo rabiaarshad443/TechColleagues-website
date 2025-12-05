@@ -37,7 +37,7 @@
 /* Image */
 .team-img {
   width: 100%;
-  height: 200px;
+  height: 250px;
   object-fit: cover;
   object-position: 50% 15%;
   border-bottom: 1px solid #eee;
@@ -79,8 +79,6 @@
 .social-icons a:hover {
   color: #0d6efd;
 }
-
-/* ------------------ RESPONSIVE ADJUSTMENTS ------------------ */
 
 /* Tablets */
 @media (max-width: 992px) {

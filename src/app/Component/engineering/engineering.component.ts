@@ -15,17 +15,22 @@ interface Technology {
 }
 
 interface Benefit {
-  icon: string;
+  image: string;
   title: string;
   description: string;
 }
 
 interface SuccessStory {
-  industry: string;
   title: string;
-  challenge: string;
-  results: { value: string; label: string; }[];
+  problem: string;
+  process: string;
+  result: string;
+  beforeImage: string;
+  afterImage: string;
+  link: string;
+  logo: string; 
 }
+
 
 @Component({
   selector: 'app-engineering',
@@ -34,7 +39,7 @@ interface SuccessStory {
   styleUrl: './engineering.component.css'
 })
 export class EngineeringComponent {
-services: Service[] = [
+  services: Service[] = [
     {
       icon: '🤖',
       title: 'Machine Learning Solutions',
@@ -104,24 +109,62 @@ services: Service[] = [
   ];
 
   technologies: Technology[] = [
-    { name: 'TensorFlow', category: 'ML Frameworks' },
-    { name: 'PyTorch', category: 'ML Frameworks' },
-    { name: 'Scikit-learn', category: 'ML Frameworks' },
-    { name: 'Keras', category: 'ML Frameworks' },
-    { name: 'Python', category: 'Languages' },
-    { name: 'R', category: 'Languages' },
-    { name: 'Julia', category: 'Languages' },
-    { name: 'AWS SageMaker', category: 'Cloud Platforms' },
-    { name: 'Azure ML', category: 'Cloud Platforms' },
-    { name: 'Google Cloud AI', category: 'Cloud Platforms' },
-    { name: 'Vertex AI', category: 'Cloud Platforms' },
-    { name: 'Docker', category: 'DevOps' },
-    { name: 'Kubernetes', category: 'DevOps' },
-    { name: 'MLflow', category: 'DevOps' },
-    { name: 'Apache Spark', category: 'Big Data' },
-    { name: 'Apache Kafka', category: 'Big Data' },
-    { name: 'Hadoop', category: 'Big Data' }
+    // AI Engineering
+    { name: 'Python', category: 'AI Engineering' },
+    { name: 'Machine Learning', category: 'AI Engineering' },
+    { name: 'LLMs', category: 'AI Engineering' },
+    { name: 'RAG', category: 'AI Engineering' },
+    { name: 'Fine Tuning', category: 'AI Engineering' },
+    { name: 'Generative AI', category: 'AI Engineering' },
+    { name: 'AI Chatbots', category: 'AI Engineering' },
+
+    // Backend Engineering
+    { name: '.NET Core', category: 'Backend Engineering' },
+    { name: 'ASP.NET Core', category: 'Backend Engineering' },
+    { name: 'Web APIs', category: 'Backend Engineering' },
+    { name: 'Microservices', category: 'Backend Engineering' },
+    { name: 'Node.js', category: 'Backend Engineering' },
+    { name: 'FAST Python', category: 'Backend Engineering' },
+    { name: 'SQL', category: 'Backend Engineering' },
+
+    // Frontend Engineering
+    { name: 'Angular', category: 'Frontend Engineering' },
+    { name: 'React', category: 'Frontend Engineering' },
+    { name: 'TypeScript', category: 'Frontend Engineering' },
+    { name: 'HTML / CSS', category: 'Frontend Engineering' },
+
+    // QA & Testing
+    { name: 'Manual QA', category: 'QA & Testing' },
+    { name: 'Selenium Automation', category: 'QA & Testing' },
+    { name: 'Playwright', category: 'QA & Testing' },
+    { name: 'Postman API Testing', category: 'QA & Testing' },
+
+    // DevOPS & Cloud
+    { name: 'Azure DevOps', category: 'DevOPS & Cloud' },
+    { name: 'CI / CD Pipelines', category: 'DevOPS & Cloud' },
+    { name: 'Docker', category: 'DevOPS & Cloud' },
+    { name: 'Kubernetes', category: 'DevOPS & Cloud' },
+
+    // Mobile App Development
+    { name: '.NET MAUI', category: 'Mobile App Development' },
+    { name: 'Xamarin (Legacy)', category: 'Mobile App Development' },
+    { name: 'Android / iOS', category: 'Mobile App Development' },
+
+    // UI / UX Design
+    { name: 'Figma', category: 'UI/UX Design' },
+    { name: 'Wireframing', category: 'UI/UX Design' },
+    { name: 'Prototyping', category: 'UI/UX Design' },
+    { name: 'Adobe Illustrator', category: 'UI/UX Design' },
+
+    // Desktop Development
+    { name: 'WPF', category: 'Desktop Development' },
+    { name: 'WinForms', category: 'Desktop Development' },
+    { name: 'MVVM', category: 'Desktop Development' },
+    { name: 'PRISM', category: 'Desktop Development' },
+    { name: 'UWP', category: 'Desktop Development' },
+    { name: 'WINRT', category: 'Desktop Development' }
   ];
+
 
   processSteps = [
     {
@@ -151,70 +194,61 @@ services: Service[] = [
   ];
 
   benefits: Benefit[] = [
-    {
-      icon: '🎯',
-      title: 'Domain Expertise',
-      description: 'Our team consists of certified AI engineers and data scientists with proven track records across multiple industries.'
-    },
-    {
-      icon: '🚀',
-      title: 'Rapid Deployment',
-      description: 'Agile methodologies and modern DevOps practices enable us to deliver production-ready solutions faster.'
-    },
-    {
-      icon: '🔒',
-      title: 'Security First',
-      description: 'Enterprise-grade security, data encryption, and compliance with GDPR, HIPAA, and industry standards.'
-    },
-    {
-      icon: '💰',
-      title: 'Cost-Effective',
-      description: 'Optimized solutions that maximize ROI while minimizing infrastructure and operational costs.'
-    },
-    {
-      icon: '🤝',
-      title: 'Dedicated Support',
-      description: '24/7 technical support and dedicated account managers to ensure your success at every stage.'
-    },
-    {
-      icon: '📈',
-      title: 'Scalable Solutions',
-      description: 'Architecture designed to scale seamlessly as your business grows and data volumes increase.'
-    }
-  ];
+  {
+    image: 'img/domain.png',
+    title: 'Domain Expertise',
+    description: 'Our team consists of highly certified AI engineers and experienced data scientists with proven track records across multiple industries. We ensure deep understanding of your business needs to deliver precise solutions.'
+  },
+  {
+    image: 'img/deployment.png',
+    title: 'Rapid Deployment',
+    description: 'Agile methodologies and modern DevOps practices enable us to deliver production-ready, high-quality solutions faster and more efficiently. We reduce time-to-market while maintaining exceptional quality.'
+  },
+  {
+    image: 'img/security.png',
+    title: 'Security First',
+    description: 'Enterprise-grade security, robust data encryption, and full compliance with GDPR, HIPAA, and industry-leading standards ensure peace of mind. We prioritize data protection at every stage of the project.'
+  },
+  {
+    image: 'img/cost.png',
+    title: 'Cost-Effective',
+    description: 'Optimized solutions that maximize ROI while minimizing infrastructure, operational, and maintenance costs for your business. We help you achieve more with less budget and resources.'
+  },
+  {
+    image: 'img/support.png',
+    title: 'Dedicated Support',
+    description: '24/7 technical support and dedicated account managers are always available to ensure your success at every stage of implementation. Our team is proactive and responsive to all your queries.'
+  },
+  {
+    image: 'img/scalable.png',
+    title: 'Scalable Solutions',
+    description: 'Our architecture is designed to scale seamlessly as your business grows and data volumes and user demands increase over time. We build solutions that evolve with your company’s future needs.'
+  }
+];
 
-  successStories: SuccessStory[] = [
-    {
-      industry: 'E-Commerce',
-      title: 'AI-Powered Recommendation Engine',
-      challenge: 'Built a personalized product recommendation system for a major retail platform to increase customer engagement and sales.',
-      results: [
-        { value: '35%', label: 'Increase in Sales' },
-        { value: '2.5x', label: 'Higher Engagement' },
-        { value: '28%', label: 'Better Retention' }
-      ]
-    },
-    {
-      industry: 'Healthcare',
-      title: 'Medical Image Analysis System',
-      challenge: 'Developed a computer vision solution for early disease detection through medical imaging analysis.',
-      results: [
-        { value: '94%', label: 'Accuracy Rate' },
-        { value: '60%', label: 'Faster Diagnosis' },
-        { value: '100K+', label: 'Scans Processed' }
-      ]
-    },
-    {
-      industry: 'Finance',
-      title: 'Fraud Detection Platform',
-      challenge: 'Created a real-time fraud detection system using machine learning to identify suspicious transactions.',
-      results: [
-        { value: '89%', label: 'Fraud Detection' },
-        { value: '$2M+', label: 'Saved Annually' },
-        { value: '0.1%', label: 'False Positives' }
-      ]
-    }
-  ];
+successStories: SuccessStory[] = [
+  {
+    title: 'Salemobilizer.com',
+    problem: 'Customer has to physically visit the store',
+    process: 'Customer can place orders online',
+    result: 'Increase Sales 30% - Customer Retention - Decreased Display Cost',
+    beforeImage: 'assets/images/ecommerce-before.png',
+    afterImage: 'assets/images/ecommerce-after.png',
+    link: 'https://salemobilizer.com',
+    logo: 'img/salemobilizer.png'
+  },
+  {
+    title: 'AccountsMobilizer.com',
+    problem: 'Unable to handle institute properly',
+    process: 'Double entry system implementation, improved workflow',
+    result: 'Better management',
+    beforeImage: 'assets/images/education-before.png',
+    afterImage: 'assets/images/education-after.png',
+    link: 'https://accountsmobilizer.com',
+    logo: 'img/accountsmobilizer.png'
+  }
+];
+
 
   getTechCategories(): string[] {
     return [...new Set(this.technologies.map(tech => tech.category))];

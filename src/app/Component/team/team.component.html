@@ -10,8 +10,11 @@
             <p class="role">{{ member.role }}</p>
             <p class="desc">{{ member.description }}</p>
             <div class="social-icons">
-              <!-- Safe navigation operator and *ngIf to avoid undefined errors -->
-              <a *ngIf="member.social?.linkedin" [href]="member.social.linkedin" target="_blank">
+              <a
+                *ngIf="member.social.linkedin"
+                [href]="member.social.linkedin"
+                target="_blank"
+              >
                 <i class="bi bi-linkedin"></i>
               </a>
             </div>

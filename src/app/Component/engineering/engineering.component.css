@@ -1,15 +1,15 @@
 .ai-enabled-engineering-page {
   text-align: center;
-  background-color: #ffffff; 
-  color: #1a1a1a; 
+  background-color: #ffffff;
+  color: #1a1a1a;
   font-family: 'Segoe UI', Arial, sans-serif;
-  padding: 60px 20px; 
+  padding: 60px 20px;
 }
 
 .ai-enabled-engineering-page h1,
 .ai-enabled-engineering-page h2,
 .ai-enabled-engineering-page h3 {
-  color:  #0b1d51; 
+  color: #0b1d51;
   margin-bottom: 20px;
   font-weight: 600;
 }
@@ -23,402 +23,547 @@
 
 
 .ai-services-page {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    .hero {
-      background: #0b1d51;
-      color: white;
-      padding: 80px 0;
-      text-align: center;
-    }
-
-    .hero-title {
-      font-size: 3rem;
-      font-weight: 700;
-      margin-bottom: 20px;
-      animation: fadeInUp 0.8s ease;
-    }
-
-    .hero-subtitle {
-      font-size: 1.3rem;
-      margin-bottom: 50px;
-      opacity: 0.95;
-      animation: fadeInUp 0.8s ease 0.2s backwards;
-    }
-
-    .hero-stats {
-      display: flex;
-      justify-content: center;
-      gap: 60px;
-      flex-wrap: wrap;
-      animation: fadeInUp 0.8s ease 0.4s backwards;
-    }
-
-    .stat {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .stat-number {
-      font-size: 2.5rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .stat-label {
-      font-size: 0.9rem;
-      opacity: 0.9;
-    }
-
-    .services {
-      padding: 80px 0;
-      background: #f8f9fa;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 2.5rem;
-      margin-bottom: 50px;
-      color:  #0b1d51;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 30px;
-    }
-
-    .service-card {
-      background: white;
-      padding: 40px 30px;
-      border-radius: 12px;
-      box-shadow: 0 4px 6px  #0b1d51;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .service-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 12px 24px  #0b1d51;
-    }
-
-    .service-icon {
-      font-size: 3rem;
-      margin-bottom: 20px;
-    }
-
-    .service-title {
-      font-size: 1.5rem;
-      margin-bottom: 15px;
-      color:  #0b1d51;
-    }
-
-    .service-description {
-      color:  #0b1d51;
-      margin-bottom: 20px;
-      line-height: 1.6;
-    }
-
-    .service-features {
-      list-style: none;
-      padding: 0;
-    }
-
-    .service-features li {
-      padding: 8px 0;
-      color:  #0b1d51;
-      position: relative;
-      padding-left: 25px;
-    }
-
-    .service-features li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color:  #0b1d51;
-      font-weight: bold;
-    }
-
-    .technologies {
-      padding: 80px 0;
-      background: white;
-    }
-
-    .tech-categories {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 40px;
-    }
-
-    .tech-category-title {
-      font-size: 1.3rem;
-      margin-bottom: 20px;
-      color:  #0b1d51;
-      border-bottom: 3px solid  #0b1d51;
-      padding-bottom: 10px;
-    }
-
-    .tech-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .tech-tag {
-      background: #edf2f7;
-      padding: 8px 16px;
-      border-radius: 20px;
-      font-size: 0.9rem;
-      color:  #0b1d51;
-      transition: all 0.3s ease;
-    }
-
-    .tech-tag:hover {
-      background:  #0b1d51;
-      color: white;
-      transform: scale(1.05);
-    }
-
-    .process {
-      padding: 80px 0;
-      background: #f8f9fa;
-    }
-
-    .process-steps {
-      display: grid;
-      gap: 30px;
-      max-width: 800px;
-      margin: 0 auto;
-    }
-
-    .process-step {
-      display: flex;
-      gap: 25px;
-      align-items: flex-start;
-    }
-
-    .step-number {
-      min-width: 60px;
-      height: 60px;
-      background:  #0b1d51;
-      color: white;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.5rem;
-      font-weight: 700;
-    }
-
-    .step-content {
-      flex: 1;
-    }
-
-    .step-title {
-      font-size: 1.3rem;
-      margin-bottom: 10px;
-      color:  #0b1d51;
-    }
-
-    .step-description {
-      color:  #0b1d51;
-      line-height: 1.6;
-    }
-
-    .cta {
-      padding: 80px 0;
-      background:  #0b1d51;
-      color: white;
-      text-align: center;
-    }
-
-    .cta-title {
-      font-size: 2.5rem;
-      margin-bottom: 20px;
-    }
-
-    .cta-description {
-      font-size: 1.2rem;
-      margin-bottom: 40px;
-      opacity: 0.95;
-    }
-
-    .cta-button {
-      background: white;
-      color:  #0b1d51;
-      border: none;
-      padding: 18px 45px;
-      font-size: 1.1rem;
-      font-weight: 600;
-      border-radius: 50px;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 15px  #0b1d51;
-    }
-
-    .cta-button:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 25px  #0b1d51;
-    }
-
-    .why-choose-us {
-      padding: 80px 0;
-      background: white;
-    }
-
-    .benefits-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 30px;
-    }
-
-    .benefit-card {
-      text-align: center;
-      padding: 30px 20px;
-      transition: transform 0.3s ease;
-    }
-
-    .benefit-card:hover {
-      transform: translateY(-5px);
-    }
-
-    .benefit-icon {
-      font-size: 3.5rem;
-      margin-bottom: 20px;
-    }
-
-    .benefit-title {
-      font-size: 1.3rem;
-      margin-bottom: 15px;
-      color: #0b1f3f;
-      font-weight: 600;
-    }
-
-    .benefit-description {
-      color: #0b1f3f;
-      line-height: 1.6;
-    }
-
-    .success-stories {
-      padding: 80px 0;
-      background: #f8f9fa;
-    }
-
-    .stories-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 30px;
-    }
-
-    .story-card {
-      background: white;
-      padding: 35px;
-      border-radius: 12px;
-      box-shadow: 0 4px 6px #0b1f3f;
-      transition: all 0.3s ease;
-    }
-
-    .story-card:hover {
-      box-shadow: 0 12px 24px #0b1f3f;
-      transform: translateY(-5px);
-    }
-
-    .story-header {
-      margin-bottom: 20px;
-    }
-
-    .story-industry {
-      display: inline-block;
-      background: #0b1f3f;
-      color: white;
-      padding: 6px 16px;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 15px;
-    }
-
-    .story-title {
-      font-size: 1.4rem;
-      color: #0b1f3f;
-      margin-top: 10px;
-      margin-bottom: 0;
-    }
-
-    .story-challenge {
-      color: #0b1f3f;
-      line-height: 1.6;
-      margin-bottom: 25px;
-    }
-
-    .story-results {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      border-top: 2px solid #e2e8f0;
-      padding-top: 20px;
-    }
-
-    .story-result {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      min-width: 80px;
-    }
-
-    .result-value {
-      font-size: 1.8rem;
-      font-weight: 700;
-      color: #0b1f3f;
-      margin-bottom: 5px;
-    }
-
-    .result-label {
-      font-size: 0.85rem;
-      color: #0b1f3f;
-    }
-
-    @keyframes fadeInUp {
-      from {
-        opacity: 0;
-        transform: translateY(30px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @media (max-width: 768px) {
-      .hero-title {
-        font-size: 2rem;
-      }
-
-      .hero-subtitle {
-        font-size: 1rem;
-      }
-
-      .hero-stats {
-        gap: 30px;
-      }
-
-      .services-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .process-step {
-        flex-direction: column;
-      }
-
-      .cta-title {
-        font-size: 1.8rem;
-      }}
-
-
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hero {
+  background: #0b1d51;
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  animation: fadeInUp 0.8s ease;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 50px;
+  opacity: 0.95;
+  animation: fadeInUp 0.8s ease 0.2s backwards;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  animation: fadeInUp 0.8s ease 0.4s backwards;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+
+.services {
+  padding: 70px 0 50px 0;
+  background: #f8f9fa;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 40px;
+  color: #0b1d51;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px #0b1d51;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 22px #0b1d51;
+}
+
+.service-icon {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+}
+
+.service-title {
+  font-size: 1.3rem;
+  color: #0b1d51;
+  margin-bottom: 10px;
+}
+
+.service-description {
+  color: #0b1d51;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.service-features {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  text-align: left;
+  max-width: 200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.service-features li {
+  padding: 6px 0;
+  font-size: 0.9rem;
+  padding-left: 22px;
+  color: #0b1d51;
+  position: relative;
+}
+
+.service-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+  color: #0b1d51;
+}
+
+.technologies {
+  padding: 70px 0;
+  background: #f5f7fa;
+}
+
+.tech-categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.tech-category {
+  background: #ffffffd9;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e2e6ef;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(3px);
+  transition: 0.3s ease;
+}
+
+.tech-category:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.10);
+}
+
+.tech-category-title {
+  font-size: 1.35rem;
+  color: #0b1d51;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tech-tag {
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  background: linear-gradient(to right, #0b1d51, #3a4f8a);
+  color: white;
+  transition: 0.3s;
+}
+
+.tech-tag:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.process {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.process-steps {
+  display: grid;
+  gap: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.process-step {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.step-number {
+  min-width: 60px;
+  height: 60px;
+  background: #0b1d51;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #0b1d51;
+  font-weight: bold;
+}
+
+.step-description {
+  color: #0b1d51;
+  line-height: 1.4;
+}
+
+
+.why-choose-us {
+  padding: 40px 0;
+  background: #f5f7fa;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #0b1f3f;
+  font-weight: bold;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.benefit-card {
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 310px;
+}
+
+
+.benefit-icon {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.benefit-content {
+  padding: 15px 20px;
+  flex: 1;
+  text-align: left;
+}
+
+
+.benefit-title {
+  font-size: 1.1rem;
+  margin: 8px 0 6px 0;
+  color: #0b1f3f;
+  font-weight: bold;
+  text-align: center;
+
+}
+
+.benefit-description {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: black;
+  text-align: center;
+}
+
+
+.success-stories {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.story-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px #0b1f3f;
+  transition: all 0.3s ease;
+}
+
+.story-card:hover {
+  box-shadow: 0 12px 24px #0b1f3f;
+  transform: translateY(-5px);
+}
+
+.story-header {
+  margin-bottom: 15px;
+}
+
+.story-logo {
+  width: 120px;
+  height: auto;
+  text-align: left;
+}
+
+
+.story-title {
+  font-size: 1.3rem;
+  color: #0b1f3f;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+.story-images {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.story-image {
+  flex: 1;
+  text-align: center;
+}
+
+.story-image h4 {
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+  color: #0b1f3f;
+}
+
+.story-image img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.story-problem,
+.story-process,
+.story-result {
+  color: #0b1f3f;
+  line-height: 1.5;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.story-link a {
+  color: #0b1f3f;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-stats {
+    gap: 30px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-step {
+    flex-direction: column;
+  }
+
+  .cta-title {
+    font-size: 1.8rem;
+  }
+}
+
+.cta {
+  padding: 80px 0;
+  background: #0b1d51;
+  color: white;
+  text-align: center;
+}
+
+.cta-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.cta-description {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  opacity: 0.95;
+}
+
+.cta-button {
+  background: white;
+  color: #0b1d51;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px #0b1d51;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #0b1d51;
+}
+
+/* =========================
+   Mobile Responsiveness
+========================= */
+@media (max-width: 480px) {
+  /* Hero section */
+  .hero-title {
+    font-size: 1.6rem;
+    line-height: 1.3;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+  }
+
+  /* Services & Tech Categories */
+  .services-grid,
+  .tech-categories,
+  .stories-grid,
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  /* Cards adjustments */
+  .service-card,
+  .tech-category,
+  .story-card,
+  .benefit-card {
+    padding: 15px;
+    text-align: center;
+  }
+
+  /* Process steps */
+  .process-step {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .step-number {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+
+  .step-title {
+    font-size: 1rem;
+  }
+
+  .step-description {
+    font-size: 0.9rem;
+  }
+
+  /* Story & Benefit images */
+  .story-image img,
+  .benefit-icon {
+    width: 100%;
+    height: auto;
+  }
+
+  .story-image h4 {
+    font-size: 0.8rem;
+  }
+
+  /* CTA section */
+  .cta-title {
+    font-size: 1.5rem;
+  }
+
+  .cta-description {
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+  }
+
+  .cta-button {
+    padding: 10px 25px;
+    font-size: 1rem;
+  }
+
+  /* Reduce global section padding */
+  .ai-enabled-engineering-page,
+  .services,
+  .technologies,
+  .process,
+  .success-stories,
+  .why-choose-us,
+  .cta {
+    padding: 40px 15px;
+  }
+}

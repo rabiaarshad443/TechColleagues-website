@@ -86,7 +86,7 @@ export class TeamComponent {
     {
       name: 'Mati ur Rehman',
       role: 'Backend Developer',
-      image: 'img/mati.png',
+      image: 'img/matii.png',
       description: 'Backend Developer specializing in .NET, C#, scalable APIs, server-side applications, and cloud solutions.',
       social: {
         linkedin: '',
