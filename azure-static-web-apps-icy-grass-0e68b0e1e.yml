@@ -28,5 +28,5 @@ jobs:
 
       # 👇 PATHS YOU MUST SET
       app_location: "/"  
-      output_location: "dist/my-angular-app"  # depends on angular.json
+      output_location: "dist/my-angular-app/browser"  # depends on angular.json
       build_timeout_in_minutes: 60
