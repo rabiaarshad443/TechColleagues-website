@@ -42,13 +42,6 @@ export class ContactComponent {
     { value: 'other', text: 'Others' }
   ];
 
-  values = [
-    { title: 'Ingenious', description: 'We are relentless in seeking new, more ingenious ways of solving problems.' },
-    { title: 'Empowering', description: 'We empower colleagues and clients to succeed.' },
-    { title: 'Accountable', description: 'We take ownership of problems and are accountable for success.' },
-    { title: 'Energizing', description: 'We inject energy, positivity and inspiration into everything we do.' },
-    { title: 'Courageous', description: 'We tackle challenges with tenacity and resourcefulness.' }
-  ];
 
   // Calendar data
   currentMonth = new Date(2025, 10); // November 2025

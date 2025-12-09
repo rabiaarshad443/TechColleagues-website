@@ -21,40 +21,6 @@
   color: #1a237e;
 }
 
-.value-card {
-  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
-  border: 2px solid #001f3f; /* navy outline */
-  border-radius: 12px;
-  padding: 20px;
-  background: #ffffff;
-}
-
-.value-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0, 31, 77, 0.2); /* subtle navy shadow */
-  border-color: #002d6b; /* darker navy on hover */
-  background: linear-gradient(145deg, #002d6b, #001f4d);
-  color: #fff;
-}
-
-.value-card h3 {
-  color: #001f3f;
-  transition: color 0.3s;
-}
-
-.value-card p {
-  color: #333;
-  transition: color 0.3s;
-}
-
-.value-card:hover h3 {
-  color: #fff;
-}
-
-.value-card:hover p {
-  color: #f1f1f1;
-}
-
 .booking-modal-overlay {
   position: fixed;
   top: 0;

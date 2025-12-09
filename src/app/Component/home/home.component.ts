@@ -32,7 +32,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
 
   images = [
     '/img/office6.webp',
-    '/img/office5.webp',
+    '/img/office4.webp',
     '/img/office7.webp',
   ];
 
