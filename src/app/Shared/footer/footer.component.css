@@ -2,26 +2,29 @@
   background: linear-gradient(160deg, #001b40, #0037a0);
   margin-top: 70px;
   box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.25);
-  padding-top: 50px;
-  padding-bottom: 20px;
+  padding: 50px 20px 20px 20px;
   overflow: hidden;
   position: relative;
+  color: #b7ccff;
+  font-family: Arial, sans-serif;
 }
 
-/* Logo */
+/* Footer Logo */
 .footer-logo {
   width: 95px;
   height: 55px;
   margin-bottom: 4%;
   padding: 4px;
+  display: block;
 }
 
-/* Text */
+/* Footer Intro Text */
 .footer-intro {
   max-width: 480px;
   font-size: 13px;
   line-height: 1.5;
   color: #dbe3ff;
+  margin-bottom: 20px;
 }
 
 /* Headings */
@@ -29,6 +32,7 @@
   font-weight: 600;
   color: #ffffff;
   margin-bottom: 12px;
+  text-align: left;
 }
 
 .modern-footer h6::after {
@@ -52,7 +56,7 @@
   color: #00d8ff;
 }
 
-/* Social */
+/* Social Links */
 .social-links a {
   color: #cfdcff;
   font-size: 16px;
@@ -64,7 +68,7 @@
   color: #00bfff;
 }
 
-/* Email */
+/* Email Text */
 .email {
   color: #b0c9ff;
   font-size: 13px;
@@ -75,11 +79,13 @@
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   padding-top: 10px;
   color: #b7ccff;
+  text-align: center;
+  font-size: 13px;
+  margin-top: 20px;
 }
 
-/* ------------------ RESPONSIVE MEDIA QUERIES ------------------ */
 
-/* Tablets */
+/* Large Tablets / Small Desktops */
 @media (max-width: 992px) {
   .footer-logo {
     width: 80px;
@@ -90,20 +96,28 @@
   .footer-intro {
     max-width: 360px;
     font-size: 12px;
+    margin: 0 auto 15px auto;
+    text-align: center;
   }
 
   .social-links a {
     font-size: 14px;
     margin-right: 8px;
   }
+
+  .modern-footer h6 {
+    text-align: center;
+  }
+
+  .modern-footer h6::after {
+    margin: 5px auto 0 auto;
+  }
 }
 
-/* Small tablets / large mobiles */
+/* Small Tablets / Large Mobiles */
 @media (max-width: 768px) {
   .modern-footer {
-    padding-top: 40px;
-    padding-bottom: 15px;
-    text-align: center;
+    padding: 40px 15px 15px 15px;
   }
 
   .footer-logo {
@@ -114,26 +128,24 @@
 
   .footer-intro {
     max-width: 90%;
-    margin: 0 auto 20px auto;
     font-size: 12px;
     line-height: 1.4;
+    margin: 0 auto 15px auto;
+    text-align: center;
   }
 
   .social-links {
     margin-bottom: 15px;
+    text-align: center;
   }
 
   .social-links a {
     font-size: 14px;
-    margin: 0 5px;
-  }
-
-  .modern-footer h6::after {
-    margin: 5px auto 0 auto;
+    margin: 0 6px;
   }
 }
 
-/* Mobile */
+/* Mobile Devices */
 @media (max-width: 576px) {
   .footer-logo {
     width: 60px;
@@ -143,7 +155,7 @@
   .footer-intro {
     font-size: 11px;
     line-height: 1.3;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
   }
 
   .social-links a {
@@ -157,5 +169,6 @@
 
   .footer-bottom {
     font-size: 11px;
+    padding-top: 8px;
   }
 }

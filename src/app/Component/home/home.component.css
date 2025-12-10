@@ -331,3 +331,58 @@ h2, h3 {
     padding: 10px;
   }
 }
+
+
+/* Fix text margin on very small screens */
+@media (max-width: 576px) {
+  .center-div p {
+    margin: 15px !important;
+    font-size: 0.85rem !important;
+  }
+
+  .center-div h1 {
+    font-size: 1.3rem !important;
+  }
+
+  .center-div button {
+    padding: 8px 18px !important;
+    font-size: 0.85rem !important;
+  }
+
+  .navbar-toggler {
+    display: none !important;
+  }
+
+  .move-btn {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    left: 10px !important;
+    right: 10px !important;
+  }
+
+  .sliders-img {
+    height: 220px !important;
+  }
+
+  .col-12.col-sm-4.col-md-4 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
+
+  .testimonial-item .col-md-8,
+  .testimonial-item .col-md-4 {
+    text-align: center !important;
+  }
+
+  .testimonial-container {
+    padding: 20px !important;
+  }
+
+  .tech-card {
+    padding: 12px !important;
+  }
+}
