@@ -40,4 +40,6 @@ export const routes: Routes = [
   {path: 'devops', component: DevopsComponent},
   {path: 'data', component: DataComponent},
   {path: 'buisness-intelligence', component: BuisnessIntelligenceComponent},
+  { path: '**', redirectTo: '', pathMatch: 'full' },
+
 ];
