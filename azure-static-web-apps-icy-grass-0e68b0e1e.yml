@@ -14,7 +14,7 @@ jobs:
 - job: build_and_deploy_job
   displayName: Build and Deploy Job
   pool:
-    name: Default
+    vmImage: 'ubuntu-latest'
     demands:
       - agent.name -equals TechColleaguesAzureLinuxSelfAgent2
   variables:
