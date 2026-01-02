@@ -13,37 +13,20 @@ trigger:
 jobs:
 - job: build_and_deploy_job
   displayName: Build and Deploy Job
-  timeoutInMinutes: 150   # Job level timeout
-
   pool:
     name: Default
     demands:
       - agent.name -equals TechColleaguesAzureLinuxSelfAgent2
-
   variables:
   - group: Tech Colleagues Website
-
   steps:
   - checkout: self
 
-  # ✅ NPM Cache (speed up self-hosted agent)
-  - task: Cache@2
-    inputs:
-      key: 'npm | "$(Agent.OS)" | package-lock.json'
-      restoreKeys: |
-        npm | "$(Agent.OS)"
-      path: ~/.npm
-
-  # ✅ Install dependencies & build Angular (manual build)
-  - script: |
-      npm ci
-      npm run build
-    displayName: 'Install & Build Angular'
-
-  # ✅ Deploy only (skip build inside AzureStaticWebApp task)
   - task: AzureStaticWebApp@0
     inputs:
       azure_static_web_apps_api_token: $(techcolleagues_deployment_token)
+
+      # 👇 PATHS YOU MUST SET
       app_location: "/"  
-      output_location: "dist/my-angular-app/browser"
-      skip_app_build: true  # THIS IS THE KEY
+      output_location: "dist/my-angular-app/browser"  # depends on angular.json
+      build_timeout_in_minutes: 120
