@@ -4,7 +4,7 @@
 }
 
 .hero {
-  background: #001f3f;
+  background: #3758a7;
   color: white;
   padding: 60px 20px;
   text-align: center;
@@ -33,7 +33,7 @@
 .badge {
   display: inline-block;
   background: white;
-  color: #001f3f;
+  color: #3758a7;
   padding: 10px 24px;
   border-radius: 50px;
   font-size: 14px;
@@ -74,7 +74,7 @@
   transition: all 0.3s ease;
   border: 2px solid white;
   background: white;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 .hero-btn:hover {
@@ -273,7 +273,7 @@
 .services h2 {
   font-size: 36px;
   font-weight: 700;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 12px;
 }
 
@@ -302,7 +302,7 @@
 }
 
 .service-card:hover {
-  border-color: #001f3f;
+  border-color: #3758a7;
   box-shadow: 0 6px 20px rgba(0, 31, 63, 0.15);
   transform: translateY(-2px);
 }
@@ -310,7 +310,7 @@
 .service-icon {
   width: 40px;
   height: 40px;
-  background: #001f3f;
+  background: #3758a7;
   color: white;
   border-radius: 12px;
   display: flex;
@@ -323,7 +323,7 @@
 .service-card h3 {
   font-size: 18px;
   font-weight: 700;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 8px;
 }
 
@@ -351,7 +351,7 @@
 
 .technologies {
   background: white;
-  color: #001f3f;
+  color: #3758a7;
   padding: 80px 20px;
   text-align: center;
 
@@ -361,7 +361,7 @@
   font-size: 38px;
   font-weight: 700;
   margin-bottom: 16px;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 .technologies > p {
@@ -389,7 +389,7 @@
 }
 
 .tech-card:hover {
-  border-color: #001f3f;
+  border-color: #3758a7;
   transform: translateY(-5px);
   box-shadow: 0 12px 30px rgba(0, 31, 63, 0.15);
 }
@@ -397,7 +397,7 @@
 .tech-icon {
   width: 48px;
   height: 48px;
-  background: #001f3f;
+  background: #3758a7;
   border-radius: 8px;
   display: flex;
   align-items: center;
@@ -409,7 +409,7 @@
 .tech-card h4 {
   font-size: 18px;
   font-weight: 600;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 8px;
 }
 
@@ -419,7 +419,7 @@
 }
 
 .cta {
-  background: #001f3f;
+  background: #3758a7;
   color: white;
   padding: 60px 20px; 
   text-align: center;
@@ -458,7 +458,7 @@
 
 .cta-buttons button:first-child {
   background: white;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 .cta-buttons button:first-child:hover {
@@ -474,7 +474,7 @@
 
 .cta-buttons button:last-child:hover {
   background: white;
-  color: #001f3f;
+  color: #3758a7;
   transform: translateY(-2px);
 }
 
@@ -513,7 +513,7 @@
   margin: 0 auto;
   padding: 2.5rem 1rem;
   text-align: center;
-  color: #001f3f;
+  color: #3758a7;
   font-family: "Segoe UI", sans-serif;
   margin-top: 3%;
 }

@@ -1,6 +1,6 @@
 .page-container {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  color: #001f3f;
+color: #3758a7;
 }
 
 .container {
@@ -49,7 +49,7 @@
 
 .text-side h2 {
   font-size: 2.2rem;
-  color: #001f3f;
+color: #3758a7;
   margin-bottom: 20px;
 }
 
@@ -79,7 +79,7 @@
 
 .benefits h2 {
   font-size: 2.5rem;
-  color: #001f3f;
+color: #3758a7;
   margin-bottom: 40px;
   text-align: center;
 }
@@ -109,7 +109,7 @@
 }
 
 .benefit-card h3 {
-  color: #001f3f;
+color: #3758a7;
   font-size: 1.4rem;
   margin-bottom: 10px;
 }
@@ -127,7 +127,7 @@
 
 .frameworks h2 {
   font-size: 2.5rem;
-  color: #001f3f;
+color: #3758a7;
   margin-bottom: 40px;
   text-align: center;
 }
@@ -145,7 +145,7 @@
 }
 
 .framework-item h3 {
-  color: #001f3f;
+color: #3758a7;
   font-size: 1.3rem;
   margin-bottom: 10px;
 }
@@ -163,7 +163,7 @@
 
 .services h2 {
   font-size: 2.5rem;
-  color: #001f3f;
+color: #3758a7;
   margin-bottom: 40px;
   text-align: center;
 }
@@ -182,7 +182,7 @@
 }
 
 .service-card h3 {
-  color: #001f3f;
+color: #3758a7;
   font-size: 1.5rem;
   margin-bottom: 15px;
 }
@@ -209,7 +209,7 @@
   content: "✓";
   position: absolute;
   left: 0;
-  color: #001f3f;
+color: #3758a7;
   font-weight: bold;
 }
 
@@ -217,7 +217,7 @@
 .cta {
   padding: 80px 20px;
   background: #f5f7fa;
-  color: #001f3f;
+color: #3758a7;
   text-align: center;
   border-radius: 12px;
 }
@@ -225,7 +225,7 @@
 .cta h2 {
   font-size: 2.5rem;
   margin-bottom: 20px;
-  color: #001f3f;
+color: #3758a7;
 }
 
 .cta p {
@@ -236,7 +236,7 @@
 }
 
 .cta-button {
-  background: #001f3f;
+  background: #3758a7;
   color: white;
   border: none;
   padding: 16px 45px;
@@ -275,7 +275,7 @@
 
 .showcase-content h2 {
   font-size: 30px;
-  color: #0a1f44;
+  color: #3758a7;
   margin-bottom: 15px;
   line-height: 1.3;
   font-weight: bold;
@@ -295,12 +295,12 @@
 
 .stat-box h3 {
   font-size: 28px;
-  color: #0a1f44;
+  color: #3758a7;
   margin-bottom: 4px;
 }
 
 .stat-box p {
-  color: #0a1f44;
+  color: #3758a7;
   font-size: 14px;
   margin: 0;
 }

@@ -3,7 +3,7 @@ body {
   margin: 0;
   padding: 0;
   background: #ffffff;
-  color: #001f3f;
+  color: #3758a7;
   line-height: 1.6;
 }
 
@@ -14,7 +14,7 @@ body {
 }
 
 .hero {
-  background: #001f3f;
+  background: #3758a7;
   color: #ffffff;
   padding: 100px 20px 60px;
   border-bottom-right-radius: 40px;
@@ -53,7 +53,7 @@ body {
   display: inline-block;
   padding: 12px 28px;
   background: #ffffff;
-  color: #001f3f;
+  color: #3758a7;
   border-radius: 6px;
   text-decoration: none;
   font-weight: 600;
@@ -104,7 +104,7 @@ body {
   display: inline-block;
   margin: 10px 20px;
   font-weight: 600;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 .services {
@@ -122,7 +122,7 @@ body {
   text-align: center;
   font-size: 42px;
   font-weight: 700;
-  color: #1a2b4a;
+  color: #3758a7;
   margin-bottom: 70px;
   letter-spacing: -0.5px;
   position: relative;
@@ -181,7 +181,7 @@ body {
 }
 
 .services .card h3 {
-  color: #1a2b4a;
+  color: #3758a7;
   font-size: 22px;
   font-weight: 700;
   margin-bottom: 15px;
@@ -223,7 +223,7 @@ body {
 }
 
 .services .card ul li strong {
-  color: #1a2b4a;
+  color:#3758a7;
   font-weight: 600;
 }
 
@@ -276,7 +276,7 @@ body {
   text-align: center;
   font-size: 42px;
   font-weight: 700;
-  color: #1a2b4a;
+  color: #3758a7;
   margin-bottom: 60px;
   letter-spacing: -0.5px;
 }
@@ -336,7 +336,7 @@ body {
 .step h4 {
   font-size: 20px;
   font-weight: 700;
-  color: #1a2b4a;
+  color: #3758a7;
   margin: 25px 30px 15px 30px;
   letter-spacing: -0.3px;
 }
@@ -394,7 +394,7 @@ body {
 .case-studies h2 {
   text-align: center;
   font-size: 36px;
-  color: #001f3f;
+  color: #3758a7;
   font-weight: bold;
   margin-bottom: 50px;
 }
@@ -427,7 +427,7 @@ body {
 }
 
 .case-box h3 {
-  color: #001f3f;
+  color: #3758a7;
   font-size: 22px;
   margin-bottom: 10px;
 }
@@ -452,7 +452,7 @@ body {
 }
 
 .case-box ul li strong {
-  color: #001f3f;
+  color: #3758a7;
 }
 
 
@@ -465,7 +465,7 @@ body {
   text-align: center;
   font-size: 42px;
   margin-bottom: 30px;
-  color: #001f3f;
+  color: #3758a7;
     font-weight: bold;
 
 }
@@ -478,7 +478,7 @@ body {
 .tools h2 {
   text-align: center;
   font-size: 40px;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 40px;
   font-weight: bold;
 }
@@ -520,7 +520,7 @@ body {
   margin: 0;
   font-size: 14px;
   font-weight: 600;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 
@@ -532,14 +532,14 @@ body {
 .testimonials h2 {
   font-size: 42px;
   margin-bottom: 40px;
-  color: #001f3f;
+  color: #3758a7;
   font-weight: bold;
 }
 
 .testimonials blockquote {
   background: #f7f9fc;
   padding: 20px;
-  border-left: 5px solid #001f3f;
+  border-left: 5px solid #3758a7;
   margin: 20px auto;
   max-width: 700px;
   font-style: italic;
@@ -549,11 +549,11 @@ body {
 .testimonials blockquote footer {
   margin-top: 10px;
   font-style: normal;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 .cta-block {
-  background: #001f3f;
+  background: #3758a7;
   color: #ffffff;
   text-align: center;
   padding: 60px 20px;
@@ -573,7 +573,7 @@ body {
   display: inline-block;
   padding: 12px 28px;
   background: #ffffff;
-  color: #001f3f;
+  color: #3758a7;
   border-radius: 6px;
   text-decoration: none;
   font-weight: 600;
@@ -599,5 +599,5 @@ body {
 
 .cta-block .cta.secondary:hover {
   background: #ffffff;
-  color: #001f3f;
+  color: #3758a7;
 }

@@ -56,17 +56,6 @@
   animation: fadeInDown 1s ease-out;
 }
 
-/* @keyframes fadeInDown {
-  from {
-    opacity: 0;
-    transform: translateY(-40px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-} */
-
 .hero p {
   font-size: 20px;
   font-weight: bold;
@@ -129,7 +118,7 @@
 .flowchart-section h2 {
   font-size: 36px;
   font-weight: 800;
-  color: #001f3f;
+  color: #3758a7;
   text-align: center;
   margin-bottom: 40px;
 }
@@ -176,14 +165,14 @@
 .step-name {
   font-size: 16px;
   font-weight: 600;
-  color: #001f3f;
+  color: #3758a7;
   text-align: center;
   margin-top: 10px;
 }
 
 .arrow {
   font-size: 40px;
-  color: #001f3f;
+  color: #3758a7;
   font-weight: bold;
   animation: moveArrow 1.5s ease-in-out infinite;
 }
@@ -206,7 +195,7 @@
 .mindmap-section h2 {
   font-size: 36px;
   font-weight: 800;
-  color: #001f3f;
+  color: #3758a7;
   text-align: center;
   margin-bottom: 40px;
 }
@@ -279,7 +268,7 @@
 .branch-node:hover {
   transform: translateY(-10px) scale(1.05);
   box-shadow: 0 15px 40px rgba(0, 31, 63, 0.3);
-  border-color: #001f3f;
+  border-color: #3758a7;
 }
 
 .node-icon {
@@ -290,7 +279,7 @@
 .node-title {
   font-size: 20px;
   font-weight: 700;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 8px;
 }
 
@@ -299,7 +288,6 @@
   color: #666;
 }
 
-/* Content Sections */
 /* Cards Container */
 .cards-container {
   max-width: 1400px;
@@ -311,7 +299,7 @@
 .cards-title {
   font-size: 40px;
   font-weight: 800;
-  color: #001f3f;
+  color: #3758a7;
   text-align: center;
   margin-bottom: 50px;
   position: relative;
@@ -488,7 +476,7 @@
 .visual-showcase h2 {
   font-size: 42px;
   font-weight: 800;
-  color: #001f3f;
+  color: #3758a7;
   text-align: center;
   margin-bottom: 50px;
   position: relative;
@@ -502,7 +490,7 @@
   transform: translateX(-50%);
   width: 100px;
   height: 4px;
-  background: #001f3f;
+  background: #3758a7;
   border-radius: 2px;
 }
 
@@ -525,7 +513,7 @@
 .showcase-item:hover {
   transform: translateY(-10px);
   box-shadow: 0 15px 40px rgba(0, 31, 63, 0.2);
-  border-color: #001f3f;
+  border-color: #3758a7;
 }
 
 .showcase-image {
@@ -555,7 +543,7 @@
 .showcase-item h3 {
   font-size: 22px;
   font-weight: 700;
-  color: #001f3f;
+  color: #3758a7;
   margin: 0 0 15px 0;
 }
 

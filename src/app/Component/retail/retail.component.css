@@ -1,6 +1,6 @@
 .retail-wrapper {
   font-family: 'Arial', sans-serif;
-  color: #001f3f;
+color: #3758a7;
   background-color: #fefefe;
 }
 
@@ -36,7 +36,7 @@
 .retail-btn-alt {
   padding: 12px 35px;
   background-color: #fff;
-  color: #001f3f;
+color: #3758a7;
   border: 2px solid #001f3f;
   border-radius: 50px;
   font-weight: bold;
@@ -86,7 +86,7 @@
 .core-card h3 {
   font-size: 1.5rem;
   margin-bottom: 15px;
-  color: #001f3f;
+color: #3758a7;
 }
 
 .core-card p {
@@ -155,7 +155,7 @@
 .retail-impact h2 {
   font-size: 2.5rem;
   margin-bottom: 50px;
-  color: #001f3f;
+color: #3758a7;
 }
 
 .impact-grid {
@@ -181,7 +181,7 @@
 
 .impact-card h3 {
   font-size: 2.2rem;
-  color: #001f3f;
+color: #3758a7;
   margin-bottom: 15px;
 }
 
@@ -198,7 +198,7 @@
 .retail-case h2 {
   font-size: 2.5rem;
   margin-bottom: 50px;
-  color: #001f3f;
+color: #3758a7;
 }
 
 .case-grid {
@@ -226,7 +226,7 @@
 .case-card h3 {
   margin: 15px 10px 5px;
   font-size: 1.3rem;
-  color: #001f3f;
+color: #3758a7;
 }
 
 .case-card p {

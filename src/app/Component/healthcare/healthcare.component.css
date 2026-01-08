@@ -1,6 +1,6 @@
 .healthcare-wrapper {
   padding: 0 20px;
-  color: #001f3f;
+  color: #3758a7;
   font-family: 'Poppins', sans-serif;
 }
 
@@ -12,14 +12,14 @@
 
 .healthcare-services h2 {
   font-size: 2.3rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 10px;
   font-weight: bold;
 }
 
 .section-intro {
   font-size: 1.1rem;
-  color: #003566;
+  color: #3758a7;
   max-width: 700px;
   margin: 0 auto 60px;
   line-height: 1.6;
@@ -68,35 +68,17 @@
 .service-item h3 {
   font-size: 1.25rem;
   margin-bottom: 10px;
-  color: #001f3f;
+  color: #3758a7;
   font-weight: 600;
 }
 
 .service-item p {
   font-size: 1rem;
-  color: #003566;
+  color: #3758a7;
   line-height: 1.6;
 }
 
 
-/*
-.icon-wrap {
-  background: linear-gradient(135deg, #003566, #00509d);
-  width: 90px;
-  height: 90px;
-  margin: 0 auto 20px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.icon-wrap img {
-  width: 50px;
-  height: 50px;
-  filter: brightness(0) invert(1);
-}
-*/
 .healthcare-innovation {
   background: #e9f1f9;
   padding: 60px 40px;
@@ -109,7 +91,7 @@
 
 .healthcare-innovation h2 {
   text-align: center;
-  color: #001f3f;
+  color:#3758a7;
   margin-bottom: 20px;
   font-size: 2.2rem;
   font-weight: bold;
@@ -138,7 +120,7 @@
 
 .technologies-section h2 {
   font-size: 2.3rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 15px;
     font-weight: bold;
 
@@ -146,7 +128,7 @@
 
 .section-subtitle {
   font-size: 1.1rem;
-  color: #003566;
+  color: #3758a7;
   margin-bottom: 60px;
 }
 
@@ -166,7 +148,7 @@
 
 .tech-card:hover {
   transform: translateY(-8px);
-  border-color: #003566;
+  border-color: #3758a7;
   box-shadow: 0 10px 30px rgba(0, 53, 102, 0.15);
 }
 
@@ -177,14 +159,14 @@
 
 .tech-card h3 {
   font-size: 1.3rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 12px;
     font-weight: bold;
 
 }
 
 .tech-card p {
-  color: #003566;
+  color: #3758a7;
   line-height: 1.6;
 }
 
@@ -270,7 +252,7 @@
 
 .use-cases-section h2 {
   font-size: 2.3rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 15px;
     font-weight: bold;
 
@@ -307,7 +289,7 @@
 
 .use-case-header h3 {
   font-size: 1.8rem;
-  color: #001f3f;
+  color: #3758a7;
     font-weight: bold;
 
 }
@@ -349,13 +331,13 @@
 .use-case-content h4 {
   font-size: 1.2rem;
   margin-bottom: 10px;
-  color: #001f3f;
+  color: #3758a7;
     font-weight: bold;
 
 }
 
 .use-case-content p {
-  color: #003566;
+  color: #3758a7;
   line-height: 1.6;
 }
 
@@ -369,7 +351,7 @@
   padding-left: 25px;
   position: relative;
   margin-bottom: 8px;
-  color: #003566;
+  color: #3758a7;
 }
 
 .results ul li::before {
@@ -389,7 +371,7 @@
 
 .why-choose-section h2 {
   font-size: 2.3rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 15px;
     font-weight: bold;
 
@@ -411,7 +393,7 @@
 }
 
 .why-card:hover {
-  border-color: #003566;
+  border-color: #3758a7;
   transform: translateY(-8px);
   box-shadow: 0 10px 30px rgba(0, 53, 102, 0.12);
 }
@@ -423,12 +405,12 @@
 
 .why-card h3 {
   font-size: 1.3rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 12px;
 }
 
 .why-card p {
-  color: #003566;
+  color: #3758a7;
   line-height: 1.6;
 }
 
@@ -477,7 +459,7 @@
 
 .btn-primary {
   background: white;
-  color: #003566;
+  color:#3758a7;
 }
 
 .btn-primary:hover {
@@ -493,7 +475,7 @@
 
 .btn-secondary:hover {
   background: white;
-  color: #003566;
+  color: #3758a7;
   transform: translateY(-3px);
 }
 

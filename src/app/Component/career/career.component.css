@@ -1,7 +1,7 @@
 :host {
   display: block;
   background: #ffffff;
-  color: #001732;
+  color: #3758a7;
   font-family: "Inter", Arial, sans-serif;
 }
 
@@ -34,7 +34,7 @@
 
 .career-btn {
   background: white;
-  color: #001732;
+  color: #3758a7;
   padding: 14px 40px;
   border-radius: 50px;
   border: none;
@@ -64,7 +64,7 @@
 .job-section h2 {
   font-size: 2.8rem;
   margin-bottom: 45px;
-  color: #001732;
+  color: #3758a7;
   font-weight: bold;
 }
 
@@ -87,7 +87,7 @@
 
 .job-card:hover {
   transform: translateY(-8px);
-  border-color: #001732;
+  border-color: #3758a7;
   box-shadow: 0 10px 25px rgba(0, 23, 50, 0.15);
 }
 
@@ -104,7 +104,7 @@
 }
 
 .apply-btn {
-  background: #001732;
+  background: #3758a7;
   color: white;
   border: none;
   padding: 10px 28px;
@@ -115,7 +115,7 @@
 }
 
 .apply-btn:hover {
-  background: #0c3c78;
+  background: #3758a7;
 }
 
 .culture {
@@ -129,7 +129,7 @@
 .culture h2 {
   font-size: 2.5rem;
   margin-bottom: 15px;
-  color: #001732;
+  color: #3758a7;
   font-weight: 700;
 }
 
@@ -188,13 +188,13 @@
   right: 15px;
   font-size: 28px;
   cursor: pointer;
-  color: #001732;
+  color: #3758a7;
 }
 
 .modal-content h2 {
   text-align: center;
   margin-top: 0;
-  color: #001732;
+  color: #3758a7;
 }
 
 .modal-content label {
@@ -216,7 +216,7 @@
 .modal-content button {
   margin-top: 20px;
   width: 100%;
-  background: #001732;
+  background: #3758a7;
   color: white;
   padding: 12px 0;
   border-radius: 30px;
@@ -227,7 +227,7 @@
 }
 
 .modal-content button:hover {
-  background: #0c3c78;
+  background: #3758a7;
 }
 
 

@@ -49,7 +49,7 @@
 
 .hero-content button {
   background: white;
-  color: #001f3f;
+  color: #3758a7;
   border: none;
   padding: 12px 35px;
   font-size: 1rem;
@@ -110,7 +110,7 @@
 
 .about h2 {
   font-size: 2.5rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 25px;
   font-weight: 700;
 }
@@ -139,7 +139,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  color: #001f3f;
+  color:#3758a7;
   cursor: default;
   transition: box-shadow 0.3s ease;
   background: white;
@@ -202,7 +202,7 @@
 
 .services h2 {
   font-size: 2.5rem;
-  color: #001f3f;
+  color: #3758a7;
   text-align: center;
   margin-bottom: 50px;
   font-weight: 700;
@@ -228,12 +228,12 @@
 .service:hover {
   transform: translateY(-8px);
   box-shadow: 0 8px 25px rgba(0, 31, 63, 0.2);
-  border-color: #001f3f;
+  border-color: #3758a7;
 }
 
 .service h3 {
   font-size: 1.5rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 15px;
   font-weight: 600;
 }
@@ -245,7 +245,7 @@
 
 .tools {
   padding: 80px 20px;
-  background: #001f3f;
+  background: #3758a7;
   color: white;
 }
 
@@ -282,41 +282,6 @@
   transform: scale(1.05);
 }
 
-/* .devops-concept {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  max-width: 1200px;
-  margin: 80px auto;
-  padding: 0 20px;
-  flex-wrap: wrap; 
-}
-
-.devops-text {
-  flex: 1;
-  min-width: 300px;
-}
-
-.devops-text h2 {
-  font-size: 2.5rem;
-  color: #001f3f;
-  margin-bottom: 25px;
-}
-
-.devops-text p {
-  font-size: 1rem;
-  color: black;
-  line-height: 1.8;
-}
-
-.devops-image {
-  flex: 1;
-  min-width: 300px;
-  display: flex;
-  justify-content: center;
-} */
-
 .devops-concept {
   text-align: center;
   max-width: 800px;
@@ -326,7 +291,7 @@
 
 .devops-text h2 {
   font-size: 2.5rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 25px;
   font-weight: bold;
 }
@@ -368,7 +333,7 @@
 
 .pipeline h2 {
   font-size: 2.5rem;
-  color: #001f3f;
+  color: #3758a7;
   text-align: center;
   margin-bottom: 25px;
   font-weight: 700;
@@ -401,7 +366,7 @@
   font-size: 1.1rem;
   color: #333;
   transition: all 0.3s ease;
-  border-left: 4px solid #001f3f;
+  border-left: 4px solid #3758a7;
 }
 
 .pipeline li:hover {
@@ -415,7 +380,7 @@
   left: 20px;
   top: 50%;
   transform: translateY(-50%);
-  background: #001f3f;
+  background: #3758a7;
   color: white;
   width: 40px;
   height: 40px;
@@ -474,7 +439,7 @@
   top: 50%;
   transform: translateY(-50%);
   background: white;
-  color: #001f3f;
+  color: #3758a7;
   width: 30px;
   height: 30px;
   border-radius: 50%;
@@ -486,7 +451,7 @@
 
 .cta {
   padding: 100px 20px;
-  background: #001f3f;      /* navy background for CTA section */
+  background: #3758a7;      /* navy background for CTA section */
   text-align: center;
   margin-bottom: 10px;
 }
@@ -500,7 +465,7 @@
 
 .cta button {
   background: #ffffff;      
-  color: #001f3f;           
+  color: #3758a7;           
   border: 1px solid #ffffff; 
   padding: 18px 50px;
   font-size: 1.2rem;
@@ -513,7 +478,7 @@
 
 .cta button:hover {
   background: #f0f0f0;       
-  color: #001f3f;
+  color:#3758a7;
   transform: translateY(-3px);
   box-shadow: 0 6px 25px rgba(0, 31, 63, 0.4);
 }
@@ -573,7 +538,7 @@
 
 
 .devops-benefits {
-  color: #001f3f; 
+  color: #3758a7; 
   padding: 60px 100px;
   text-align: center;
   background-color: #f8f9fa;
@@ -585,7 +550,6 @@
   font-weight: 600;
   font-weight: bold;
 }
-
 
 
 .benefits-grid {
@@ -601,7 +565,7 @@
 
 .benefit-card {
   background-color: #ffffff;
-  color: #001f3f;
+  color: #3758a7;
   border-radius: 20px;
   width: 100%;
   max-width: 350px;
@@ -622,7 +586,7 @@
   width: 100%;
   height: 200px;
   overflow: hidden;
-  background-color: #001f3f;
+  background-color: #3758a7;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -639,7 +603,7 @@
   font-size: 1.3rem;
   margin: 20px 15px 10px;
   font-weight: 600;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 .benefit-card p {
@@ -652,7 +616,7 @@
 
 
 .devops-ani-2 {
-  background:#001f3f;
+  background: #3758a7;
   padding: 70px 20px;
   text-align: center;
   color: white;
@@ -704,13 +668,13 @@
   position: relative;
   z-index: 2;
   text-align: center;
-  color: #002744;           
+  color: #3758a7;           
 }
 
 .security-section h2 {
   font-size: 2.5rem;
   margin-bottom: 20px;
-  color: #001f3f;
+  color: #3758a7;
   /* animation: fadeSlideDown 1s ease-out; */
   font-weight: bold;
 }
@@ -734,7 +698,7 @@
 }
 
 .security-section .sec-benefits li {
-  background: #001f3f;       
+  background: #3758a7;       
   color: #ffffff;          
   padding: 16px 20px;
   border-radius: 12px;
@@ -746,7 +710,7 @@
 }
 
 .security-section .sec-benefits li:hover {
-  background: #023059;
+  background: #3758a7;
 }
 
 

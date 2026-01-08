@@ -9,7 +9,7 @@
 .ai-enabled-engineering-page h1,
 .ai-enabled-engineering-page h2,
 .ai-enabled-engineering-page h3 {
-  color: #0b1d51;
+  color: #3758a7;
   margin-bottom: 20px;
   font-weight: 600;
 }
@@ -33,7 +33,7 @@
 }
 
 .hero {
-  background: #0b1d51;
+  background:  #3758a7;
   color: white;
   padding: 80px 0;
   text-align: center;
@@ -88,7 +88,7 @@
   text-align: center;
   font-size: 2.3rem;
   margin-bottom: 40px;
-  color: #0b1d51;
+  color:  #3758a7;
 }
 
 .services-grid {
@@ -101,14 +101,14 @@
   background: white;
   padding: 25px 20px;
   border-radius: 12px;
-  box-shadow: 0 4px 6px #0b1d51;
+  box-shadow: 0 4px 6px  #3758a7;
   text-align: center;
   transition: 0.3s ease;
 }
 
 .service-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 12px 22px #0b1d51;
+  box-shadow: 0 12px 22px  #3758a7;
 }
 
 .service-icon {
@@ -118,12 +118,12 @@
 
 .service-title {
   font-size: 1.3rem;
-  color: #0b1d51;
+  color:  #3758a7;
   margin-bottom: 10px;
 }
 
 .service-description {
-  color: #0b1d51;
+  color:  #3758a7;
   font-size: 0.95rem;
   line-height: 1.4;
   margin-bottom: 12px;
@@ -143,7 +143,7 @@
   padding: 6px 0;
   font-size: 0.9rem;
   padding-left: 22px;
-  color: #0b1d51;
+  color: #3758a7;
   position: relative;
 }
 
@@ -152,7 +152,7 @@
   position: absolute;
   left: 0;
   font-weight: bold;
-  color: #0b1d51;
+  color: #3758a7;
 }
 
 .technologies {
@@ -183,7 +183,7 @@
 
 .tech-category-title {
   font-size: 1.35rem;
-  color: #0b1d51;
+  color: #3758a7;
   font-weight: 700;
   margin-bottom: 18px;
 }
@@ -229,7 +229,7 @@
 .step-number {
   min-width: 60px;
   height: 60px;
-  background: #0b1d51;
+  background: #3758a7;
   color: white;
   border-radius: 50%;
   display: flex;
@@ -246,12 +246,12 @@
 .step-title {
   font-size: 1.2rem;
   margin-bottom: 10px;
-  color: #0b1d51;
+  color: #3758a7;
   font-weight: bold;
 }
 
 .step-description {
-  color: #0b1d51;
+  color:#3758a7;
   line-height: 1.4;
 }
 
@@ -265,7 +265,7 @@
   text-align: center;
   font-size: 2rem;
   margin-bottom: 20px;
-  color: #0b1f3f;
+  color: #3758a7;
   font-weight: bold;
 }
 
@@ -306,7 +306,7 @@
 .benefit-title {
   font-size: 1.1rem;
   margin: 8px 0 6px 0;
-  color: #0b1f3f;
+  color: #3758a7;
   font-weight: bold;
   text-align: center;
 
@@ -335,12 +335,12 @@
   background: white;
   padding: 25px;
   border-radius: 12px;
-  box-shadow: 0 4px 6px #0b1f3f;
+  box-shadow: 0 4px 6px #3758a7;
   transition: all 0.3s ease;
 }
 
 .story-card:hover {
-  box-shadow: 0 12px 24px #0b1f3f;
+  box-shadow: 0 12px 24px #3758a7;
   transform: translateY(-5px);
 }
 
@@ -357,7 +357,7 @@
 
 .story-title {
   font-size: 1.3rem;
-  color: #0b1f3f;
+  color: #3758a7;
   margin-top: 5px;
   margin-bottom: 15px;
 }
@@ -376,7 +376,7 @@
 .story-image h4 {
   margin-bottom: 5px;
   font-size: 0.9rem;
-  color: #0b1f3f;
+  color: #3758a7;
 }
 
 .story-image img {
@@ -388,14 +388,14 @@
 .story-problem,
 .story-process,
 .story-result {
-  color: #0b1f3f;
+  color: #3758a7;
   line-height: 1.5;
   margin-bottom: 8px;
   font-size: 0.95rem;
 }
 
 .story-link a {
-  color: #0b1f3f;
+  color: #3758a7;
   font-weight: 600;
   text-decoration: underline;
 }
@@ -428,7 +428,7 @@
 
 .cta {
   padding: 80px 0;
-  background: #0b1d51;
+  background: #3758a7;
   color: white;
   text-align: center;
 }
@@ -446,7 +446,7 @@
 
 .cta-button {
   background: white;
-  color: #0b1d51;
+  color: #3758a7;
   border: none;
   padding: 12px 30px;
   font-size: 1.1rem;
@@ -454,12 +454,12 @@
   border-radius: 50px;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px #0b1d51;
+  box-shadow: 0 4px 15px #3758a7;
 }
 
 .cta-button:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 25px #0b1d51;
+  box-shadow: 0 8px 25px #3758a7;
 }
 
 
