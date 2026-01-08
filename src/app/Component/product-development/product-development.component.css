@@ -11,12 +11,12 @@
   background: #f4f6f8;
   padding-bottom: 60px;
   font-family: 'Segoe UI', sans-serif;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 /* Hero Section */
 .hero {
-  background: #001f3f;
+  background: #3758a7;
   color: white;
   padding: 100px 20px;
   text-align: center;
@@ -44,7 +44,7 @@
 .process h2 {
   font-size: clamp(24px, 4vw, 30px);
   margin-bottom: 40px;
-  color: #001f3f;
+  color: #3758a7;
   font-weight: 700;
 }
 
@@ -81,7 +81,7 @@
 
 .step-card h3 {
   font-size: 20px;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 8px;
 }
 
@@ -101,14 +101,14 @@
 .timeline .line {
   width: 4px;
   height: 60px;
-  background: #001f3f;
+  background: #3758a7;
   border-radius: 2px;
 }
 
 .timeline .dot {
   width: 14px;
   height: 14px;
-  background: #001f3f;
+  background: #3758a7;
   border-radius: 50%;
 }
 
@@ -120,7 +120,7 @@
 
 .highlights h2 {
   font-size: clamp(24px, 4vw, 30px);
-  color: #001f3f;
+  color:#3758a7;
   font-weight: 700;
   margin-bottom: 40px;
 }
@@ -155,7 +155,7 @@
 .highlight-card h3 {
   font-size: 20px;
   margin: 16px 0 8px;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 .highlight-card p {
@@ -178,7 +178,7 @@
 .process-title {
   text-align: center;
   font-size: 1.8rem;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 40px;
   font-weight: 600;
 }
@@ -220,7 +220,7 @@
 }
 
 .step h4 {
-  color: #001f3f;
+  color: #3758a7;
   font-size: 1.1rem;
   margin-bottom: 10px;
 }
@@ -236,7 +236,7 @@
   right: -30px;
   top: 20px;
   font-size: 2rem;
-  color: #001f3f;
+  color: #3758a7;
   font-weight: bold;
 }
 
@@ -246,7 +246,7 @@
 
 /* CTA Section */
 .cta {
-  background: #001f3f;
+  background: #3758a7;
   padding: 60px 20px;
   margin-top: 60px;
   color: white;
@@ -266,7 +266,7 @@
 
 .cta button {
   background: white;
-  color: #001f3f;
+  color: #3758a7;
   padding: 14px 32px;
   border: none;
   font-size: 16px;
@@ -290,7 +290,7 @@
 .modules-section .section-title {
   font-size: clamp(24px, 5vw, 32px);
   font-weight: bold;
-  color: #001f3f;
+  color: #3758a7;
 }
 
 .modules-grid {
@@ -326,7 +326,7 @@
 
 .module-card h3 {
   font-size: 20px;
-  color: #001f3f;
+  color: #3758a7;
   margin-bottom: 8px;
   font-weight: bold;
 }

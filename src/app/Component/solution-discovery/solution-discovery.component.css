@@ -11,7 +11,7 @@ body {
 
 .solution-discovery {
   background-color: #ffffff;
-  color: #1a1a2e;
+color: #3758a7;
   padding: 4rem 1rem;
   text-align: center;
 }
@@ -25,7 +25,7 @@ body {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 1rem;
-  color: #0b1d51;
+color: #3758a7;
 }
 
 .solution-discovery .description {
@@ -46,7 +46,7 @@ body {
 }
 
 .solution-discovery .cards .card {
-  background-color: #0b1d51; 
+  background-color: #3758a7; 
   color: white; 
   border-radius: 12px;
   padding: 2rem;
@@ -98,7 +98,7 @@ body {
       font-size: 2.5rem;
       font-weight: 700;
       margin-bottom: 1rem;
-      color: #2c3e50;
+      color: #3758a7;
     }
 
     .quality-section .description {
@@ -209,7 +209,7 @@ body {
 
 .expertise-section {
   background-color: white;
-  color: #0b1d51;
+  color: #3758a7;
   padding: 5rem 1rem;
   text-align: center;
 }
@@ -240,7 +240,7 @@ body {
 
 .expertise-section .expertise-item {
   background-color: white;       
-  color: #0b1d51;                
+  color: #3758a7;                
   border-radius: 12px;
   padding: 2rem;
   text-align: center;
@@ -252,8 +252,8 @@ body {
   width: 60px;
   height: 60px;
   margin: 0 auto 1rem auto;
-  color: #0b1d51;
-  fill: #0b1d51;  
+  color: #3758a7;
+  fill: #3758a7;  
 }
 
 .expertise-section .expertise-item h3 {
@@ -263,11 +263,11 @@ body {
 
 .expertise-section .expertise-item p {
   font-size: 1rem;
-  color: #0b1d51;
+  color: #3758a7;
 }
 
 .expertise-section .expertise-item:hover {
-  background-color: #0b1d51; 
+  background-color: #3758a7; 
   color: white;
   transform: translateY(-5px);
   box-shadow: 0 10px 20px rgba(0,0,0,0.1);
@@ -281,8 +281,8 @@ body {
 .expertise-section .expertise-item svg path,
 .expertise-section .expertise-item svg rect,
 .expertise-section .expertise-item svg circle {
-  fill: #0b1d51;
-  stroke: #0b1d51;
+  fill: #3758a7;
+  stroke: #3758a7;
   transition: all 0.3s ease;
 }
 
@@ -308,7 +308,7 @@ body {
 
 .why-choose-section {
   background-color: white;
-  color: #0b1d51;
+  color: #3758a7;
   padding: 5rem 1rem;
   text-align: center;
 }
@@ -338,21 +338,11 @@ body {
   margin: 0 auto;
 }
 
-/* .why-choose-section .benefit-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-  background-color: #0b1d51;
-  color: white;
-  border-radius: 12px;
-  padding: 1.5rem;
-  transition: transform 0.3s, box-shadow 0.3s;
-} */
  .why-choose-section .benefit-item {
   display: flex;
   align-items: flex-start;
   gap: 1rem;
-  background-color: #0b1d51;
+  background-color: #3758a7;
   color: white;
   border-radius: 12px;
   padding: 1.5rem;
@@ -391,7 +381,7 @@ body {
 }
 
 .illustration-section {
-  background-color: #0b1d51; 
+  background-color: #3758a7; 
   color: white;
   padding: 5rem 1rem;
   text-align: center;
