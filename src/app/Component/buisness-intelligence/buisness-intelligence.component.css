@@ -21,7 +21,7 @@ body {
     position: relative;
     padding: 80px 20px;
     text-align: center;
-    background-color: #001f3f;
+    background-color: #3758a7;
     border-bottom-left-radius: 50px;
     border-bottom-right-radius: 50px;
 }
@@ -31,7 +31,7 @@ body {
     letter-spacing: 2px;
     text-transform: uppercase;
     margin: 0 0 20px;
-    color: #4da6ff;
+    color: #3758a7;
     font-weight: 600;
 }
 

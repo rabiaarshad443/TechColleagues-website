@@ -17,6 +17,7 @@ jobs:
 
   pool:
     name: Default
+    name: Default
     demands:
       - agent.name -equals TechColleaguesAzureLinuxSelfAgent2
 
@@ -45,5 +46,5 @@ jobs:
     inputs:
       azure_static_web_apps_api_token: $(techcolleagues_deployment_token)
       app_location: "/"  
-      output_location: "dist/my-angular-app/browser"
-      skip_app_build: true  # THIS IS THE KEY
+      output_location: "dist/my-angular-app/browser"  # depends on angular.json
+      build_timeout_in_minutes: 120
