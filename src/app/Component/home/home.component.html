@@ -6,10 +6,17 @@
   <div class="hero-content">
     <h1>Building at the Speed of AI</h1>
     <p class="hero-subtext">
-      We help companies across North America, Middle East, Africa,<br>
+      We help companies across North America, Middle East, Africa,<br />
       and Asia Pacific build future-ready technology.
     </p>
-    <a href="#contact" class="btn-hero">Get in Touch</a>
+    <a
+      href="https://calendly.com/tahir-aslam-techcolleagues/meeting-with-tahir-aslam-founder-tech-colleagues"
+      class="btn-hero"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Get in Touch
+    </a>
   </div>
 </section>
 
@@ -43,46 +50,50 @@
       </div>
     </div>
 
-
-
-
     <div class="stats-testimonials-section py-5">
-  
-  <!-- Stats Section -->
-  <div class="container mb-5">
-    <div class="text-center mb-5">
-      <h2 class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy">Our Achievements</h2>
-      <p class="text-muted fs-5">Numbers that speak for themselves</p>
-    </div>
-    
-    <div class="row g-4">
-      <div class="col-lg-3 col-md-6" *ngFor="let stat of stats">
-        <div class="stat-card bg-white rounded-4 shadow-lg p-4 text-center h-100">
-          <div class="icon-wrapper mb-3">
-            <i class="bi {{ stat.icon }} fs-1 {{ stat.color }}"></i>
+      <!-- Stats Section -->
+      <div class="container mb-5">
+        <div class="text-center mb-5">
+          <h2
+            class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy"
+          >
+            Our Achievements
+          </h2>
+          <p class="text-muted fs-5">Numbers that speak for themselves</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6" *ngFor="let stat of stats">
+            <div
+              class="stat-card bg-white rounded-4 shadow-lg p-4 text-center h-100"
+            >
+              <div class="icon-wrapper mb-3">
+                <i class="bi {{ stat.icon }} fs-1 {{ stat.color }}"></i>
+              </div>
+              <div class="stat-number {{ stat.color }} fw-bold mb-2">
+                {{ stat.current }}{{ stat.suffix }}
+              </div>
+              <div class="stat-label text-muted fw-medium">
+                {{ stat.label }}
+              </div>
+            </div>
           </div>
-          <div class="stat-number {{ stat.color }} fw-bold mb-2">
-            {{ stat.current }}{{ stat.suffix }}
-          </div>
-          <div class="stat-label text-muted fw-medium">{{ stat.label }}</div>
         </div>
       </div>
     </div>
   </div>
-
-  
 </div>
 
-  </div>
-</div>
-
-<div class="d-flex justify-content-center align-items-center mt-4 position-relative" style="padding: 0 80px;">
+<div
+  class="d-flex justify-content-center align-items-center mt-4 position-relative"
+  style="padding: 0 80px"
+>
   <button
     class="carousel-control-prev position-absolute bg-dark rounded-circle move-btn"
     type="button"
     data-bs-target="#carouselExampleIndicators"
     data-bs-slide="prev"
-    style="left: 120px; top: 50%; transform: translateY(-50%);"
+    style="left: 120px; top: 50%; transform: translateY(-50%)"
   >
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Previous</span>
@@ -92,7 +103,7 @@
     id="carouselExampleIndicators"
     class="carousel slide"
     data-bs-ride="carousel"
-    style="max-width: 900px; width: 100%;"
+    style="max-width: 900px; width: 100%"
   >
     <div class="carousel-indicators">
       <button
@@ -119,56 +130,73 @@
       </div>
     </div>
   </div>
-  
+
   <button
     class="carousel-control-next position-absolute bg-dark rounded-circle move-btn"
     type="button"
     data-bs-target="#carouselExampleIndicators"
     data-bs-slide="next"
-    style="right: 120px; top: 50%; transform: translateY(-50%);"
+    style="right: 120px; top: 50%; transform: translateY(-50%)"
   >
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
   </button>
 </div>
 
-
-
-
 <!-- Testimonials Section -->
-  <div class="container py-5 mt-5 ">
-    <div class="text-center mb-5 ">
-      <h2 class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy">What Our Clients Say</h2>
-      <p class="text-muted fs-5">Don't just take our word for it</p>
-    </div>
+<div class="container py-5 mt-5">
+  <div class="text-center mb-5">
+    <h2
+      class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy"
+    >
+      What Our Clients Say
+    </h2>
+    <p class="text-muted fs-5">Don't just take our word for it</p>
+  </div>
 
-    <div class="testimonial-container position-relative bg-white rounded-4 shadow-lg p-5">
-      <div class="testimonial-content" *ngFor="let testimonial of testimonials; let i = index">
-        <div class="testimonial-item" [class.active]="i === activeTestimonial">
-          <div class="row align-items-center">
-            <div class="col-md-4 text-center mb-4 mb-md-0">
-              <img [src]="testimonial.image" [alt]="testimonial.name" class="testimonial-img rounded-circle shadow mb-3">
-              <h5 class="fw-bold mb-1">{{ testimonial.name }}</h5>
-              <p class="text-muted mb-2">{{ testimonial.position }}</p>
-              <div class="company-logo bg-light rounded-3 px-3 py-2 d-inline-block">
-                <strong>{{ testimonial.logo }}</strong>
-              </div>
+  <div
+    class="testimonial-container position-relative bg-white rounded-4 shadow-lg p-5"
+  >
+    <div
+      class="testimonial-content"
+      *ngFor="let testimonial of testimonials; let i = index"
+    >
+      <div class="testimonial-item" [class.active]="i === activeTestimonial">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center mb-4 mb-md-0">
+            <img
+              [src]="testimonial.image"
+              [alt]="testimonial.name"
+              class="testimonial-img rounded-circle shadow mb-3"
+            />
+            <h5 class="fw-bold mb-1">{{ testimonial.name }}</h5>
+            <p class="text-muted mb-2">{{ testimonial.position }}</p>
+            <div
+              class="company-logo bg-light rounded-3 px-3 py-2 d-inline-block"
+            >
+              <strong>{{ testimonial.logo }}</strong>
             </div>
-            <div class="col-md-8">
-              <div class="quote-icon text-primary mb-3">
-                <i class="bi bi-quote fs-1"></i>
-              </div>
-              <div class="stars mb-3">
-                <i class="bi bi-star-fill text-warning" *ngFor="let star of getStarArray(testimonial.rating)"></i>
-              </div>
-              <p class="testimonial-text fs-5 text-muted mb-0">{{ testimonial.text }}</p>
+          </div>
+          <div class="col-md-8">
+            <div class="quote-icon text-primary mb-3">
+              <i class="bi bi-quote fs-1"></i>
             </div>
+            <div class="stars mb-3">
+              <i
+                class="bi bi-star-fill text-warning"
+                *ngFor="let star of getStarArray(testimonial.rating)"
+              ></i>
+            </div>
+            <p class="testimonial-text fs-5 text-muted mb-0">
+              {{ testimonial.text }}
+            </p>
           </div>
         </div>
       </div>
+    </div>
 
-      <!-- Dots Navigation -->
-      <!-- <div class="testimonial-dots text-center mt-4">
+    <!-- Dots Navigation -->
+    <!-- <div class="testimonial-dots text-center mt-4">
         <button 
           *ngFor="let testimonial of testimonials; let i = index"
           class="dot-btn"
@@ -177,75 +205,75 @@
         ></button>
       </div>
     </div>-->
-  </div> 
+  </div>
 
-<!-- <section class="tech-stack-section text-center py-5">
+  <!-- <section class="tech-stack-section text-center py-5">
   <div class="container">
     <h2 class="mb-4 fw-bold">Our Technology Stack</h2> -->
-    
 
-    <section class="tech-stack py-5">
-  <div class="container">
-    <h2 class="text-center mb-5 fw-bold text-uppercase text-navy">
-      Our Tech Stack
-    </h2>
-    <p class="text-muted mb-5 text-center fs-5">
-      We craft innovative software using the latest technologies.
-    </p>
+  <section class="tech-stack py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold text-uppercase text-navy">
+        Our Tech Stack
+      </h2>
+      <p class="text-muted mb-5 text-center fs-5">
+        We craft innovative software using the latest technologies.
+      </p>
 
-    <!-- Frontend -->
-    <div class="stack-section mb-5">
-      <h3 class="text-center fw-bold text-navy mb-4">
-        <i class="bi bi-laptop me-2"></i>Frontend Technologies
-      </h3>
-      <div class="row justify-content-center">
-        <div
-          class="col-6 col-sm-4 col-md-2 mb-4"
-          *ngFor="let tech of frontendStack"
-        >
+      <!-- Frontend -->
+      <div class="stack-section mb-5">
+        <h3 class="text-center fw-bold text-navy mb-4">
+          <i class="bi bi-laptop me-2"></i>Frontend Technologies
+        </h3>
+        <div class="row justify-content-center">
           <div
-            class="tech-card p-3 rounded shadow-lg text-center"
-            data-bs-toggle="tooltip"
-            [attr.data-bs-title]="tech.name"
+            class="col-6 col-sm-4 col-md-2 mb-4"
+            *ngFor="let tech of frontendStack"
           >
-            <img
-              [src]="tech.logo"
-              [alt]="tech.name"
-              class="img-fluid tech-logo mb-2"
-            />
-            <p class="fw-semibold text-dark">{{ tech.name }}</p>
+            <div
+              class="tech-card p-3 rounded shadow-lg text-center"
+              data-bs-toggle="tooltip"
+              [attr.data-bs-title]="tech.name"
+            >
+              <img
+                [src]="tech.logo"
+                [alt]="tech.name"
+                class="img-fluid tech-logo mb-2"
+              />
+              <p class="fw-semibold text-dark">{{ tech.name }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="stack-section">
+        <h3 class="text-center fw-bold text-navy mb-4">
+          <i class="bi bi-server me-2"></i>Backend Technologies
+        </h3>
+        <div class="row justify-content-center">
+          <div
+            class="col-6 col-sm-4 col-md-2 mb-4"
+            *ngFor="let tech of backendStack"
+          >
+            <div
+              class="tech-card p-3 rounded shadow-lg text-center"
+              data-bs-toggle="tooltip"
+              [attr.data-bs-title]="tech.name"
+            >
+              <img
+                [src]="tech.logo"
+                [alt]="tech.name"
+                class="img-fluid tech-logo mb-2"
+              />
+              <p class="fw-semibold text-dark">{{ tech.name }}</p>
+            </div>
           </div>
         </div>
       </div>
     </div>
-
-    <!-- Backend -->
-    <div class="stack-section">
-      <h3 class="text-center fw-bold text-navy mb-4">
-        <i class="bi bi-server me-2"></i>Backend Technologies
-      </h3>
-      <div class="row justify-content-center">
-        <div
-          class="col-6 col-sm-4 col-md-2 mb-4"
-          *ngFor="let tech of backendStack"
-        >
-          <div
-            class="tech-card p-3 rounded shadow-lg text-center"
-            data-bs-toggle="tooltip"
-            [attr.data-bs-title]="tech.name"
-          >
-            <img
-              [src]="tech.logo"
-              [alt]="tech.name"
-              class="img-fluid tech-logo mb-2"
-            />
-            <p class="fw-semibold text-dark">{{ tech.name }}</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
 
   <!-- </div>
 </section> -->
+</div>
