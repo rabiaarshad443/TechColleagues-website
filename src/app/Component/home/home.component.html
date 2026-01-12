@@ -20,20 +20,19 @@
   </div>
 </section>
 
-
 <section class="service-cards-section">
   <div class="services-heading">
-  <span class="small-title">Our Services</span>
-  <h2 class="main-title">Transform Your Business</h2>
-</div>
+    <span class="small-title">Our Services</span>
+    <h2 class="main-title">Transform Your Business</h2>
+  </div>
 
   <div class="cards-wrapper">
     <a
       *ngFor="let service of visibleServices"
       class="service-card"
       [routerLink]="service.link"
-      [style.backgroundImage]="'url(' + service.image + ')'">
-
+      [style.backgroundImage]="'url(' + service.image + ')'"
+    >
       <div class="overlay"></div>
       <h3>{{ service.title }}</h3>
     </a>
@@ -41,48 +40,42 @@
 
   <div class="view-more">
     <a (click)="toggleView()">
-      {{ showAll ? 'View Less Services ↑' : 'View More Services ↓' }}
+      {{ showAll ? "View Less Services ↑" : "View More Services ↓" }}
     </a>
   </div>
 </section>
 
+<div class="stats-testimonials-section py-5">
+  <!-- Stats Section -->
+  <div class="container mb-5">
+    <div class="text-center mb-5">
+      <h2
+        class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy"
+      >
+        Our Achievements
+      </h2>
+      <p class="text-muted fs-5">Numbers that speak for themselves</p>
+    </div>
 
-
-
-
-
-    <div class="stats-testimonials-section py-5">
-      <!-- Stats Section -->
-      <div class="container mb-5">
-        <div class="text-center mb-5">
-          <h2
-            class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy"
-          >
-            Our Achievements
-          </h2>
-          <p class="text-muted fs-5">Numbers that speak for themselves</p>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-lg-3 col-md-6" *ngFor="let stat of stats">
-            <div
-              class="stat-card bg-white rounded-4 shadow-lg p-4 text-center h-100"
-            >
-              <div class="icon-wrapper mb-3">
-                <i class="bi {{ stat.icon }} fs-1 {{ stat.color }}"></i>
-              </div>
-              <div class="stat-number {{ stat.color }} fw-bold mb-2">
-                {{ stat.current }}{{ stat.suffix }}
-              </div>
-              <div class="stat-label text-muted fw-medium">
-                {{ stat.label }}
-              </div>
-            </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6" *ngFor="let stat of stats">
+        <div
+          class="stat-card bg-white rounded-4 shadow-lg p-4 text-center h-100"
+        >
+          <div class="icon-wrapper mb-3">
+            <i class="bi {{ stat.icon }} fs-1 {{ stat.color }}"></i>
+          </div>
+          <div class="stat-number {{ stat.color }} fw-bold mb-2">
+            {{ stat.current }}{{ stat.suffix }}
+          </div>
+          <div class="stat-label text-muted fw-medium">
+            {{ stat.label }}
           </div>
         </div>
       </div>
     </div>
-  
+  </div>
+</div>
 
 <div
   class="d-flex justify-content-center align-items-center mt-4 position-relative"
