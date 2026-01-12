@@ -1,12 +1,12 @@
 import { Component, Inject, PLATFORM_ID, AfterViewInit, OnInit, OnDestroy } from '@angular/core';
 import { CommonModule, isPlatformBrowser } from '@angular/common';
-import { Router } from '@angular/router';
+import { Router, RouterModule } from '@angular/router';
 import { Tooltip } from 'bootstrap';
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterModule],
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.css']
 })
@@ -16,20 +16,8 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     @Inject(PLATFORM_ID) private platformId: Object,
     private router: Router
   ) {}
-
-  slides = [
-    [
-      { image: '/img/conversational.webp', title: 'Health Care & Life Sciences', text: 'Smarter healthcare with AI, automation, and cloud.', link: '#' },
-      { image: '/img/intelligent.webp', title: 'Banking & Financial Services', text: 'Secure, scalable financial solutions.', link: '#' },
-      { image: '/img/tech.webp', title: 'Hi-Tech Services', text: 'Empowering tech companies to innovate faster.', link: '#' }
-    ],
-    [
-      { image: '/img/tech.webp', title: 'Hi-Tech Services', text: 'Empowering tech companies to innovate faster.', link: '#' },
-      { image: '/img/intelligent.webp', title: 'Banking & Financial Services', text: 'Secure, scalable financial solutions.', link: '#' },
-      { image: '/img/conversational.webp', title: 'Health Care & Life Sciences', text: 'Smarter healthcare with AI, automation, and cloud.', link: '#' }
-    ]
-  ];
-
+    
+  
   images = [
     '/img/office6.webp',
     '/img/office4.webp',
@@ -127,4 +115,75 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   goToContact() {
     this.router.navigate(['/contact']); 
   }
+
+
+  showAll = false;
+
+  subServices = [
+  {
+    title: 'AI-Enabled Engineering',
+    image: 'img/ai-enabled.png',
+    link: '/engineering'
+  },
+  {
+    title: 'Solution Discovery',
+    image: 'img/solution-discovery.png',
+    link: '/solution-discovery'
+  },
+  {
+    title: 'Software Architecture',
+    image: 'img/software-archeitecture.png',
+    link: '/software'
+  },
+  {
+    title: 'Scaled Agile Delivery',
+    image: 'img/scale-agile.png',
+    link: '/scale-agile'
+  },
+  {
+    title: 'Product Development',
+    image: 'img/product-developement.png',
+    link: '/product-development'
+  },
+  {
+    title: 'UI/UX Design',
+    image: 'img/ux.png',
+    link: '/uxui-design'
+  },
+  {
+    title: 'Conversational AI',
+    image: 'img/conversational-ai.png',
+    link: '/ai'
+  },
+  {
+    title: 'Cloud Services',
+    image: 'img/cloud.png',
+    link: '/cloud-services'
+  },
+  {
+    title: 'DevOps',
+    image: 'img/devops1.png',
+    link: '/devops'
+  },
+  {
+    title: 'Modern Data Tech',
+    image: 'img/modern-data.png',
+    link: '/data'
+  },
+  {
+    title: 'Business Intelligence',
+    image: 'img/buisness-intelligence.png',
+    link: '/buisness-intelligence'
+  }
+];
+
+  get visibleServices() {
+    return this.showAll ? this.subServices : this.subServices.slice(0, 4);
+  }
+
+  toggleView() {
+    this.showAll = !this.showAll;
+  }
 }
+
+

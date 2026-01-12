@@ -14,11 +14,11 @@
 
 .navbar {
   background: #fff;
-  border-radius: 50px;
+  /* border-radius: 50px; */
   width: 88%;
   margin: 25px auto;
   padding: 10px 50px;
-  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  /* box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08); */
   transition: all 0.3s ease;
   position: relative;
   z-index: 10;
