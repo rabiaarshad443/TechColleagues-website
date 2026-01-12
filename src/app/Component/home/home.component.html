@@ -8,6 +8,7 @@
     <p class="hero-subtext">
       We help companies across North America, Middle East, Africa,<br />
       We help companies across North America, Middle East, Africa,<br />
+      We help companies across North America, Middle East, Africa,<br />
       and Asia Pacific build future-ready technology.
     </p>
     <a
@@ -53,17 +54,41 @@
     </a>
   </div>
 </section>
+<section class="service-cards-section">
+  <div class="services-heading">
+    <span class="small-title">Our Services</span>
+    <h2 class="main-title">Transform Your Business</h2>
+  </div>
+
+  <div class="cards-wrapper">
+    <a
+      *ngFor="let service of visibleServices"
+      class="service-card"
+      [routerLink]="service.link"
+      [style.backgroundImage]="'url(' + service.image + ')'"
+    >
+      <div class="overlay"></div>
+      <h3>{{ service.title }}</h3>
+    </a>
+  </div>
+
+  <div class="view-more">
+    <a (click)="toggleView()">
+      {{ showAll ? "View Less Services ↑" : "View More Services ↓" }}
+    </a>
+  </div>
+</section>
 
 <div class="stats-testimonials-section py-5">
   <!-- Stats Section -->
   <div class="container mb-5">
     <div class="text-center mb-5">
       <h2
-        class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy"
+        class="display-4 fw-bold text-center  fw-bold text-uppercase"
       >
         Our Achievements
       </h2>
-      <p class="text-muted fs-5">Numbers that speak for themselves</p>
+      <p class="text-muted ">Numbers that speak for themselves</p>
     </div>
 
     <div class="row g-4">
@@ -86,6 +111,32 @@
   </div>
 </div>
 
+
+<section class="industries">
+  <h2 class="heading">
+    Industries We Have <span>Served</span>
+  </h2>
+
+  <div class="grid">
+    <div class="industry-card" *ngFor="let item of industries">
+      <div class="icon-wrapper">
+        <img [src]="item.icon" alt="{{ item.title }}" />
+      </div>
+
+      <div class="content">
+        <p>{{ item.title }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<div
+  class="d-flex justify-content-center align-items-center mt-4 position-relative"
+  style="padding: 0 80px"
+>
 <div
   class="d-flex justify-content-center align-items-center mt-4 position-relative"
   style="padding: 0 80px"
@@ -101,6 +152,7 @@
     data-bs-slide="prev"
     style="left: 120px; top: 50%; transform: translateY(-50%)"
     style="left: 120px; top: 50%; transform: translateY(-50%)"
+    style="left: 120px; top: 50%; transform: translateY(-50%)"
   >
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Previous</span>
@@ -110,6 +162,7 @@
     id="carouselExampleIndicators"
     class="carousel slide"
     data-bs-ride="carousel"
+    style="max-width: 900px; width: 100%"
     style="max-width: 900px; width: 100%"
     style="max-width: 900px; width: 100%"
   >
@@ -140,11 +193,13 @@
   </div>
 
 
+
   <button
     class="carousel-control-next position-absolute bg-dark rounded-circle move-btn"
     type="button"
     data-bs-target="#carouselExampleIndicators"
     data-bs-slide="next"
+    style="right: 120px; top: 50%; transform: translateY(-50%)"
     style="right: 120px; top: 50%; transform: translateY(-50%)"
     style="right: 120px; top: 50%; transform: translateY(-50%)"
   >
@@ -172,6 +227,15 @@
     </h2>
     <p class="text-muted fs-5">Don't just take our word for it</p>
   </div>
+<div class="container py-5 mt-5">
+  <div class="text-center mb-5">
+    <h2
+      class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy"
+    >
+      What Our Clients Say
+    </h2>
+    <p class="text-muted fs-5">Don't just take our word for it</p>
+  </div>
 
   <div
     class="testimonial-container position-relative bg-white rounded-4 shadow-lg p-5"
@@ -253,7 +317,49 @@
         </div>
       </div>
     </div>
+  <div
+    class="testimonial-container position-relative bg-white rounded-4 shadow-lg p-5"
+  >
+    <div
+      class="testimonial-content"
+      *ngFor="let testimonial of testimonials; let i = index"
+    >
+      <div class="testimonial-item" [class.active]="i === activeTestimonial">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center mb-4 mb-md-0">
+            <img
+              [src]="testimonial.image"
+              [alt]="testimonial.name"
+              class="testimonial-img rounded-circle shadow mb-3"
+            />
+            <h5 class="fw-bold mb-1">{{ testimonial.name }}</h5>
+            <p class="text-muted mb-2">{{ testimonial.position }}</p>
+            <div
+              class="company-logo bg-light rounded-3 px-3 py-2 d-inline-block"
+            >
+              <strong>{{ testimonial.logo }}</strong>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="quote-icon text-primary mb-3">
+              <i class="bi bi-quote fs-1"></i>
+            </div>
+            <div class="stars mb-3">
+              <i
+                class="bi bi-star-fill text-warning"
+                *ngFor="let star of getStarArray(testimonial.rating)"
+              ></i>
+            </div>
+            <p class="testimonial-text fs-5 text-muted mb-0">
+              {{ testimonial.text }}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
 
+    <!-- Dots Navigation -->
+    <!-- <div class="testimonial-dots text-center mt-4">
     <!-- Dots Navigation -->
     <!-- <div class="testimonial-dots text-center mt-4">
     <!-- Dots Navigation -->
@@ -268,7 +374,9 @@
     </div>-->
   </div>
   </div>
+  </div>
 
+  <!-- <section class="tech-stack-section text-center py-5">
   <!-- <section class="tech-stack-section text-center py-5">
   <!-- <section class="tech-stack-section text-center py-5">
   <div class="container">
@@ -290,6 +398,14 @@
       <p class="text-muted mb-5 text-center fs-5">
         We craft innovative software using the latest technologies.
       </p>
+  <section class="tech-stack py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold text-uppercase text-navy">
+        Our Tech Stack
+      </h2>
+      <p class="text-muted mb-5 text-center fs-5">
+        We craft innovative software using the latest technologies.
+      </p>
 
       <!-- Frontend -->
       <div class="stack-section mb-5">
@@ -341,7 +457,59 @@
           </div>
         </div>
       </div>
+      <!-- Frontend -->
+      <div class="stack-section mb-5">
+        <h3 class="text-center fw-bold text-navy mb-4">
+          <i class="bi bi-laptop me-2"></i>Frontend Technologies
+        </h3>
+        <div class="row justify-content-center">
+          <div
+            class="col-6 col-sm-4 col-md-2 mb-4"
+            *ngFor="let tech of frontendStack"
+          >
+            <div
+              class="tech-card p-3 rounded shadow-lg text-center"
+              data-bs-toggle="tooltip"
+              [attr.data-bs-title]="tech.name"
+            >
+              <img
+                [src]="tech.logo"
+                [alt]="tech.name"
+                class="img-fluid tech-logo mb-2"
+              />
+              <p class="fw-semibold text-dark">{{ tech.name }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
 
+      <!-- Backend -->
+      <div class="stack-section">
+        <h3 class="text-center fw-bold text-navy mb-4">
+          <i class="bi bi-server me-2"></i>Backend Technologies
+        </h3>
+        <div class="row justify-content-center">
+          <div
+            class="col-6 col-sm-4 col-md-2 mb-4"
+            *ngFor="let tech of backendStack"
+          >
+            <div
+              class="tech-card p-3 rounded shadow-lg text-center"
+              data-bs-toggle="tooltip"
+              [attr.data-bs-title]="tech.name"
+            >
+              <img
+                [src]="tech.logo"
+                [alt]="tech.name"
+                class="img-fluid tech-logo mb-2"
+              />
+              <p class="fw-semibold text-dark">{{ tech.name }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
       <!-- Backend -->
       <div class="stack-section">
         <h3 class="text-center fw-bold text-navy mb-4">
@@ -399,5 +567,6 @@
 
   <!-- </div>
 </section> -->
+</div>
 </div>
 </div>
