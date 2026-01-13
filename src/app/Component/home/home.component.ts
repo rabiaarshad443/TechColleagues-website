@@ -17,8 +17,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     private router: Router
   ) {}
     
-  
-    
+
   
   images = [
     '/img/office6.webp',
