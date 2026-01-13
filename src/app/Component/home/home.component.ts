@@ -1,11 +1,13 @@
 import { Component, Inject, PLATFORM_ID, AfterViewInit, OnInit, OnDestroy } from '@angular/core';
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { Router, RouterModule } from '@angular/router';
+import { Router, RouterModule } from '@angular/router';
 import { Tooltip } from 'bootstrap';
 
 @Component({
   selector: 'app-home',
   standalone: true,
+  imports: [CommonModule, RouterModule],
   imports: [CommonModule, RouterModule],
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.css']
@@ -16,6 +18,8 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     @Inject(PLATFORM_ID) private platformId: Object,
     private router: Router
   ) {}
+    
+  
     
   
   images = [

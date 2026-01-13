@@ -50,11 +50,14 @@
   display: inline-block;
   padding: 12px 30px;
   background-color: #3758a7;
+  background-color: #3758a7;
   color: white;
   font-weight: bold;
   text-decoration: none;
   border-radius: 8px;
   transition: background-color 0.3s, transform 0.2s;
+  z-index: 10;
+  position: relative;
   z-index: 10;
   position: relative;
 }
@@ -385,12 +388,16 @@
 /*
 .tech-stack h2 {
   font-size: 2.5rem;
+  font-size: 2.5rem;
   font-weight: bold;
   text-transform: uppercase;
   color: #3758a7 !important;
   margin-bottom: 3rem;
 }
 
+.tech-stack>.container>p {
+  font-size: 1rem;
+  color: #3758a7 !important;
 .tech-stack>.container>p {
   font-size: 1rem;
   color: #3758a7 !important;
@@ -478,6 +485,8 @@
 
 h2,
 h3 {
+h2,
+h3 {
   letter-spacing: 1px;
 }
 
@@ -491,6 +500,7 @@ h3 {
     transform: translateY(40px);
   }
 
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -498,6 +508,7 @@ h3 {
 }
 
 .highlight-navy {
+  color: #3758a7;
   color: #3758a7;
   font-style: italic;
 }
@@ -514,6 +525,7 @@ h3 {
   display: inline-flex;
   align-items: center;
   background-color: #3758a7;
+  background-color: #3758a7;
   color: #FFFFFF;
   text-decoration: none;
   font-size: 1.1rem;
@@ -526,6 +538,7 @@ h3 {
 }
 
 .cta-button:hover {
+  background-color: #3758a7;
   background-color: #3758a7;
   color: #FFFFFF;
   box-shadow: 0 12px 30px rgba(44, 78, 158, 0.7);
