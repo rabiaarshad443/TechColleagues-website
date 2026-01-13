@@ -184,6 +184,21 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   toggleView() {
     this.showAll = !this.showAll;
   }
+
+  industries = [
+    { title: 'Institute Management', icon: 'img/institute-management.png' },
+    { title: 'Retail', icon: 'img/retail.png' },
+    { title: 'Fintech', icon: 'img/fintech1.png' },
+    { title: 'Tourism', icon: 'img/tourism.png' },
+    { title: 'Health Sector', icon: 'img/health.png' },
+    { title: 'eCommerce Industry', icon: 'img/ecomerce1.png' },
+    { title: 'Education Sector', icon: 'img/education.png' },
+    { title: 'Digital Signage', icon: 'img/signage.png' },
+    { title: 'Real Estate Sector', icon: 'img/realestate.png' },
+    { title: 'Games Development', icon: 'img/games.png' },
+    { title: 'Restaurants', icon: 'img/restaurants.png' },
+    { title: 'Automobiles Apps', icon: 'img/automobile.png' }
+  ];
 }
 
 

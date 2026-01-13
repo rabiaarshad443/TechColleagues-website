@@ -18,14 +18,6 @@
     >
       Get in Touch
     </a>
-    <a
-      href="https://calendly.com/tahir-aslam-techcolleagues/meeting-with-tahir-aslam-founder-tech-colleagues"
-      class="btn-hero"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Get in Touch
-    </a>
   </div>
 </section>
 
@@ -59,11 +51,11 @@
   <div class="container mb-5">
     <div class="text-center mb-5">
       <h2
-        class="display-4 fw-bold mb-3 text-center mb-5 fw-bold text-uppercase text-navy"
+        class="display-4 fw-bold text-center  fw-bold text-uppercase"
       >
         Our Achievements
       </h2>
-      <p class="text-muted fs-5">Numbers that speak for themselves</p>
+      <p class="text-muted ">Numbers that speak for themselves</p>
     </div>
 
     <div class="row g-4">
@@ -85,6 +77,28 @@
     </div>
   </div>
 </div>
+
+
+<section class="industries">
+  <h2 class="heading">
+    Industries We Have <span>Served</span>
+  </h2>
+
+  <div class="grid">
+    <div class="industry-card" *ngFor="let item of industries">
+      <div class="icon-wrapper">
+        <img [src]="item.icon" alt="{{ item.title }}" />
+      </div>
+
+      <div class="content">
+        <p>{{ item.title }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
 
 <div
   class="d-flex justify-content-center align-items-center mt-4 position-relative"
