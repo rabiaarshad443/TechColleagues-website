@@ -19,6 +19,8 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     
 
   
+    
+  
   images = [
     '/img/office6.webp',
     '/img/office4.webp',
