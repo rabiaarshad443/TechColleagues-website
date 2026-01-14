@@ -385,6 +385,78 @@
   color: #555;
 }
 
+.founders-section {
+  padding: 80px 20px;
+  background: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.section-header h2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+  color: #3758a7;
+  text-align: center;
+}
+
+/* Grid */
+.founders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  margin-top: 60px;
+  text-align: center;
+}
+
+/* Card */
+.founder-card {
+  background: #f7f8fc;
+  padding: 30px 20px;
+  border-radius: 14px;
+  transition: transform 0.3s ease;
+}
+
+.founder-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Avatar */
+.avatar {
+  width: 140px;
+  height: 140px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #3758a7;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text */
+.founder-card h4 {
+  margin-top: 18px;
+  font-size: 18px;
+  color: #3758a7;
+  font-weight: bold;
+}
+
+.founder-card p {
+  font-size: 14px;
+  color: #3758a7;
+  margin-top: 6px;
+}
+
+
 /*
 .tech-stack h2 {
   font-size: 2.5rem;

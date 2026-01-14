@@ -3,6 +3,13 @@ import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { Router, RouterModule } from '@angular/router';
 import { Tooltip } from 'bootstrap';
 
+interface Founder {
+  name: string;
+  role: string;
+  image: string;
+}
+
+
 @Component({
   selector: 'app-home',
   standalone: true,
@@ -202,6 +209,31 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     { title: 'Restaurants', icon: 'img/restaurants.png' },
     { title: 'Automobiles Apps', icon: 'img/automobile.png' }
   ];
+
+  founders: Founder[] = [
+    {
+      name: 'Tahir Aslam',
+      role: 'Founder & CEO Software Architect',
+      image: 'img/tahir.png'
+    },
+    {
+      name: 'Ali Umar',
+      role: 'Development Lead',
+      image: 'img/umer.png'
+    },
+    {
+      name: 'Aneela Bibi',
+      role: 'UI/UX Lead',
+      image: 'img/anila.png'
+    },
+    {
+      name: 'Madiha Rasheed',
+      role: 'Human Resource Manager',
+      image: 'img/madiha.png'
+    }
+  ];
+
+  
 }
 
 

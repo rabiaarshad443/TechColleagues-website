@@ -101,9 +101,36 @@
 </section>
 
 
+<!-- Founder Section -->
+<section class="founders-section">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="section-header">
+      <h2>Founders Leads</h2>
+    </div>
+
+    <!-- Cards -->
+    <div class="founders-grid">
+      <div class="founder-card" *ngFor="let founder of founders">
+        <div class="avatar">
+          <img [src]="founder.image" [alt]="founder.name" />
+        </div>
+        <h4>{{ founder.name }}</h4>
+        <p>{{ founder.role }}</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
 
   <!-- Stats Section -->
-  <button
+  <!-- <button
     class="carousel-control-prev position-absolute bg-dark rounded-circle move-btn"
     type="button"
     data-bs-target="#carouselExampleIndicators"
@@ -171,7 +198,7 @@
 
 
 
-  
+   -->
 
 
   <!-- Tech Stack Section -->
