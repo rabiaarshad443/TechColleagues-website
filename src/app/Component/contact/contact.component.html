@@ -4,10 +4,11 @@
       <div class="col-lg-7 mb-4">
         <h1 class="display-4 fw-bold navy-color mb-3">Tech Colleagues</h1>
         <p class="text-muted lh-lg">
-          Tech Colleagues is a global AI-Powered Experience Engineering firm
-          at the forefront of innovation, blending next-generation product
-          engineering, exceptional customer experiences, and cutting-edge AI.
-          We develop groundbreaking technologies that reshape and redefine the future.
+          Tech Colleagues is a global AI-Powered Experience Engineering firm at
+          the forefront of innovation, blending next-generation product
+          engineering, exceptional customer experiences, and cutting-edge AI. We
+          develop groundbreaking technologies that reshape and redefine the
+          future.
         </p>
       </div>
 
@@ -15,25 +16,53 @@
         <div class="contact-card bg-white shadow rounded-4 p-4">
           <form (submit)="onSubmit1($event)" novalidate>
             <div class="row mb-3">
-              <div *ngFor="let field of formFields.slice(0,2)" class="col-12 col-md-6 mb-3 mb-md-0">
-                <label [for]="field.id" class="form-label fw-bold navy-color">{{ field.label }}</label>
-                <input [id]="field.id" [type]="field.type" class="form-control border-0 border-bottom rounded-0 shadow-none"
-                       [placeholder]="field.placeholder" required />
+              <div
+                *ngFor="let field of formFields.slice(0, 2)"
+                class="col-12 col-md-6 mb-3 mb-md-0"
+              >
+                <label [for]="field.id" class="form-label fw-bold navy-color">{{
+                  field.label
+                }}</label>
+                <input
+                  [id]="field.id"
+                  [type]="field.type"
+                  class="form-control border-0 border-bottom rounded-0 shadow-none"
+                  [placeholder]="field.placeholder"
+                  required
+                />
                 <div class="error text-danger small"></div>
               </div>
             </div>
 
             <div *ngFor="let field of formFields.slice(2)" class="mb-3">
-              <label [for]="field.id" class="form-label fw-bold navy-color">{{ field.label }}</label>
-              <input [id]="field.id" [type]="field.type" class="form-control border-0 border-bottom rounded-0 shadow-none"
-                     [placeholder]="field.placeholder" required />
+              <label [for]="field.id" class="form-label fw-bold navy-color">{{
+                field.label
+              }}</label>
+              <input
+                [id]="field.id"
+                [type]="field.type"
+                class="form-control border-0 border-bottom rounded-0 shadow-none"
+                [placeholder]="field.placeholder"
+                required
+              />
               <div class="error text-danger small"></div>
             </div>
 
             <div class="mb-3">
-              <label for="userInterest" class="form-label fw-bold navy-color">Interested In*</label>
-              <select id="userInterest" class="form-select border-0 border-bottom rounded-0 shadow-none" required>
-                <option *ngFor="let option of interestOptions" [value]="option.value" [disabled]="option.disabled" [selected]="option.disabled">
+              <label for="userInterest" class="form-label fw-bold navy-color"
+                >Interested In*</label
+              >
+              <select
+                id="userInterest"
+                class="form-select border-0 border-bottom rounded-0 shadow-none"
+                required
+              >
+                <option
+                  *ngFor="let option of interestOptions"
+                  [value]="option.value"
+                  [disabled]="option.disabled"
+                  [selected]="option.disabled"
+                >
                   {{ option.text }}
                 </option>
               </select>
@@ -42,10 +71,19 @@
 
             <div class="mt-4">
               <p class="small navy-color">
-                You can unsubscribe at any time from communications we may send you.
-                See our <span class="text-decoration-underline">Terms & Privacy</span> notice for more info.
+                You can unsubscribe at any time from communications we may send
+                you. See our
+                <span class="text-decoration-underline">Terms & Privacy</span>
+                notice for more info.
               </p>
-              <button type="submit" class="btn btn-navy rounded-pill px-4 py-2 mt-4 mb-4">Book My Free Discovery Call</button>
+
+              <button class="btn-contact">
+                <a
+                  href="https://calendly.com/tahir-aslam-techcolleagues/meeting-with-tahir-aslam-founder-tech-colleagues"
+                >
+                  Book My Free Discovery Call
+                </a>
+              </button>
             </div>
           </form>
         </div>
@@ -53,161 +91,3 @@
     </div>
   </div>
 </div>
-
-<!-- Booking Modal -->
-<div class="booking-modal-overlay" *ngIf="showBookingModal" (click)="closeBookingModal()">
-  <div class="booking-modal" (click)="$event.stopPropagation()">
-    <button class="close-btn" (click)="closeBookingModal()">&times;</button>
-    
-    <!-- Progress Steps -->
-    <div class="progress-steps">
-      <div class="step" [class.active]="currentStep === 'time'" [class.completed]="currentStep === 'info'">
-        <div class="step-circle">
-          <span *ngIf="currentStep !== 'info'">1</span>
-          <span *ngIf="currentStep === 'info'">✓</span>
-        </div>
-        <span class="step-label">CHOOSE TIME</span>
-      </div>
-      <div class="step-line" [class.completed]="currentStep === 'info'"></div>
-      <div class="step" [class.active]="currentStep === 'info'">
-        <div class="step-circle">2</div>
-        <span class="step-label">YOUR INFO</span>
-      </div>
-    </div>
-
-    <!-- Step 1: Choose Time -->
-    <div *ngIf="currentStep === 'time'" class="time-selection">
-      <div class="row">
-        <div class="col-lg-6 calendar-section">
-          <div class="text-center mb-2">
-            <div class="profile-img mb-2">
-              <img src="https://via.placeholder.com/60" alt="Tahir Aslam" class="rounded-circle">
-            </div>
-            <h5 class="fw-bold mb-1">Meet with Tahir Aslam</h5>
-            <div class="month-nav">
-              <button class="btn btn-link" (click)="previousMonth()">&lt;</button>
-              <span class="fw-bold">{{ monthName }}</span>
-              <button class="btn btn-link" (click)="nextMonth()">&gt;</button>
-            </div>
-          </div>
-
-          <div class="calendar">
-            <div class="calendar-header">
-              <div class="day-name">SUN</div>
-              <div class="day-name">MON</div>
-              <div class="day-name">TUE</div>
-              <div class="day-name">WED</div>
-              <div class="day-name">THU</div>
-              <div class="day-name">FRI</div>
-              <div class="day-name">SAT</div>
-            </div>
-            <div class="calendar-days">
-              <div *ngFor="let day of calendarDays" 
-                   class="calendar-day"
-                   [class.available]="isDateAvailable(day)"
-                   [class.selected]="isDateSelected(day)"
-                   [class.disabled]="!isDateAvailable(day)"
-                   (click)="selectDate(day)">
-                {{ day ? day.getDate() : '' }}
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-6 time-section">
-          <div class="mb-2">
-            <h6 class="fw-bold mb-1">Meeting duration</h6>
-            <div class="duration-badge">30 mins</div>
-          </div>
-
-          <div class="mb-2">
-            <h6 class="fw-bold mb-1">What time works best?</h6>
-            <p class="text-muted small mb-2">
-              Showing times for {{ selectedDate ? (selectedDate | date:'MMMM d, yyyy') : 'November 18, 2025' }}
-            </p>
-            <select class="form-select form-select-sm mb-2" [(ngModel)]="selectedTimeZone">
-              <option *ngFor="let tz of timeZones" [value]="tz">{{ tz }}</option>
-            </select>
-          </div>
-
-          <div class="time-slots">
-            <button *ngFor="let time of availableTimes" 
-                    class="time-slot"
-                    [class.selected]="selectedTime === time"
-                    (click)="selectTime(time)">
-              {{ time }}
-            </button>
-          </div>
-
-          <button class="btn btn-primary btn-sm w-100 mt-2" 
-                  [disabled]="!selectedDate || !selectedTime"
-                  (click)="goToNextStep()">
-            Next
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Step 2: Your Info -->
-    <div *ngIf="currentStep === 'info'" class="info-section">
-      <h5 class="fw-bold mb-2">Your information</h5>
-      
-      <div class="booking-summary mb-3">
-        <p class="mb-1 small">
-          <strong>{{ selectedDate | date:'EEEE, MMMM d, yyyy' }} {{ selectedTime }}</strong>
-          <button class="btn btn-link btn-sm p-0 ms-2" (click)="goBackToTimeSelection()">Edit</button>
-        </p>
-        <p class="text-muted small mb-0"> Google Meet</p>
-      </div>
-
-      <form>
-        <div class="row mb-2">
-          <div class="col-md-6 mb-2">
-            <label class="form-label small">First name *</label>
-            <input type="text" class="form-control form-control-sm" [(ngModel)]="bookingInfo.firstName" name="firstName" required>
-          </div>
-          <div class="col-md-6 mb-2">
-            <label class="form-label small">Last name *</label>
-            <input type="text" class="form-control form-control-sm" [(ngModel)]="bookingInfo.lastName" name="lastName" required>
-          </div>
-        </div>
-
-        <div class="mb-2">
-          <label class="form-label small">Your email address *</label>
-          <input type="email" class="form-control form-control-sm" [(ngModel)]="bookingInfo.email" name="email" required>
-        </div>
-
-        <div class="data-privacy-box p-2 mb-3">
-          <h6 class="fw-bold mb-1 small">Data privacy</h6>
-          <p class="small text-muted mb-2">
-            <strong>TechColleague.com</strong> is committed to protecting and respecting your privacy, 
-            and we'll only use your personal information to administer your account and to provide 
-            the products and services you requested from us.
-          </p>
-          <div class="form-check mb-2">
-            <input class="form-check-input" type="checkbox" [(ngModel)]="bookingInfo.agreeComms" name="agreeComms" id="agreeComms">
-            <label class="form-check-label small" for="agreeComms">
-              I agree to receive other communications from Tech Colleagues.
-            </label>
-          </div>
-          <p class="small text-muted mb-1">
-            By clicking submit below, you consent to allow <strong>TechColleague.com</strong> to store 
-            and process the personal information submitted above.
-          </p>
-        </div>
-
-        <div class="d-flex justify-content-between">
-          <button class="btn btn-outline-secondary btn-sm" (click)="goBackToTimeSelection()">
-            &lt; Back
-          </button>
-          <button class="btn btn-primary btn-sm px-4" (click)="confirmBooking()">
-            Confirm
-          </button>
-        </div>
-      </form>
-    </div>
-  </div>
-</div>
-
-
-

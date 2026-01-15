@@ -233,6 +233,29 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     }
   ];
 
+   stories = [
+    {
+      logo: 'Accounts',
+      subtitle: 'Mobilizer',
+      problem: 'Unable to handle institute properly',
+      process: 'Double entry system implementation, Improve workflow',
+      result: 'Better management',
+      beforeImg: '/api/placeholder/400/300',
+      afterImg: '/api/placeholder/400/300',
+      link: 'https://AccountsMobilizer.com/'
+    },
+    {
+      logo: 'SALE',
+      subtitle: 'Mobilizer',
+      problem: 'Customer has to physically visit the store',
+      process: 'Customer can place orders online',
+      result: 'Increase Sales 30%, Customer Retention, Decreased Display Cost',
+      beforeImg: '/api/placeholder/400/300',
+      afterImg: '/api/placeholder/400/300',
+      link: 'https://salemobilizer.com'
+    }
+  ];
+
   
 }
 

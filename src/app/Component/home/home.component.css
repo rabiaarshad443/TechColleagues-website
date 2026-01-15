@@ -1,3 +1,10 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Hero Section */
 .hero {
   position: relative;
   height: 90vh;
@@ -22,7 +29,6 @@
   content: "";
   position: absolute;
   inset: 0;
-  /* background: rgba(0, 0, 0, 0.55);  */
 }
 
 .hero-content {
@@ -67,6 +73,7 @@
   transform: translateY(-2px);
 }
 
+/* Services Section */
 .services-heading {
   text-align: center;
   margin-bottom: 50px;
@@ -187,6 +194,26 @@
   }
 }
 
+/* Achievements Section */
+.achievements-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.achievements-header h2 {
+    font-size: 40px;         
+    font-weight: bold;
+    color: #3758a7;         
+    margin-bottom: 10px;
+}
+
+.achievements-header p {
+    color: #6c757d;          
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Industries Section */
 .industries {
   padding: 50px 20px;
   text-align: center;
@@ -329,6 +356,7 @@
   }
 }
 
+/* Stats & Testimonials Section */
 .stats-testimonials-section {
   background-color: #f8f9fa; 
   padding: 60px 0;
@@ -357,7 +385,6 @@
   justify-content: center;
 }
 
-
 .stat-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
@@ -385,6 +412,7 @@
   color: #555;
 }
 
+/* Founders Section */
 .founders-section {
   padding: 80px 20px;
   background: #ffffff;
@@ -396,7 +424,6 @@
   margin: auto;
 }
 
-/* Header */
 .section-header h2 {
   font-size: 40px;
   font-weight: bold;
@@ -405,7 +432,6 @@
   text-align: center;
 }
 
-/* Grid */
 .founders-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -414,7 +440,6 @@
   text-align: center;
 }
 
-/* Card */
 .founder-card {
   background: #f7f8fc;
   padding: 30px 20px;
@@ -426,7 +451,6 @@
   transform: translateY(-8px);
 }
 
-/* Avatar */
 .avatar {
   width: 140px;
   height: 140px;
@@ -442,7 +466,6 @@
   object-fit: cover;
 }
 
-/* Text */
 .founder-card h4 {
   margin-top: 18px;
   font-size: 18px;
@@ -456,6 +479,303 @@
   margin-top: 6px;
 }
 
+/* Success Stories Section */
+.success-section {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.heading-wrapper {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.main-title1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #3758a7;
+    letter-spacing: -1px;
+}
+
+.stories-text {
+    color: #3758a7;
+    position: relative;
+}
+
+.story-wrapper {
+    background: white;
+    border-radius: 25px;
+    padding: 50px;
+    margin-bottom: 60px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.story-wrapper:hover {
+    transform: translateY(-5px);
+}
+
+.story-content {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.company-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;                 
+    padding: 12px 18px;                 
+    margin: 0 auto;                      
+    border-radius: 15px;                 
+    border: 3px solid #3758a7;           
+    background: #f0f4ff;
+    box-shadow: 0 8px 25px rgba(55, 88, 167, 0.35); 
+}
+
+.company-logo-img {
+    max-width: 200px;   
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.journey-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.journey-step {
+    flex: 1;
+    min-width: 200px;
+    padding: 25px;
+    border-radius: 15px;
+    background: white;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.journey-step:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(55, 88, 167, 0.2);
+}
+
+.problem-step {
+    border-left: 5px solid #ef4444;
+}
+
+.process-step {
+    border-left: 5px solid #3758a7;
+}
+
+.result-step {
+    border-left: 5px solid #10b981;
+}
+
+.step-number {
+    position: absolute;
+    top: -15px;
+    left: 20px;
+    background: #3758a7;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.step-content {
+    margin-top: 15px;
+}
+
+.step-title {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.step-description {
+    color: #64748b;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.journey-arrow {
+    font-size: 2rem;
+    color: #3758a7;
+    font-weight: bold;
+}
+
+.screenshots-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.screenshot-card {
+    flex: 1;
+    min-width: 300px;
+    position: relative;
+}
+
+.screenshot-badge {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #3758a7;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-weight: 600;
+    z-index: 10;
+    box-shadow: 0 5px 15px rgba(55, 88, 167, 0.3);
+}
+
+.after-badge {
+    background: linear-gradient(135deg, #3758a7 0%, #5a7fd9 100%);
+}
+
+.screenshot-frame {
+  max-width: 340px;   
+  margin: 0 auto;     
+  border-radius: 15px;
+  overflow: hidden;
+  border: 5px solid #3758a7;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.screenshot-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.transformation-icon {
+    opacity: 0.4;
+}
+
+
+@media (max-width: 1024px) {
+    .story-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .journey-section {
+        flex-direction: column;
+    }
+    
+    .journey-arrow {
+        transform: rotate(90deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .story-wrapper {
+        padding: 30px 20px;
+    }
+    
+    .company-section {
+        padding: 20px;
+    }
+    
+    .screenshots-section {
+        flex-direction: column;
+    }
+    
+    .transformation-icon {
+        transform: rotate(90deg);
+    }
+}
+
+/* Achievement Section */
+.achievement-section {
+  width: 100%;
+  padding: 5px 0px;
+  margin: 0px;
+}
+
+.achievement-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;          
+  margin: 0;            
+  max-width: 100%;      
+  border-radius: 0;     
+  box-shadow: none;     
+}
+
+.image-side {
+  flex: 1;
+  min-width: 300px;
+}
+
+.image-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content-side {
+  flex: 1;
+  background-color: #3758a7;
+  color: #fff;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.stat h3 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.stat p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-top: 25px;
+}
+
+@media (max-width: 992px) {
+  .achievement-wrapper {
+    flex-direction: column;
+  }
+
+  .stats {
+    justify-content: space-around;
+  }
+}
 
 /*
 .tech-stack h2 {
