@@ -10,6 +10,13 @@ interface Founder {
 }
 
 
+interface Founder {
+  name: string;
+  role: string;
+  image: string;
+}
+
+
 @Component({
   selector: 'app-home',
   standalone: true,
