@@ -1,4 +1,5 @@
 <!-- Hero Section -->
+<!-- Hero Section -->
 <section class="hero">
   <video autoplay muted loop playsinline class="bg-video">
     <source src="img/hero.mp4" type="video/mp4" />
@@ -21,6 +22,7 @@
   </div>
 </section>
 
+<!-- Services Section -->
 <!-- Services Section -->
 <section class="service-cards-section">
   <div class="services-heading">
@@ -48,15 +50,18 @@
 </section>
 
 <!-- Stats Section -->
+<!-- Stats Section -->
 <div class="stats-testimonials-section py-5">
   <div class="container mb-5">
     <div class="text-center mb-5">
       <h2
         class="display-4 fw-bold text-center  fw-bold text-uppercase"
         class="display-4 fw-bold text-center  fw-bold text-uppercase"
+        class="display-4 fw-bold text-center  fw-bold text-uppercase"
       >
         Our Achievements
       </h2>
+      <p class="text-muted ">Numbers that speak for themselves</p>
       <p class="text-muted ">Numbers that speak for themselves</p>
       <p class="text-muted ">Numbers that speak for themselves</p>
     </div>
@@ -82,6 +87,7 @@
 </div>
 
 <!-- Industries Section -->
+<!-- Industries Section -->
 <section class="industries">
   <h2 class="heading">
     Industries We Have <span>Served</span>
@@ -101,13 +107,41 @@
 </section>
 
 
+<!-- Founder Section -->
+<section class="founders-section">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="section-header">
+      <h2>Founders Leads</h2>
+    </div>
+
+    <!-- Cards -->
+    <div class="founders-grid">
+      <div class="founder-card" *ngFor="let founder of founders">
+        <div class="avatar">
+          <img [src]="founder.image" [alt]="founder.name" />
+        </div>
+        <h4>{{ founder.name }}</h4>
+        <p>{{ founder.role }}</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
 
   <!-- Stats Section -->
-  <button
+  <!-- <button
     class="carousel-control-prev position-absolute bg-dark rounded-circle move-btn"
     type="button"
     data-bs-target="#carouselExampleIndicators"
     data-bs-slide="prev"
+    style="left: 120px; top: 50%; transform: translateY(-50%)"
     style="left: 120px; top: 50%; transform: translateY(-50%)"
     style="left: 120px; top: 50%; transform: translateY(-50%)"
     style="left: 120px; top: 50%; transform: translateY(-50%)"
@@ -121,6 +155,7 @@
     id="carouselExampleIndicators"
     class="carousel slide"
     data-bs-ride="carousel"
+    style="max-width: 900px; width: 100%"
     style="max-width: 900px; width: 100%"
     style="max-width: 900px; width: 100%"
     style="max-width: 900px; width: 100%"
@@ -155,11 +190,13 @@
 
 
 
+
   <button
     class="carousel-control-next position-absolute bg-dark rounded-circle move-btn"
     type="button"
     data-bs-target="#carouselExampleIndicators"
     data-bs-slide="next"
+    style="right: 120px; top: 50%; transform: translateY(-50%)"
     style="right: 120px; top: 50%; transform: translateY(-50%)"
     style="right: 120px; top: 50%; transform: translateY(-50%)"
     style="right: 120px; top: 50%; transform: translateY(-50%)"
@@ -171,7 +208,7 @@
 
 
 
-  
+   -->
 
 
   <!-- Tech Stack Section -->
@@ -237,4 +274,5 @@
       </div>
     </div>
   </section>
+
 
