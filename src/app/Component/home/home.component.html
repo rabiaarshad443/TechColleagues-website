@@ -1,5 +1,6 @@
 <!-- Hero Section -->
 <!-- Hero Section -->
+<!-- Hero Section -->
 <section class="hero">
   <video autoplay muted loop playsinline class="bg-video">
     <source src="img/hero.mp4" type="video/mp4" />
@@ -53,19 +54,10 @@
 <!-- Stats Section -->
 <div class="stats-testimonials-section py-5">
   <div class="container mb-5">
-    <div class="text-center mb-5">
-      <h2
-        class="display-4 fw-bold text-center  fw-bold text-uppercase"
-        class="display-4 fw-bold text-center  fw-bold text-uppercase"
-        class="display-4 fw-bold text-center  fw-bold text-uppercase"
-      >
-        Our Achievements
-      </h2>
-      <p class="text-muted ">Numbers that speak for themselves</p>
-      <p class="text-muted ">Numbers that speak for themselves</p>
-      <p class="text-muted ">Numbers that speak for themselves</p>
-    </div>
-
+   <div class="achievements-header">
+  <h2>Our Achievements</h2>
+  <p>Numbers that speak for themselves</p>
+</div>
     <div class="row g-4">
       <div class="col-lg-3 col-md-6" *ngFor="let stat of stats">
         <div
@@ -86,22 +78,58 @@
   </div>
 </div>
 
-<!-- Industries Section -->
+
 <!-- Industries Section -->
 <section class="industries">
-  <h2 class="heading">
-    Industries We Have <span>Served</span>
-  </h2>
-
+  <h2 class="heading">Industries We Have <span>Served</span></h2>
   <div class="grid">
     <div class="industry-card" *ngFor="let item of industries">
       <div class="icon-wrapper">
         <img [src]="item.icon" alt="{{ item.title }}" />
       </div>
-
       <div class="content">
         <p>{{ item.title }}</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Achievement Section -->
+<section class="achievement-section">
+  <div class="achievements-header">
+  <h2>Empowering Businesses with Technology</h2>
+</div>
+  <div class="achievement-wrapper">
+    <div class="image-side">
+      <img src="img/company.png" alt="Company Building" />
+    </div>
+
+    <div class="content-side">
+      <div class="stats">
+        <div class="stat">
+          <h3>12+</h3>
+          <p>Years</p>
+        </div>
+        <div class="stat">
+          <h3>100+</h3>
+          <p>Clients</p>
+        </div>
+        <div class="stat">
+          <h3>50+</h3>
+          <p>Projects</p>
+        </div>
+      </div>
+
+      <p class="description">
+        Established in 2014, Tech Colleagues is a professional software company with 12+ years of
+         experience delivering innovative solutions. With a team of specialized resources, 
+         we provide scalable and secure software for clients worldwide. We prioritize scalability, 
+         security, and user experience in every project, ensuring that our solutions grow with your
+          business and provide lasting value.</p>
+
+      <p class="description">
+        We specialize in digital transformations across multiple industries. Our focus is not only on building custom solutions but also maintaining strong client relationships for long-term success. Our dedicated team of experts works closely with clients to understand their unique challenges and deliver tailored software, mobile applications, and web solutions that create measurable impact.
+      </p>
     </div>
   </div>
 </section>
@@ -110,12 +138,10 @@
 <!-- Founder Section -->
 <section class="founders-section">
   <div class="container">
-
     <!-- Header -->
     <div class="section-header">
       <h2>Founders Leads</h2>
     </div>
-
     <!-- Cards -->
     <div class="founders-grid">
       <div class="founder-card" *ngFor="let founder of founders">
@@ -126,21 +152,173 @@
         <p>{{ founder.role }}</p>
       </div>
     </div>
-
   </div>
 </section>
 
 
+<!-- Client Success Stories Section -->
+<div class="success-section">
+  <div class="heading-wrapper">
+    <h1 class="main-title1">
+      Client Success <span class="stories-text">Stories</span>
+    </h1>
+  </div>
+  <!-- Story 1 -->
+  <div class="story-wrapper">
+    <div class="story-content">
+      <div class="company-section">
+        <div class="company-logo">
+          <img
+            src="img/accountsmobilizer.png"
+            alt="Accounts Mobilizer Logo"
+            class="company-logo-img"
+          />
+        </div>
+      </div>
 
+      <div class="journey-section">
+        <div class="journey-step problem-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3 class="step-title">The Challenge</h3>
+            <p class="step-description">Unable to handle institute properly</p>
+          </div>
+        </div>
 
+        <div class="journey-arrow">→</div>
+        <div class="journey-step process-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3 class="step-title">Our Solution</h3>
+            <p class="step-description">
+              Double entry system implementation, Improve workflow
+            </p>
+          </div>
+        </div>
 
+        <div class="journey-arrow">→</div>
+        <div class="journey-step result-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3 class="step-title">The Impact</h3>
+            <p class="step-description">Better management</p>
+          </div>
+        </div>
+      </div>
+    </div>
 
-  <!-- Stats Section -->
-  <!-- <button
+    <div class="screenshots-section">
+      <div class="screenshot-card before-card">
+        <div class="screenshot-badge">Before</div>
+        <div class="screenshot-frame">
+          <img src="img/accountbefore.png" alt="Before Implementation" />
+        </div>
+      </div>
+
+      <div class="transformation-icon">
+        <svg width="50" height="50" viewBox="0 0 50 50">
+          <path
+            d="M10 25 L40 25 M40 25 L32 17 M40 25 L32 33"
+            stroke="#3758a7"
+            stroke-width="8"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+
+      <div class="screenshot-card after-card">
+        <div class="screenshot-badge after-badge">After</div>
+        <div class="screenshot-frame">
+          <img src="img/accountafter.png" alt="After Implementation" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Story 2 -->
+  <div class="story-wrapper">
+    <div class="story-content">
+      <div class="company-section">
+        <div class="company-logo">
+          <img
+            src="img/salemobilizer.png"
+            alt="Accounts Mobilizer Logo"
+            class="company-logo-img"
+          />
+        </div>
+      </div>
+
+      <div class="journey-section">
+        <div class="journey-step problem-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3 class="step-title">The Challenge</h3>
+            <p class="step-description">
+              Customer has to physically visit the store
+            </p>
+          </div>
+        </div>
+
+        <div class="journey-arrow">→</div>
+        <div class="journey-step process-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3 class="step-title">Our Solution</h3>
+            <p class="step-description">Customer can place orders online</p>
+          </div>
+        </div>
+
+        <div class="journey-arrow">→</div>
+        <div class="journey-step result-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3 class="step-title">The Impact</h3>
+            <p class="step-description">
+              Increase Sales 30%, Customer Retention, Decreased Display Cost
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="screenshots-section">
+      <div class="screenshot-card before-card">
+        <div class="screenshot-badge">Before</div>
+        <div class="screenshot-frame">
+          <img src="img/salebefore.png" alt="Before Implementation" />
+        </div>
+      </div>
+
+      <div class="transformation-icon">
+        <svg width="50" height="50" viewBox="0 0 50 50">
+          <path
+            d="M10 25 L40 25 M40 25 L32 17 M40 25 L32 33"
+            stroke="#3758a7"
+            stroke-width="8"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+
+      <div class="screenshot-card after-card">
+        <div class="screenshot-badge after-badge">After</div>
+        <div class="screenshot-frame">
+          <img src="img/saleafter.png" alt="After Implementation" />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Stats Section -->
+<!-- <button
     class="carousel-control-prev position-absolute bg-dark rounded-circle move-btn"
     type="button"
     data-bs-target="#carouselExampleIndicators"
     data-bs-slide="prev"
+    style="left: 120px; top: 50%; transform: translateY(-50%)"
     style="left: 120px; top: 50%; transform: translateY(-50%)"
     style="left: 120px; top: 50%; transform: translateY(-50%)"
     style="left: 120px; top: 50%; transform: translateY(-50%)"
@@ -155,6 +333,7 @@
     id="carouselExampleIndicators"
     class="carousel slide"
     data-bs-ride="carousel"
+    style="max-width: 900px; width: 100%"
     style="max-width: 900px; width: 100%"
     style="max-width: 900px; width: 100%"
     style="max-width: 900px; width: 100%"
@@ -191,11 +370,13 @@
 
 
 
+
   <button
     class="carousel-control-next position-absolute bg-dark rounded-circle move-btn"
     type="button"
     data-bs-target="#carouselExampleIndicators"
     data-bs-slide="next"
+    style="right: 120px; top: 50%; transform: translateY(-50%)"
     style="right: 120px; top: 50%; transform: translateY(-50%)"
     style="right: 120px; top: 50%; transform: translateY(-50%)"
     style="right: 120px; top: 50%; transform: translateY(-50%)"
@@ -210,69 +391,66 @@
 
    -->
 
+<!-- Tech Stack Section -->
+<section class="tech-stack py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold text-uppercase text-navy">
+      Our Tech Stack
+    </h2>
+    <p class="text-muted mb-5 text-center fs-5">
+      We craft innovative software using the latest technologies.
+    </p>
 
-  <!-- Tech Stack Section -->
-  <section class="tech-stack py-5">
-    <div class="container">
-      <h2 class="text-center mb-5 fw-bold text-uppercase text-navy">
-        Our Tech Stack
-      </h2>
-      <p class="text-muted mb-5 text-center fs-5">
-        We craft innovative software using the latest technologies.
-      </p>
-
-      <!-- Frontend -->
-      <div class="stack-section mb-5">
-        <h3 class="text-center fw-bold text-navy mb-4">
-          <i class="bi bi-laptop me-2"></i>Frontend Technologies
-        </h3>
-        <div class="row justify-content-center">
+    <!-- Frontend -->
+    <div class="stack-section mb-5">
+      <h3 class="text-center fw-bold text-navy mb-4">
+        <i class="bi bi-laptop me-2"></i>Frontend Technologies
+      </h3>
+      <div class="row justify-content-center">
+        <div
+          class="col-6 col-sm-4 col-md-2 mb-4"
+          *ngFor="let tech of frontendStack"
+        >
           <div
-            class="col-6 col-sm-4 col-md-2 mb-4"
-            *ngFor="let tech of frontendStack"
+            class="tech-card p-3 rounded shadow-lg text-center"
+            data-bs-toggle="tooltip"
+            [attr.data-bs-title]="tech.name"
           >
-            <div
-              class="tech-card p-3 rounded shadow-lg text-center"
-              data-bs-toggle="tooltip"
-              [attr.data-bs-title]="tech.name"
-            >
-              <img
-                [src]="tech.logo"
-                [alt]="tech.name"
-                class="img-fluid tech-logo mb-2"
-              />
-              <p class="fw-semibold text-dark">{{ tech.name }}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Backend -->
-      <div class="stack-section">
-        <h3 class="text-center fw-bold text-navy mb-4">
-          <i class="bi bi-server me-2"></i>Backend Technologies
-        </h3>
-        <div class="row justify-content-center">
-          <div
-            class="col-6 col-sm-4 col-md-2 mb-4"
-            *ngFor="let tech of backendStack"
-          >
-            <div
-              class="tech-card p-3 rounded shadow-lg text-center"
-              data-bs-toggle="tooltip"
-              [attr.data-bs-title]="tech.name"
-            >
-              <img
-                [src]="tech.logo"
-                [alt]="tech.name"
-                class="img-fluid tech-logo mb-2"
-              />
-              <p class="fw-semibold text-dark">{{ tech.name }}</p>
-            </div>
+            <img
+              [src]="tech.logo"
+              [alt]="tech.name"
+              class="img-fluid tech-logo mb-2"
+            />
+            <p class="fw-semibold text-dark">{{ tech.name }}</p>
           </div>
         </div>
       </div>
     </div>
-  </section>
 
-
+    <!-- Backend -->
+    <div class="stack-section">
+      <h3 class="text-center fw-bold text-navy mb-4">
+        <i class="bi bi-server me-2"></i>Backend Technologies
+      </h3>
+      <div class="row justify-content-center">
+        <div
+          class="col-6 col-sm-4 col-md-2 mb-4"
+          *ngFor="let tech of backendStack"
+        >
+          <div
+            class="tech-card p-3 rounded shadow-lg text-center"
+            data-bs-toggle="tooltip"
+            [attr.data-bs-title]="tech.name"
+          >
+            <img
+              [src]="tech.logo"
+              [alt]="tech.name"
+              class="img-fluid tech-logo mb-2"
+            />
+            <p class="fw-semibold text-dark">{{ tech.name }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

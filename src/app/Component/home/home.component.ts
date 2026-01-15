@@ -10,6 +10,13 @@ interface Founder {
 }
 
 
+interface Founder {
+  name: string;
+  role: string;
+  image: string;
+}
+
+
 @Component({
   selector: 'app-home',
   standalone: true,
@@ -230,6 +237,29 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
       name: 'Madiha Rasheed',
       role: 'Human Resource Manager',
       image: 'img/madiha.png'
+    }
+  ];
+
+   stories = [
+    {
+      logo: 'Accounts',
+      subtitle: 'Mobilizer',
+      problem: 'Unable to handle institute properly',
+      process: 'Double entry system implementation, Improve workflow',
+      result: 'Better management',
+      beforeImg: '/api/placeholder/400/300',
+      afterImg: '/api/placeholder/400/300',
+      link: 'https://AccountsMobilizer.com/'
+    },
+    {
+      logo: 'SALE',
+      subtitle: 'Mobilizer',
+      problem: 'Customer has to physically visit the store',
+      process: 'Customer can place orders online',
+      result: 'Increase Sales 30%, Customer Retention, Decreased Display Cost',
+      beforeImg: '/api/placeholder/400/300',
+      afterImg: '/api/placeholder/400/300',
+      link: 'https://salemobilizer.com'
     }
   ];
 
