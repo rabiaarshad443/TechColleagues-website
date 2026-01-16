@@ -312,97 +312,95 @@
   </div>
 </div>
 
-<!-- Stats Section -->
-<!-- <button
-    class="carousel-control-prev position-absolute bg-dark rounded-circle move-btn"
-    type="button"
-    data-bs-target="#carouselExampleIndicators"
-    data-bs-slide="prev"
-    style="left: 120px; top: 50%; transform: translateY(-50%)"
-    style="left: 120px; top: 50%; transform: translateY(-50%)"
-    style="left: 120px; top: 50%; transform: translateY(-50%)"
-    style="left: 120px; top: 50%; transform: translateY(-50%)"
-    style="left: 120px; top: 50%; transform: translateY(-50%)"
-    style="left: 120px; top: 50%; transform: translateY(-50%)"
-  >
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
 
-  <div
-    id="carouselExampleIndicators"
-    class="carousel slide"
-    data-bs-ride="carousel"
-    style="max-width: 900px; width: 100%"
-    style="max-width: 900px; width: 100%"
-    style="max-width: 900px; width: 100%"
-    style="max-width: 900px; width: 100%"
-    style="max-width: 900px; width: 100%"
-    style="max-width: 900px; width: 100%"
-  >
-    <div class="carousel-indicators">
-      <button
-        *ngFor="let img of images; let i = index"
-        type="button"
-        data-bs-target="#carouselExampleIndicators"
-        [attr.data-bs-slide-to]="i"
-        [class.active]="i === 0"
-        [attr.aria-label]="'Slide ' + (i + 1)"
-        [attr.aria-current]="i === 0 ? 'true' : null"
-      ></button>
-    </div>
-    <div class="carousel-inner">
-      <div
-        *ngFor="let img of images; let i = index"
-        class="carousel-item"
-        [class.active]="i === 0"
-      >
-        <img
-          class="d-block w-100 sliders-img"
-          [src]="img"
-          [alt]="'Slide ' + (i + 1)"
-        />
+<h2 class="section-title">
+    Our Ready-Made Solutions
+  </h2>
+<section class="solutions-section">
+  <div class="solutions-grid">
+    <!-- POS App -->
+    <div class="solution-card">
+      <div class="solution-logo">
+        <img src="img/salemobilizer.png" alt="POS App" />
       </div>
+      <h3>POS App</h3>
+      <ul>
+        <li>Inventory Management</li>
+        <li>Orders and Invoicing</li>
+        <li>Stock / Products</li>
+        <li>Branches and Business Units</li>
+        <li>Data Synchronization</li>
+        <li>Admin App</li>
+        <li>Consumer App</li>
+      </ul>
+    </div>
+
+    <!-- HR Portal -->
+    <div class="solution-card highlighted">
+      <div class="solution-logo">
+        <img src="img/hrmobilizer.png" alt="HR Portal" />
+      </div>
+      <h3>HR Portal</h3>
+      <ul>
+        <li>Employee Management</li>
+        <li>Recruitment & Applicant Tracking (ATS)</li>
+        <li>Attendance & Time Tracking</li>
+        <li>Onboarding & Offboarding</li>
+        <li>Performance / Appraisals</li>
+        <li>Admin App</li>
+        <li>Employee App</li>
+      </ul>
+    </div>
+
+    <!-- Prescription App -->
+    <div class="solution-card">
+      <div class="solution-logo">
+        <img src="img/docmobilizer.png" alt="Prescription App" />
+      </div>
+      <h3>Prescription App</h3>
+      <ul>
+        <li>Patient Management</li>
+        <li>Doctor and Staff Management</li>
+        <li>Medicines</li>
+        <li>Procedures</li>
+        <li>Patient History & Follow Ups</li>
+        <li>Appointments</li>
+        <li>Prescription Writing</li>
+      </ul>
+    </div>
+
+    <!-- Institute Portal -->
+    <div class="solution-card highlighted">
+      <div class="solution-logo">
+        <img src="img/accountsmobilizer.png" alt="Institute Portal" />
+      </div>
+      <h3>Institute Portal</h3>
+      <ul>
+        <li>Classes & Sections</li>
+        <li>Admission Inquiry to Withdrawal</li>
+        <li>Fee Management & Vouchers</li>
+        <li>Exam Management</li>
+        <li>Data Synchronization</li>
+        <li>Admin App</li>
+        <li>Student App</li>
+      </ul>
     </div>
   </div>
+</section>
 
-
-
-
-
-
-  <button
-    class="carousel-control-next position-absolute bg-dark rounded-circle move-btn"
-    type="button"
-    data-bs-target="#carouselExampleIndicators"
-    data-bs-slide="next"
-    style="right: 120px; top: 50%; transform: translateY(-50%)"
-    style="right: 120px; top: 50%; transform: translateY(-50%)"
-    style="right: 120px; top: 50%; transform: translateY(-50%)"
-    style="right: 120px; top: 50%; transform: translateY(-50%)"
-    style="right: 120px; top: 50%; transform: translateY(-50%)"
-    style="right: 120px; top: 50%; transform: translateY(-50%)"
-  >
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-
-
-
-   -->
 
 <!-- Tech Stack Section -->
 <section class="tech-stack py-5">
   <div class="container">
-    <h2 class="text-center mb-5 fw-bold text-uppercase text-navy">
+    <h2 class="text-center fw-bold text-uppercase mb-3 text-navy">
       Our Tech Stack
     </h2>
-    <p class="text-muted mb-5 text-center fs-5">
+    <p class="text-muted text-center fs-5">
       We craft innovative software using the latest technologies.
     </p>
 
     <!-- Frontend -->
-    <div class="stack-section mb-5">
+    <div class="stack-section mb-5 mt-3">
       <h3 class="text-center fw-bold text-navy mb-4">
         <i class="bi bi-laptop me-2"></i>Frontend Technologies
       </h3>
