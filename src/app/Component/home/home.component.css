@@ -5,6 +5,13 @@ html, body {
 }
 
 /* Hero Section */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Hero Section */
 .hero {
   position: relative;
   height: 90vh;
@@ -73,6 +80,7 @@ html, body {
   transform: translateY(-2px);
 }
 
+/* Services Section */
 /* Services Section */
 .services-heading {
   text-align: center;
@@ -194,6 +202,26 @@ html, body {
   }
 }
 
+/* Achievements Section */
+.achievements-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.achievements-header h2 {
+    font-size: 40px;         
+    font-weight: bold;
+    color: #3758a7;         
+    margin-bottom: 10px;
+}
+
+.achievements-header p {
+    color: #6c757d;          
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Industries Section */
 /* Achievements Section */
 .achievements-header {
     text-align: center;
@@ -357,6 +385,7 @@ html, body {
 }
 
 /* Stats & Testimonials Section */
+/* Stats & Testimonials Section */
 .stats-testimonials-section {
   background-color: #f8f9fa; 
   padding: 60px 0;
@@ -412,6 +441,7 @@ html, body {
   color: #555;
 }
 
+/* Founders Section */
 /* Founders Section */
 .founders-section {
   padding: 80px 20px;

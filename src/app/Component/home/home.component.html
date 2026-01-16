@@ -1,6 +1,7 @@
 <!-- Hero Section -->
 <!-- Hero Section -->
 <!-- Hero Section -->
+<!-- Hero Section -->
 <section class="hero">
   <video autoplay muted loop playsinline class="bg-video">
     <source src="img/hero.mp4" type="video/mp4" />
@@ -58,6 +59,10 @@
   <h2>Our Achievements</h2>
   <p>Numbers that speak for themselves</p>
 </div>
+   <div class="achievements-header">
+  <h2>Our Achievements</h2>
+  <p>Numbers that speak for themselves</p>
+</div>
     <div class="row g-4">
       <div class="col-lg-3 col-md-6" *ngFor="let stat of stats">
         <div
@@ -79,8 +84,10 @@
 </div>
 
 
+
 <!-- Industries Section -->
 <section class="industries">
+  <h2 class="heading">Industries We Have <span>Served</span></h2>
   <h2 class="heading">Industries We Have <span>Served</span></h2>
   <div class="grid">
     <div class="industry-card" *ngFor="let item of industries">
@@ -90,6 +97,46 @@
       <div class="content">
         <p>{{ item.title }}</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Achievement Section -->
+<section class="achievement-section">
+  <div class="achievements-header">
+  <h2>Empowering Businesses with Technology</h2>
+</div>
+  <div class="achievement-wrapper">
+    <div class="image-side">
+      <img src="img/company.png" alt="Company Building" />
+    </div>
+
+    <div class="content-side">
+      <div class="stats">
+        <div class="stat">
+          <h3>12+</h3>
+          <p>Years</p>
+        </div>
+        <div class="stat">
+          <h3>100+</h3>
+          <p>Clients</p>
+        </div>
+        <div class="stat">
+          <h3>50+</h3>
+          <p>Projects</p>
+        </div>
+      </div>
+
+      <p class="description">
+        Established in 2014, Tech Colleagues is a professional software company with 12+ years of
+         experience delivering innovative solutions. With a team of specialized resources, 
+         we provide scalable and secure software for clients worldwide. We prioritize scalability, 
+         security, and user experience in every project, ensuring that our solutions grow with your
+          business and provide lasting value.</p>
+
+      <p class="description">
+        We specialize in digital transformations across multiple industries. Our focus is not only on building custom solutions but also maintaining strong client relationships for long-term success. Our dedicated team of experts works closely with clients to understand their unique challenges and deliver tailored software, mobile applications, and web solutions that create measurable impact.
+      </p>
     </div>
   </div>
 </section>
@@ -425,6 +472,33 @@
       </div>
     </div>
 
+    <!-- Backend -->
+    <div class="stack-section">
+      <h3 class="text-center fw-bold text-navy mb-4">
+        <i class="bi bi-server me-2"></i>Backend Technologies
+      </h3>
+      <div class="row justify-content-center">
+        <div
+          class="col-6 col-sm-4 col-md-2 mb-4"
+          *ngFor="let tech of backendStack"
+        >
+          <div
+            class="tech-card p-3 rounded shadow-lg text-center"
+            data-bs-toggle="tooltip"
+            [attr.data-bs-title]="tech.name"
+          >
+            <img
+              [src]="tech.logo"
+              [alt]="tech.name"
+              class="img-fluid tech-logo mb-2"
+            />
+            <p class="fw-semibold text-dark">{{ tech.name }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
     <!-- Backend -->
     <div class="stack-section">
       <h3 class="text-center fw-bold text-navy mb-4">
