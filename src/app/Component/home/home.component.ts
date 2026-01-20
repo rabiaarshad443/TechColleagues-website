@@ -139,47 +139,47 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   subServices = [
   {
     title: 'AI-Enabled Engineering',
-    image: 'img/ai-enabled.png',
+    image: 'img/ai-enabled.webp',
     link: '/engineering'
   },
   {
     title: 'Solution Discovery',
-    image: 'img/solution-discovery.png',
+    image: 'img/solution-discovery.webp',
     link: '/solution-discovery'
   },
   {
     title: 'Software Architecture',
-    image: 'img/software-archeitecture.png',
+    image: 'img/software-archeitecture.webp',
     link: '/software'
   },
   {
     title: 'Scaled Agile Delivery',
-    image: 'img/scale-agile.png',
+    image: 'img/scale-agile.webp',
     link: '/scale-agile'
   },
   {
     title: 'Product Development',
-    image: 'img/product-developement.png',
+    image: 'img/product-developement.webp',
     link: '/product-development'
   },
   {
     title: 'UI/UX Design',
-    image: 'img/ux.png',
+    image: 'img/ux.webp',
     link: '/uxui-design'
   },
   {
     title: 'Conversational AI',
-    image: 'img/conversational-ai.png',
+    image: 'img/conversational-ai.webp',
     link: '/ai'
   },
   {
     title: 'Cloud Services',
-    image: 'img/cloud.png',
+    image: 'img/cloud.webp',
     link: '/cloud-services'
   },
   {
     title: 'DevOps',
-    image: 'img/devops1.png',
+    image: 'img/devops1.webp',
     link: '/devops'
   },
   {
@@ -263,7 +263,16 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     }
   ];
 
+  officeAddress = 'Cloud Emporium, Executive block, Gulberg Greens, 45000, Islamabad, Pakistan';
+  officeImage = 'img/officebuilding.png'; 
   
+  bookMeeting() {
+  window.open(
+    'https://calendly.com/tahir-aslam-techcolleagues/meeting-with-tahir-aslam-founder-tech-colleagues',
+    '_blank'
+  );
+}
+
 }
 
 
